@@ -1,5 +1,0 @@
-{
-  "inputs": ["minecraft:mud"],
-  "output": "chipped:ash_sand",
-  "biomes": ["wythers:black_beach", "wythers:black_river"]
-}

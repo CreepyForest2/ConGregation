@@ -1,8 +1,0 @@
-{
-	chapter_groups: [
-		{ id: "471AAE63AA755ED1", title: "Introduction" }
-		{ id: "43FA1D497F0497A9", title: "The technological tiers" }
-		{ id: "692476E1409B86FD", title: "Important mods and things" }
-		{ id: "740358A9434C7D47", title: "Side quests" }
-	]
-}
