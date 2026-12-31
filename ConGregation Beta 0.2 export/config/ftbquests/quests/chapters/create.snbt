@@ -1,0 +1,1297 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "create"
+	group: "43FA1D497F0497A9"
+	icon: {
+		Count: 1
+		ForgeCaps: {
+			"cold_sweat:item_insulation": {
+				insulation: [ ]
+			}
+		}
+		id: "create:goggles"
+	}
+	id: "2198E42F7E4009F4"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3F280D0BF9F02897"]
+			description: ["I know you probably saw this mod and went: \"great, another pack with Create.\", but I want to assure you that I &oreally&r tried to make this mod more intresting and change the progression a bit. If you think the progression needs more work or more stuff, feel free to write a suggestion on my GitHub. Godspeed!"]
+			hide_dependency_lines: true
+			icon: "create:wrench"
+			id: "4E6B77C3BB2C502B"
+			rewards: [{
+				id: "140A00596553FBDA"
+				item: "minecraft:cooked_cod"
+				type: "item"
+			}]
+			size: 2.0d
+			subtitle: "you're not getting rid of this mod even here"
+			tasks: [{
+				id: "416C5B251F2FE8F9"
+				type: "checkmark"
+			}]
+			title: "Before you begin"
+			x: -3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["4E6B77C3BB2C502B"]
+			description: ["Before you can make cogs, machines and so on, you need some materials first, so go grab them."]
+			icon: "coregregation:andesite_alloy_ingot"
+			id: "14A4A07CE3D7AE93"
+			rewards: [{
+				count: 4
+				id: "0F2CDAAB1EC9A328"
+				item: "coregregation:andesite_alloy_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "always be prepared"
+			tasks: [
+				{
+					count: 8L
+					id: "03E4F7C7B3E778F7"
+					item: { Count: 8, id: "coregregation:andesite_alloy_dust" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "03DEA31DF1FBC24C"
+					item: { Count: 8, id: "coregregation:andesite_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "15A427DAC569ECB7"
+					item: "create:andesite_casing"
+					type: "item"
+				}
+			]
+			title: "Basic materials"
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["14A4A07CE3D7AE93"]
+			description: [
+				"A &2rolling mill&r is a kind of machine that will allow you to get&a andesite alloy plates.&r But before that, you need andesite alloy sheets. These sheets can be used to make rods, then screws and bolts and plates. "
+				""
+				"For now, get yourself a &2rolling mill and a hand crank.&r"
+			]
+			icon: "createaddition:rolling_mill"
+			id: "1155767D86E9DC14"
+			rewards: [{
+				count: 2
+				id: "791C4BF55ADBD475"
+				item: "createdeco:andesite_sheet"
+				type: "item"
+			}]
+			subtitle: "they see me rolling"
+			tasks: [
+				{
+					id: "51143C5776A9B5D9"
+					item: "createaddition:rolling_mill"
+					type: "item"
+				}
+				{
+					id: "6A6B0C9CF8669F0F"
+					item: "create:hand_crank"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "06AB275F0C4569FA"
+					item: { Count: 8, id: "createdeco:andesite_sheet" }
+					type: "item"
+				}
+			]
+			title: "The ingot-go-flat 2000"
+			x: -3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["1155767D86E9DC14"]
+			description: ["Better to be safe than sorry! Make some &2andesite allow screws and rods.&r"]
+			icon: "coregregation:andesite_alloy_rod"
+			id: "5912FEFCB8618D4E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6929BB09D24D866F"
+				table_id: 8492845482149041748L
+				type: "choice"
+			}]
+			subtitle: "always craft more than you need"
+			tasks: [
+				{
+					count: 8L
+					id: "0A03EB76A720D929"
+					item: { Count: 8, id: "coregregation:andesite_alloy_rod" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "75DC15EC24748B73"
+					item: { Count: 2, id: "coregregation:andesite_alloy_screw" }
+					type: "item"
+				}
+			]
+			title: "More materials"
+			x: -1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["5912FEFCB8618D4E"]
+			description: ["One more step towards your machines! These cogs and gearboxes are not only crafting materials for said machines, but also power sources. So, it's better to grab a few more than the quests says to."]
+			icon: "create:cogwheel"
+			id: "07202282F20C78E0"
+			rewards: [
+				{
+					id: "3BC5929D248C9536"
+					item: "create:cogwheel"
+					type: "item"
+				}
+				{
+					id: "03A96F5345D21EEC"
+					item: "create:large_cogwheel"
+					type: "item"
+				}
+			]
+			subtitle: "really grinds your gears"
+			tasks: [
+				{
+					count: 2L
+					id: "10EF38CAEC6CDF3D"
+					item: { Count: 2, id: "create:cogwheel" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "531CF7F068081723"
+					item: { Count: 2, id: "create:large_cogwheel" }
+					type: "item"
+				}
+				{
+					id: "4B7FE6BCBBF2BDA4"
+					item: "create:gearbox"
+					type: "item"
+				}
+			]
+			title: "Cog and gear(box)"
+			x: 1.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["07202282F20C78E0"]
+			description: [
+				"Cranking your machines all day is tiring and inefficient. The solution is simple: harness the power of rivers and make yourself a &2water wheel.&r They spin at &28 RPM and generate 32 SU.&r (btw, SU is pretty much tourqe)"
+				""
+				""
+				"Note: water wheels now need a &2large body of water&r and are &2more efficient in River and derivate biomes.&r Basically, if a water wheel is in a big body of water in a Plains biome, it will work much slower and provide much less SU than in a River biome."
+			]
+			hide_dependency_lines: false
+			id: "211F4433503F02CE"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "29EAA91F956320C3"
+				item: "gtceu:treated_wood_planks"
+				type: "item"
+			}]
+			shape: "pentagon"
+			size: 1.15d
+			subtitle: "the first law of thermodynamics hates this one simple trick!"
+			tasks: [{
+				id: "1D9BA88F947F7A24"
+				item: "create:water_wheel"
+				type: "item"
+			}]
+			title: "Infinite power source"
+			x: 3.0d
+			y: -11.0d
+		}
+		{
+			dependencies: [
+				"07202282F20C78E0"
+				"211F4433503F02CE"
+			]
+			description: [
+				"TL;DR: make a mechanical press."
+				"{@pagebreak}"
+				""
+				"If you want to make stronger machinery, you'll need to get some &2andesite alloy plates.&r But how? You already tried and failed. Then, you figured it out: what if the sheets were crushed instead of the ingots? After a bit of tinkering, you found out its more it's definetly possible, but you need a lot more force than you can provide. And thus, the idea for the &2mechanical press&r was born. Building it is pretty easy: just a gearbox and some iron components. Powering it: depends on your water wheel source and such."
+			]
+			id: "66FD94E85C6E1D65"
+			rewards: [{
+				count: 4
+				id: "3812317F5327638D"
+				item: "coregregation:andesite_alloy_plate"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "if you think about it, this is just a bigger hammer"
+			tasks: [{
+				id: "19D1044C45932B36"
+				item: "create:mechanical_press"
+				type: "item"
+			}]
+			title: "Bonk!"
+			x: 3.0d
+			y: -9.0d
+		}
+		{
+			dependencies: ["66FD94E85C6E1D65"]
+			description: ["You already know the drill. Go get some &2andesite alloy plates!&r"]
+			icon_scale: 1.25d
+			id: "63425AFFFBEE2602"
+			rewards: [{
+				count: 4
+				id: "104EBF582D63742B"
+				item: "coregregation:andesite_alloy_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "always craft in nubmers that are divisible by 8"
+			tasks: [{
+				count: 8L
+				id: "107C1D2C665795DA"
+				item: { Count: 8, id: "coregregation:andesite_alloy_plate" }
+				type: "item"
+			}]
+			title: "Even more materials"
+			x: 3.0d
+			y: -6.0d
+		}
+		{
+			dependencies: ["63425AFFFBEE2602"]
+			description: ["With a &2mechanical mixer,&r you will be able to do a lot of stuff. No, really, it is by FAR the most versitale machine there is! You can make potions, shapeless craft and make stuff like popsicles. For now, the most important things you can make is cake and brass dust. Yes, cake."]
+			icon: "create:mechanical_mixer"
+			id: "5135760D48188EBE"
+			rewards: [{
+				id: "6FDCABA3A08600B4"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			tasks: [
+				{
+					id: "71B26E8C73828F62"
+					item: "create:mechanical_mixer"
+					type: "item"
+				}
+				{
+					id: "0F47B7E3BA06CA70"
+					item: "create:basin"
+					type: "item"
+				}
+			]
+			title: "Mixing it up"
+			x: 5.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["63425AFFFBEE2602"]
+			description: ["To make &2brass,&r you need copper and zinc. Copper you already have, but how will you get zinc? By making a &2millstone&r and crushing tin, there is a slim chance you get a tiny bit of zinc. I suggest getting a lot of tin, because the chance to get 1 zinc dust is 4%!"]
+			icon: "create:millstone"
+			id: "226F40397AE5588B"
+			rewards: [{
+				id: "35BC55763142913B"
+				item: "gtceu:zinc_dust"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "finally, ore processing"
+			tasks: [
+				{
+					id: "05E524C2BDC17919"
+					item: "create:millstone"
+					type: "item"
+				}
+				{
+					id: "4E1E36E8EBB1A271"
+					item: "gtceu:zinc_dust"
+					type: "item"
+				}
+			]
+			title: "Primitive macerator"
+			x: 5.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["5912FEFCB8618D4E"]
+			description: ["Ever wonder how much SU your machines are taking? Wish that damn pump will place correctly? Then why not get yourself some &2goggles and a wrench?&r The goggles allow you to see SU capacity and the wrench allows you to rotate machines. These items will surely be handy in the future, so better grab them!"]
+			icon: "create:goggles"
+			id: "2A872690DD79CB57"
+			optional: true
+			rewards: [{
+				id: "25BC66EEAC05E8BE"
+				item: "create:brown_toolbox"
+				type: "item"
+			}]
+			subtitle: "make these asap"
+			tasks: [
+				{
+					id: "618237695B26E7B8"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "create:goggles"
+					}
+					type: "item"
+				}
+				{
+					id: "77E6A193BC3AA7EA"
+					item: "create:wrench"
+					type: "item"
+				}
+			]
+			title: "I see it clearly, time to fix it"
+			x: -0.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["63425AFFFBEE2602"]
+			description: [
+				"Having to carry buckets of liquid is tiresome and inefficient. Luckily, a &2mechanical pump&r can do it for you. It works by giving rotational power at the bottom, and it starts sucking up whatever you want it to."
+				""
+				"Note: if the pump is not connected to any pipes it will start to spew out whaterver liquid is pumping!"
+			]
+			id: "3534A35958A5B3DB"
+			rewards: [{
+				id: "27FA363AE704B0FD"
+				item: {
+					Count: 1
+					id: "minecraft:water_bucket"
+					tag: { }
+				}
+				type: "item"
+			}]
+			subtitle: "those rivers will not stand a chance"
+			tasks: [{
+				id: "763C4D5FB4EDD326"
+				item: "create:mechanical_pump"
+				type: "item"
+			}]
+			title: "Pump it up"
+			x: 0.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["3534A35958A5B3DB"]
+			description: ["A &2sprout&r is a machine that spills small amounts of liquid onto whatever item you put under it. To get said liquid into it, you have to pump the liquid into some pipes connected to the pipes. Finally, honeyed apples are now available!"]
+			id: "51C39028186E1380"
+			rewards: [{
+				id: "10242072651EEAED"
+				item: "create:honeyed_apple"
+				type: "item"
+			}]
+			subtitle: "hopper for liquids"
+			tasks: [{
+				id: "761D60AD9A1D4C6F"
+				item: "create:spout"
+				type: "item"
+			}]
+			title: "Sploosh"
+			x: 0.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["63425AFFFBEE2602"]
+			description: ["An &2encased fan&r is a machine that uses rotation to blow a fan. It can be used to &2cook food&r if it blows into fire, and &2haunt items&r if it blows into &2soul fire.&r It can also push entities, so it's pretty useful for mob farms."]
+			icon: "create:encased_fan"
+			id: "71C5177C8B10A817"
+			rewards: [{
+				count: 4
+				id: "4842D6E2995B1367"
+				item: "coregregation:andesite_alloy_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "must have been the wind"
+			tasks: [{
+				id: "1CB0030086011099"
+				item: "create:encased_fan"
+				type: "item"
+			}]
+			title: "Such a huge fan!"
+			x: 3.0d
+			y: -4.0d
+		}
+		{
+			dependencies: ["71C5177C8B10A817"]
+			description: [
+				"Because you don't have access to rubber yet, you'll need to make &2mechanical belts.&r They are a bit weaker than their rubber counterparts, but still allow you to move items around and stuff, so they are very handy."
+				""
+				"Note: rubber belts are just crafting ingredients for the conveyor modules"
+			]
+			id: "318E9611E599B9B1"
+			optional: true
+			progression_mode: "flexible"
+			rewards: [{
+				count: 2
+				id: "4E4114A6DEE7853B"
+				item: "coregregation:andesite_alloy_ingot"
+				type: "item"
+			}]
+			subtitle: "these can also transmit power diagonally "
+			tasks: [{
+				id: "291DF0DEBE827EBE"
+				item: "create:belt_connector"
+				type: "item"
+			}]
+			title: "Something to move items around with"
+			x: 3.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"51C39028186E1380"
+				"318E9611E599B9B1"
+				"20E12ABA785E588F"
+			]
+			description: [
+				"Making stronger alloys also requires higher temperatures. But how will you reach those? &2With a blaze burner!&r You have heard tales of people domesticating these beings to serve them by heating their food. So, if it works with food, it must work with metals, right? Only one way to find out!"
+				""
+				"Blazes can be rarely found in the Overworld in the caves, between Y -64 and -40."
+			]
+			icon: "create:blaze_burner"
+			id: "7EA9CF2F411F1E07"
+			rewards: [{
+				count: 4
+				id: "4F7950ADA6083708"
+				item: "gtceu:coke_gem"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "concious stove"
+			tasks: [
+				{
+					id: "2A8C01B779ECD44D"
+					item: "create:empty_blaze_burner"
+					type: "item"
+				}
+				{
+					id: "654526643956CBE5"
+					item: "create:blaze_burner"
+					type: "item"
+				}
+			]
+			title: "Putting them blazes to work"
+			x: 3.0d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"5135760D48188EBE"
+				"7EA9CF2F411F1E07"
+				"226F40397AE5588B"
+			]
+			description: [
+				"With zinc and copper you can make some &2brass.&r This alloy is needed to make all sorts of more complex machines, as it is more flexible than andesite alloy. "
+				""
+				"You can get brass in 2 ways: mixing copper and zinc dust into a &2mixer basin setup,&r or alloying molten copper and zinc in your &2smeltery. &r"
+			]
+			icon: "gtceu:brass_ingot"
+			id: "7079A31795939F3D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "697F15F6B0684268"
+				table_id: 6581931571106159883L
+				type: "choice"
+			}]
+			subtitle: "isn't that pyrite?"
+			tasks: [
+				{
+					count: 3L
+					id: "587CD278D84E3D3E"
+					item: { Count: 3, id: "gtceu:brass_dust" }
+					type: "item"
+				}
+				{
+					id: "4C2067F9111DBB4A"
+					item: "gtceu:brass_ingot"
+					type: "item"
+				}
+			]
+			title: "Fake gold"
+			x: 8.5d
+			y: -2.5d
+		}
+		{
+			dependencies: [
+				"71C5177C8B10A817"
+				"54FC92D123DE665F"
+			]
+			description: ["&2Netherrack&r is used in &ablaze burners,&r needed to make alloys like brass and &ablaze cakes,&r used to superfuel your blaze burners and make bronze. For now, you can get it by &2haunting andesite dust,&r turning it into netherrack dust, then compressing it."]
+			icon: "minecraft:netherrack"
+			id: "20E12ABA785E588F"
+			rewards: [{
+				id: "116C4E57502FB366"
+				item: "farmersdelight:cabbage_rolls"
+				type: "item"
+			}]
+			subtitle: "the new one is better"
+			tasks: [
+				{
+					count: 4L
+					id: "13CED9976959C638"
+					item: { Count: 4, id: "gtceu:netherrack_dust" }
+					type: "item"
+				}
+				{
+					id: "1E06D28040F34F85"
+					item: "minecraft:netherrack"
+					type: "item"
+				}
+			]
+			title: "The soil of the nether"
+			x: 2.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["7079A31795939F3D"]
+			description: ["&2Brass casings&r are better than andesite alloy ones, because the are &6golden.&r In all seriousness, it's because they are more flexible and not so stiff as andesite alloy casings, which allow for more complex mechanisms to be installed inside. "]
+			hide_dependency_lines: false
+			id: "6A46CC852E980C50"
+			rewards: [{
+				id: "5A138B915AB6F212"
+				item: "gtceu:brass_ingot"
+				type: "item"
+			}]
+			subtitle: "it's gold so it HAS to be better"
+			tasks: [{
+				id: "561E7EE3A0349970"
+				item: "create:brass_casing"
+				type: "item"
+			}]
+			title: "Stronger casings"
+			x: 12.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["63425AFFFBEE2602"]
+			description: [
+				"If you are lucky, you might have seem some &2meteorites&r lying around. These meteorites are actually artificial, sent by a dying advanced civilization, hoping another one would find its' technology and use it. You can find &2encoded presses and certus quartz&r in these stone balls. For now, only the certus quartz is useful, but make SURE you hold onto those presses!"
+				""
+				"If you are having trouble finding these meteorites, go and grab yourself a &2meteorite compass.&r Pretty easy to understand, it points to the nearest meteorite."
+			]
+			id: "623ED227AE146EEE"
+			optional: true
+			rewards: [{
+				id: "44B34304CD269BFA"
+				item: "gtceu:certus_quartz_gem"
+				type: "item"
+			}]
+			subtitle: "how is this thing able to find meteorites"
+			tasks: [{
+				id: "36409F26B8660ADD"
+				item: "ae2:meteorite_compass"
+				type: "item"
+			}]
+			title: "Preparing for the future"
+			x: 5.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["623ED227AE146EEE"]
+			description: [
+				"Now that you got your compass or got very lucky and found a meteorite by accident, it's time to get some &2certus quartz.&r"
+				""
+				"Note that the certus quartz you get by breaking the buds is from Applied Energistics 2, you have to \"craft\" it into Gregtech quartz!"
+			]
+			id: "2E1D51B63CC27D84"
+			rewards: [{
+				id: "36DBA2447FA496C4"
+				item: "minecraft:cookie"
+				type: "item"
+			}]
+			subtitle: "fun fact: this type of quartz dosen't actually exist"
+			tasks: [{
+				id: "434E553734162EC7"
+				item: "gtceu:certus_quartz_gem"
+				type: "item"
+			}]
+			title: "It's blue, it's blue!"
+			x: 7.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["2E1D51B63CC27D84"]
+			description: ["You have recently discovered that &4redstone,&r a mineral found amongst cinnabar and ruby, contains a small electric charge. With this, you decided to put it to use, so you got your certus quartz, some redstone, and found out that if mixed at a high temperature, the redstone sticks onto the quartz to become &2rose quartz.&r This material is perfect for some very primitive circuits."]
+			icon: "create:electron_tube"
+			id: "3CB64ADEC51CDA61"
+			rewards: [{
+				id: "79794DCC6C52C028"
+				item: {
+					Count: 1
+					id: "gtceu:iron_wire_cutter"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							HarvestLevel: 2
+							MaxDamage: 255
+							ToolSpeed: 6.0f
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "tricking rocks into thinking"
+			tasks: [
+				{
+					count: 4L
+					id: "1ADBA37D1932B325"
+					item: { Count: 4, id: "create:rose_quartz" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "1A5C8B0D1031C898"
+					item: { Count: 4, id: "create:electron_tube" }
+					type: "item"
+				}
+			]
+			title: "(very) Primitive machine logic"
+			x: 8.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"3CB64ADEC51CDA61"
+				"6A46CC852E980C50"
+				"3CEDF3CADA26030B"
+			]
+			description: [
+				"With your newly made precision mechanisms, electron tubes and some spare gears, you can make yourself &2mechanical crafters.&r These machines work by placing one near eachother, forming a pattern grid, except this grid can be up to 9x9 and can be other shapes too, not just squares. "
+				""
+				"Note: only &aone&r crafter needs to be powered, as all other crafters get power from the gear inside the one near it."
+			]
+			id: "0F57012EB9A26160"
+			rewards: [{
+				count: 16
+				id: "0525465B7167A6D3"
+				item: "gtceu:brass_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "who needs crafting tables"
+			tasks: [{
+				count: 21L
+				id: "4CB4AD9633936E20"
+				item: { Count: 21, id: "create:mechanical_crafter" }
+				type: "item"
+			}]
+			title: "Crafting 2"
+			x: 12.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3CB64ADEC51CDA61"]
+			description: ["Your tools and craftsmanship can only take you so far when making machinery. After all, you can't make a circuit with your bare hands, can you? So, the solution is to make a machine that does it for you. This is where the &2deployer&r steps in. Think of it as a simplified assembler, where you give it the items and them deploys them onto whaterver item is under it."]
+			id: "47D4A8FD0E72D2B9"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "59D1A232293586BB"
+				table_id: 8820083632792459316L
+				type: "choice"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "unmatched precision"
+			tasks: [{
+				id: "3AF477A4E5B664B4"
+				item: "create:deployer"
+				type: "item"
+			}]
+			x: 9.5d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"47D4A8FD0E72D2B9"
+				"3CB64ADEC51CDA61"
+			]
+			description: ["You've now reached the point where machines need to be very precise, as even the smallest mistakes could break their crafts. So how do you achieve such precision? With a &2precision mechanism.&r It's made of a bunch of gears and an electron tube. It's best to make a lot of them, as you will need a lot of them."]
+			id: "3CEDF3CADA26030B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "7E94031F687F2BBA"
+				table_id: 8079300062731756729L
+				type: "choice"
+			}]
+			subtitle: "you'd be surprised to learn how many things rely on gears"
+			tasks: [{
+				id: "0E547A3D81E938F7"
+				item: "create:precision_mechanism"
+				type: "item"
+			}]
+			x: 12.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["0F57012EB9A26160"]
+			description: ["&2The crushing wheels&r are just a bigger &amillstone&r if you think about it. Both grind against something to crush stuff. The diffrence is that crushing wheels are much better, as the surface area that is grinded is far greater, and thus there is a bigger chance to get ore byproducts. Also, they are more powerful, and can crush harder stuff, like &2some rocks and obisidian.&r"]
+			id: "0567636BC5B8412D"
+			rewards: [{
+				count: 16
+				id: "22D95ACB749B64F1"
+				item: "coregregation:andesite_alloy_ingot"
+				type: "item"
+			}]
+			size: 1.5d
+			subtitle: "time to update your ore processing plant that you 100% built... right?"
+			tasks: [{
+				count: 2L
+				id: "6D1486636B38DBB4"
+				item: "create:crushing_wheel"
+				type: "item"
+			}]
+			title: "Better millstone"
+			x: 16.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["0F57012EB9A26160"]
+			description: ["Now that you can craft big things in one step, you can make yourself &2large water wheels.&r While they do spin slower than the normal ones, they do generate 128 SU in river biomes. Overall, they are pretty worth it."]
+			id: "67033AD6A5358F39"
+			rewards: [{
+				count: 10
+				id: "275C1BF6FAE74070"
+				item: "coregregation:andesite_alloy_ingot"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "bigger is better "
+			tasks: [{
+				id: "6EEBE2684113814E"
+				item: "create:large_water_wheel"
+				type: "item"
+			}]
+			x: 14.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0567636BC5B8412D"]
+			description: ["Your typical bricks can handle high temperatures, but not for a long time. If you want to boil water, you need to keep the temperatures very hot for very long, which in turn cracks the bricks. However, but mixing &agranite, diorite, sand and a bit of iron into water&r gives you &2blast clay,&r which can be molded and made into &2blast bricks.&r Unlike normal bricks, they are designed to handle these high temperatures, so they are perfect for your boiler."]
+			icon: "crusty_chunks:blast_furnace_brick"
+			id: "7BAA3C15CD56BEED"
+			rewards: [{
+				count: 4
+				id: "1259A02E1AD54434"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			subtitle: "i guess "
+			tasks: [
+				{
+					count: 4L
+					id: "48C056A6B98715AF"
+					item: { Count: 4, id: "gtceu:granite_dust" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "5EDE5FF37D431C0E"
+					item: { Count: 4, id: "gtceu:diorite_dust" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "09FD19F0D6243C4C"
+					item: { Count: 2, id: "minecraft:sand" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5E2756191752C048"
+					item: { Count: 2, id: "gtceu:small_iron_dust" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "526A491D1DAAF6B5"
+					item: { Count: 16, id: "crusty_chunks:blast_clay" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1FC77A6D56F7FFF7"
+					item: { Count: 16, id: "crusty_chunks:blast_furnace_brick" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "1211A7A899E711FA"
+					item: { Count: 16, id: "crusty_chunks:blast_furnace_bricks" }
+					type: "item"
+				}
+			]
+			title: "Heavy duty bricks"
+			x: 19.0d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"47D4A8FD0E72D2B9"
+				"0567636BC5B8412D"
+			]
+			description: [
+				"Your blaze burner must be so tired right now. They work day and night, supplying you with all sorts of stuff, so why not reward them with something? After a bit of thinking, you decided a &2cake&r would be the best gift for it. But giving it a normal cake would only ruin the cake, as they don't eat in the traditional way. So, you make a special kind of cake: first, you mix a cake base with some netherrack to make it heat resistant, then fill it with lava and obisidan dust. By giving it to your blaze, it gets happy and thus, gets hotter. "
+				""
+				"Now you can make all sorts of new alloys. Act fast, the effect isn't permanent!"
+			]
+			icon: "create:blaze_cake"
+			id: "4EEB47AE3D6CC6F4"
+			rewards: [{
+				count: 16
+				id: "1BEBC51FD715C030"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			subtitle: "forbidden cake"
+			tasks: [
+				{
+					id: "15C4F34426610C73"
+					item: "createaddition:cake_base"
+					type: "item"
+				}
+				{
+					id: "33B433CEDC0AB0F4"
+					item: "create:blaze_cake_base"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3BC4AD7BA85D096E"
+					item: { Count: 10, id: "gtceu:obsidian_dust" }
+					type: "item"
+				}
+				{
+					id: "6657AAFD248E7BCC"
+					item: "create:blaze_cake"
+					type: "item"
+				}
+			]
+			title: "A treat for your blazes"
+			x: 14.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["4EEB47AE3D6CC6F4"]
+			description: ["Now that you are able to achieve higher temperatures, you can now make &2bronze.&r This also a very big milestone, as bronze is used to make tools with a mining level of iron, machines, pipes, weapons, armor, crafting tools, etc. You better make a lot of it!"]
+			icon: "gtceu:bronze_ingot"
+			id: "52AC234F6D748B74"
+			rewards: [
+				{
+					id: "35E613ADD735B8EF"
+					item: {
+						Count: 1
+						id: "gtceu:bronze_file"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 191
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "68B2387A4AE4D346"
+					item: {
+						Count: 1
+						id: "gtceu:bronze_hammer"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 2
+								MaxDamage: 191
+								ToolSpeed: 7.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "finally, better tools"
+			tasks: [
+				{
+					count: 3L
+					id: "7207CA9DF991B791"
+					item: { Count: 3, id: "gtceu:bronze_dust" }
+					type: "item"
+				}
+				{
+					id: "79EC3D89476235F2"
+					item: "gtceu:bronze_ingot"
+					type: "item"
+				}
+			]
+			title: "Your first very useful alloy"
+			x: 19.0d
+			y: -8.0d
+		}
+		{
+			dependencies: [
+				"52AC234F6D748B74"
+				"7BAA3C15CD56BEED"
+				"18A31ABB9FAE9E69"
+			]
+			description: [
+				"The only thing separating you from the steam age is a &2boiler,&r so go and make one! This officially marks the end of the mechanical age and the beginning of the steam age. Congratulations!"
+				""
+				"Note: while you are *technically* in the steam age now, you should get some more stuff before proceeding, like a water pump and a wooden tank, as not supplying enough water to the boiler will make it blow up."
+			]
+			id: "7D4BA32FD05D73B9"
+			rewards: [
+				{
+					id: "3C985B71670B2204"
+					item: "gtceu:bronze_crate"
+					type: "item"
+				}
+				{
+					id: "5548E721BD8C4D27"
+					item: {
+						Count: 1
+						id: "vinery:apple_wine"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "congrats "
+			tasks: [{
+				id: "3A77688DB7CF2373"
+				item: "gtceu:lp_steam_solid_boiler"
+				type: "item"
+			}]
+			title: "Full steam ahead!"
+			x: 22.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"6A46CC852E980C50"
+				"47D4A8FD0E72D2B9"
+			]
+			description: ["Wish you could traverse these lands faster? Well, now that you got deployers and precision crafting, it's time to make &2trains.&r They are very fast and even faster if they have access to a container with &2coal&r in it, but are limited to the rails they are guided by. Overall, it's a &nVERY&r good ideea to set these up, as later on you can automate them and pair up with electric miners later on."]
+			hide_dependency_lines: false
+			icon: "create:track"
+			id: "68ACD0422CA1F23C"
+			rewards: [{
+				count: 2
+				id: "6A607842E6A2D8D4"
+				item: "create:railway_casing"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "the industrial revolution has begun"
+			tasks: [
+				{
+					count: 8L
+					id: "6940201E5B6E7099"
+					item: "create:railway_casing"
+					type: "item"
+				}
+				{
+					count: 64L
+					id: "7895F8D511FBE8BF"
+					item: { Count: 64, id: "create:track" }
+					type: "item"
+				}
+				{
+					id: "567DF5E44A45A22E"
+					item: "create:track_station"
+					type: "item"
+				}
+				{
+					id: "61171568230CEB5B"
+					item: "create:controls"
+					type: "item"
+				}
+			]
+			title: "Your first effective mode of transport"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["0EA4070012756499"]
+			description: [
+				"If you wish to haunt items, you need soul sand. To get it, you can cast it in the smeltery basin. Make sure you have enough soul!"
+				""
+				"&bNote: if you are using a firestarter to light the soul sand on fire but not getting a soul fire, place any block near the fire and it will turn into soul fire.&r"
+			]
+			id: "54FC92D123DE665F"
+			rewards: [{
+				count: 9
+				id: "0F08AB7DDC046276"
+				item: "gtceu:tiny_netherrack_dust"
+				type: "item"
+			}]
+			subtitle: "it's pretty hard coming up with subtitles you know"
+			tasks: [{
+				id: "28B532BE03DF1BDC"
+				item: "minecraft:soul_sand"
+				type: "item"
+			}]
+			title: "The souls of the damned"
+			x: 1.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["14A4A07CE3D7AE93"]
+			description: ["Do you find copper chests too small? Then make yourself an &liron chest.&r It has a lot more storage space, and is a good ideea to make."]
+			id: "5F3C9886E6F8E9F9"
+			rewards: [{
+				count: 3
+				id: "6C12F2BE42805B73"
+				item: "ironchest:wood_to_iron_chest_upgrade"
+				type: "item"
+			}]
+			subtitle: "very good deal"
+			tasks: [{
+				id: "79E77D45A9090414"
+				item: "ironchest:iron_chest"
+				type: "item"
+			}]
+			title: "Even more storage"
+			x: -4.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["14A4A07CE3D7AE93"]
+			description: ["Find copper furnaces too slow? Then make yourself an &liron furnace.&r It smelts items a bit faster, so if you don't need faster smelting times necesarly you don't have to upgrade. It has a cooktime of 160 ticks, or 8 seconds."]
+			id: "1989C5C5ABA14AE5"
+			rewards: [{
+				id: "16C984EE91956CEB"
+				item: "ironfurnaces:upgrade_iron"
+				type: "item"
+			}]
+			subtitle: "yay"
+			tasks: [{
+				id: "316A116ADA36EC4C"
+				item: "ironfurnaces:iron_furnace"
+				type: "item"
+			}]
+			title: "Even faster smelting times"
+			x: -4.5d
+			y: -6.0d
+		}
+		{
+			dependencies: [
+				"226F40397AE5588B"
+				"71C5177C8B10A817"
+			]
+			description: [
+				"Using your &2millstone and encased fan,&r you can now start &2ore processing.&r This reffers to the process where you get the most out of your ores, by crushing them and either washing, crushing some more, magnetically separating, centrifuging, etc. This results into either more ore or byproducts. For now, you can only crush and wash. "
+				""
+				"Even though the chances are slim, it's still a very good ideea to set up some kind of &2processing plant,&r as it can be scaled with crushing wheels, and in the future, electric machines."
+			]
+			icon: "gtceu:crushed_iron_ore"
+			id: "378013EE661AA0CD"
+			rewards: [{
+				id: "7BB548DDB9155846"
+				item: "farmersdelight:pumpkin_slice"
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.25d
+			subtitle: "you can NEVER have too much iron"
+			tasks: [{
+				id: "05F3756D7C1715BD"
+				type: "checkmark"
+			}]
+			title: "Squeezing the most out of your ores"
+			x: 5.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["52AC234F6D748B74"]
+			description: ["Now that you got &2bronze,&r it's time for a few upgrades, specifically to your tools. A bronze pickaxe has a mining level of iron, meaning it can mine diamonds, which are needed for the &asteam macerator,&r and a shovel too."]
+			icon: {
+				Count: 1
+				id: "tconstruct:pick_head"
+				tag: {
+					Material: "tconstruct:bronze"
+				}
+			}
+			id: "18A31ABB9FAE9E69"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "495058965FE663EA"
+				table_id: 7832271172320105007L
+				type: "choice"
+			}]
+			size: 1.5d
+			subtitle: "upgrade after upgrade"
+			tasks: [
+				{
+					id: "638A2E02ACE46534"
+					item: {
+						Count: 1
+						id: "tconstruct:pick_head"
+						tag: {
+							Material: "tconstruct:bronze"
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3778979708B46D91"
+					item: {
+						Count: 1
+						id: "tconstruct:adze_head"
+						tag: {
+							Material: "tconstruct:bronze"
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Even better tools"
+			x: 22.5d
+			y: -9.0d
+		}
+		{
+			dependencies: ["5912FEFCB8618D4E"]
+			description: ["If you wish to breathe underwater or in spaces with thin air, you will need some &adiving gear.&r It's made from a diving helmet and copper backtank. The tank can be filled with air by giving it rotational power."]
+			icon: {
+				Count: 1
+				id: "create:copper_diving_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "019612CD7808B116"
+			rewards: [{
+				id: "3D85D380F0A6FE9B"
+				item: "gtceu:wood_drum"
+				type: "item"
+			}]
+			subtitle: "nice"
+			tasks: [
+				{
+					id: "47F43B0C81D21EFB"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "create:copper_backtank"
+						tag: {
+							Air: 900
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "62EEC59F7669085C"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "create:copper_diving_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Breathing where you can't"
+			x: -1.5d
+			y: -11.0d
+		}
+		{
+			dependencies: ["14A4A07CE3D7AE93"]
+			description: ["The &liron barrel&r stores as many items as the iron chest, however it is a bit more expensive."]
+			id: "38BA0860882AFAE2"
+			rewards: [{
+				id: "5CCA4D4A8C6E25D6"
+				item: "metalbarrels:copper_to_iron"
+				type: "item"
+			}]
+			subtitle: "yep"
+			tasks: [{
+				id: "0C994AB8CCFB6523"
+				item: "metalbarrels:iron_barrel"
+				type: "item"
+			}]
+			title: "Even more storage 2"
+			x: -4.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["7EA9CF2F411F1E07"]
+			description: ["With your new mixer + blaze burner setup, it's possible to make liquid mortar, which when compacted along with bricks in a basin, will give you cheaper bricks."]
+			icon: "coregregation:mortar_bucket"
+			id: "738DB7459A32A3EF"
+			rewards: [{
+				id: "29C35D053115FBF5"
+				item: {
+					Count: 1
+					id: "ceramicbucket:ceramic_bucket"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "gtceu:mortar"
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "finally, the big bad wolf will stand no chance against me!"
+			tasks: [
+				{
+					id: "0939A9498AADF924"
+					item: "coregregation:mortar_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "34AA9EE7B6F441F6"
+					type: "checkmark"
+				}
+			]
+			title: "Mass brick making"
+			x: 3.0d
+			y: 1.0d
+		}
+	]
+	title: "The mechanical age (Create)"
+}

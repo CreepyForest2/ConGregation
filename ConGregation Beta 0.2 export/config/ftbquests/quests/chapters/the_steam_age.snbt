@@ -1,0 +1,1455 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "the_steam_age"
+	group: "43FA1D497F0497A9"
+	icon: "gtceu:lp_steam_solid_boiler"
+	id: "6A28D651B7F4B1E1"
+	order_index: 2
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["7D4BA32FD05D73B9"]
+			description: ["So, you crafted your first boiler and got here. This quest chapters is here to guide you through the &lsteam age,&r as well as some other stuff you might find interesting."]
+			icon: "gtceu:lp_steam_solid_boiler"
+			id: "3BE7F4628BF66FC6"
+			rewards: [{
+				id: "3587797391F63363"
+				item: "gtceu:bronze_ingot"
+				type: "item"
+			}]
+			size: 2.0d
+			subtitle: "subtitle"
+			tasks: [{
+				id: "5167059606A8C214"
+				type: "checkmark"
+			}]
+			title: "Heads up"
+			x: 0.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["3BE7F4628BF66FC6"]
+			description: ["You may think now that you got access to bronze and some new machines, the Create ones become obsolete, but quite the opposite is true. These machines stay relevant until the &aassembler,&r a pretty expensive electric machine, so DO NOT throw them away!!!!!"]
+			hide_dependent_lines: true
+			icon: "create:mechanical_mixer"
+			id: "062C1401AB5E8F50"
+			rewards: [{
+				id: "2E6A53C5BE0DA411"
+				item: "minecraft:wheat_seeds"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "just don't"
+			tasks: [{
+				id: "272CC94EDCD72A7B"
+				type: "checkmark"
+			}]
+			title: "Don't throw away your old machines!!!"
+			x: 3.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"68B9FF6C592D0DB5"
+				"3BE7F4628BF66FC6"
+			]
+			description: ["You really shouldn't underestimate the amount of bronze these machines take, so better grab some!"]
+			id: "38BC66E9C3F928BA"
+			min_required_dependencies: 1
+			rewards: [{
+				count: 4
+				id: "472CDA9B4E75D918"
+				item: "gtceu:bronze_plate"
+				type: "item"
+			}]
+			subtitle: "you know the drill"
+			tasks: [{
+				count: 32L
+				id: "564D266001C9D638"
+				item: { Count: 32, id: "gtceu:bronze_ingot" }
+				type: "item"
+			}]
+			title: "More bronze "
+			x: 5.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["38BC66E9C3F928BA"]
+			description: [
+				"This will be your first bronze machine, the &6alloy smelter.&r It is primarly used to, well, smelt alloys, but it can also be used to mold ingots into nuggets, blocks, and more."
+				""
+				"Be aware that this machine consumes a lot of steam, so be prepared!"
+			]
+			id: "078DBCE894B2C38A"
+			rewards: [{
+				count: 2
+				id: "11BA4D4C4D026A0A"
+				item: "gtceu:bronze_small_fluid_pipe"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "...what?"
+			tasks: [{
+				id: "173FAE3668379FA7"
+				item: "gtceu:lp_steam_alloy_smelter"
+				type: "item"
+			}]
+			title: "The smelter of alloys"
+			x: 7.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["078DBCE894B2C38A"]
+			description: ["Now that you have an alloy smelter, you can now make &4red alloy.&r It's used as a redstone flux conductor, so it's used in every redstone machine, including pistons, which you need."]
+			icon: "gtceu:red_alloy_ingot"
+			id: "2BC15F572CB75F8D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "1334449A1F142874"
+				table_id: 4989812382118654133L
+				type: "choice"
+			}]
+			subtitle: "redstone ingot"
+			tasks: [
+				{
+					count: 8L
+					id: "074534931BCA718B"
+					item: { Count: 8, id: "gtceu:red_alloy_ingot" }
+					type: "item"
+				}
+				{
+					id: "10ADA65F4FC553CD"
+					item: "minecraft:piston"
+					type: "item"
+				}
+			]
+			title: "Alloys and pistons"
+			x: 9.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BC15F572CB75F8D"]
+			description: ["With a &6compressor,&r you can make fireclay and material blocks, like an iron block. Yeah."]
+			id: "0134D1640AB91E36"
+			rewards: [
+				{
+					count: 4
+					id: "6031C8F5E5E4F496"
+					item: "gtceu:bronze_ingot"
+					type: "item"
+				}
+				{
+					id: "4185F03482DE3820"
+					item: "minecraft:copper_block"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "it's pretty hard coming up with titles too you know"
+			tasks: [{
+				id: "0C27CD899AA70A35"
+				item: "gtceu:lp_steam_compressor"
+				type: "item"
+			}]
+			title: "Compressing stuff"
+			x: 11.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["2BC15F572CB75F8D"]
+			description: ["With a bit of bronze, some pistons and diamonds, you can get yourself a &6macerator.&r This machine is basically 2 crushing wheels compressed into a block, and better. It can actually double the amount of ore you put in, thanks to the advanced technology of &omacerating,&r which is just a fancy term for shredding and minceing."]
+			id: "48AD62588489E53F"
+			rewards: [{
+				count: 16
+				id: "551878BC763E786E"
+				item: "gtceu:iron_dust"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "it's so slow tho"
+			tasks: [{
+				id: "476E2D813A43665E"
+				item: "gtceu:lp_steam_macerator"
+				type: "item"
+			}]
+			title: "Finally, actual 2x ore processing"
+			x: 11.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["0134D1640AB91E36"]
+			description: ["Do you still have that &n&oiron spade&r&r you got as a quest reward? Well, now that you can compress iron ingots into blocks, you can make an &aanvil&r and repair it! You can also use anvils to make a &6forge hammer.&r"]
+			icon: "minecraft:anvil"
+			id: "7CDBFBB3460C8636"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "6BE5D4A88D22C671"
+				item: "gtceu:iron_plate"
+				type: "item"
+			}]
+			subtitle: "ever wonder why your controller gets stick drift? it's because they use a deceto-"
+			tasks: [
+				{
+					count: 4L
+					id: "22260E681F05FF7A"
+					item: "minecraft:iron_block"
+					type: "item"
+				}
+				{
+					id: "691F7D97E29F7BB7"
+					item: "minecraft:anvil"
+					type: "item"
+				}
+			]
+			title: "The right to repair"
+			x: 11.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["7CDBFBB3460C8636"]
+			description: [
+				"A &6forge hammer&r is basically a big hammer that can &odislodge&r gems and others from their blocks and &agive you more plates per ingot.&r"
+				""
+				"The ratio of &9ingot to plate is 1.5/1,&r so &93 ingots give you 2 plates.&r "
+				"Later on, you can craft a &abender,&r which gives you 1 plate per ingot, but that's for another time. Overall, a must have. "
+			]
+			id: "527FAD5D80176D3F"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "3F23EA3C8947933D"
+				item: "gtceu:bronze_normal_fluid_pipe"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "if you really think about it, this is just an even bigger hammer"
+			tasks: [{
+				id: "1FF6D27B175F2EB4"
+				item: "gtceu:lp_steam_forge_hammer"
+				type: "item"
+			}]
+			title: "Less expensive plates "
+			x: 10.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["2BC15F572CB75F8D"]
+			description: ["With an &6extractor,&r you can extract rubber pulp from rubber trees and saplings and other stuff to make rubber with. "]
+			icon: "gtceu:lp_steam_extractor"
+			id: "374ADE20DDD67601"
+			rewards: [{
+				id: "3AD501CAFDD37A9F"
+				item: "farmersdelight:cooked_salmon_slice"
+				type: "item"
+			}]
+			subtitle: "ruber"
+			tasks: [
+				{
+					id: "4AB18538CBD881C0"
+					item: "gtceu:lp_steam_extractor"
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "0384BC89063C93AB"
+					item: "gtceu:raw_rubber_dust"
+					type: "item"
+				}
+			]
+			title: "Extracting stuff"
+			x: 12.0d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"14ED5A6BBD1DF58D"
+				"3BE7F4628BF66FC6"
+			]
+			description: [
+				"The next step in your journey is to obtain some &arubber, &rso that you can insulate wires into cables. However, rubber needs to be vulcanized with &6sulfur.&r "
+				""
+				"Sulfur can be found in &9blaze powder,&r but separating the sulfur from the powder requires a faster centrifuge than the one you can make right now."
+				""
+				"So, your only choice now is to get sulfur from &epyrite.&r In real life, pyrite needs to be thermally decomposed in a sealed enviroment to get suflur vapor and iron(II) sulfide, but I don't want to bloat the modpack with a million chemicals you will use just once, so &apyrite can be pyrolized directly into a primitive blast furnace for an 18% chance for sulfur dust.&r Check &dE&r&aM&r&bI&r for more info."
+			]
+			hide_dependency_lines: true
+			id: "595C5991506E512C"
+			min_width: 300
+			rewards: [{
+				count: 4
+				id: "650EB4AEBD35D8BE"
+				item: "gtceu:sulfur_dust"
+				type: "item"
+			}]
+			subtitle: "smells like rotten eggs"
+			tasks: [{
+				count: 8L
+				id: "2E8518C75AB5B502"
+				item: { Count: 32, id: "gtceu:sulfur_dust" }
+				type: "item"
+			}]
+			title: "Sulphur"
+			x: 13.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"374ADE20DDD67601"
+				"595C5991506E512C"
+			]
+			description: ["You can vulcanize some &arubber&r in your alloy smelter to get rubber ingots. These can be melted and used to make cable insulation or for other stuff."]
+			id: "2282F5D432A5C9B6"
+			rewards: [{
+				count: 4
+				id: "402C0087926FCCD4"
+				item: "gtceu:rubber_ingot"
+				type: "item"
+			}]
+			subtitle: "hard as a rock, soft as a pillow"
+			tasks: [{
+				count: 32L
+				id: "52A823C995ED1F2C"
+				item: "gtceu:rubber_ingot"
+				type: "item"
+			}]
+			title: "Rubber"
+			x: 13.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["062C1401AB5E8F50"]
+			description: ["Get some assortment of wires so that you can make some more advanced crafting materials."]
+			icon: "gtceu:copper_single_wire"
+			id: "354B7B75B4762358"
+			rewards: [{
+				count: 4
+				id: "63D606E875962E42"
+				item: "minecraft:copper_ingot"
+				type: "item"
+			}]
+			subtitle: "always be prepared"
+			tasks: [
+				{
+					count: 16L
+					id: "59889DE320BE9899"
+					item: "gtceu:copper_single_wire"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "176FC90F7841D4CF"
+					item: { Count: 16, id: "gtceu:fine_copper_wire" }
+					type: "item"
+				}
+			]
+			title: "Some basic resources"
+			x: 16.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"2282F5D432A5C9B6"
+				"062C1401AB5E8F50"
+			]
+			description: ["To transport electricity around, you will need some &awires,&r but not insulating them loses a lot of electricity over distance, so if you want your circuits to be reliable, then you need to insulate them with molten rubber and make them into cables."]
+			icon: "gtceu:tin_single_cable"
+			id: "22CDC6A11ECAC606"
+			rewards: [
+				{
+					count: 6
+					id: "390566574570B3B8"
+					item: "gtceu:red_alloy_single_cable"
+					type: "item"
+				}
+				{
+					count: 6
+					id: "4A7D3C08D72E3A06"
+					item: "gtceu:tin_single_cable"
+					type: "item"
+				}
+			]
+			subtitle: "inching closer and closer to electricity"
+			tasks: [
+				{
+					count: 16L
+					id: "7374E6AA1D45846D"
+					item: { Count: 16, id: "gtceu:tin_single_cable" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "280CC09A4FAFB9BB"
+					item: { Count: 16, id: "gtceu:red_alloy_single_cable" }
+					type: "item"
+				}
+			]
+			title: "Basic cables"
+			x: 13.5d
+			y: 7.0d
+		}
+		{
+			dependencies: [
+				"354B7B75B4762358"
+				"062C1401AB5E8F50"
+				"4704F80AEF78B951"
+			]
+			description: ["The last thing to get to truly have some kind of circuit are these materials. You might want to grab a few more than the quest calls for."]
+			icon: "gtceu:vacuum_tube"
+			id: "53B07CE1426DE99B"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "4000207849411E2F"
+				table_id: 1622597278127174632L
+				type: "choice"
+			}]
+			subtitle: "you're so close"
+			tasks: [
+				{
+					id: "2953BCED8DD1FBD1"
+					item: "gtceu:resin_printed_circuit_board"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "36D40AA97ADC4E55"
+					item: { Count: 2, id: "gtceu:resistor" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "2519676E12AA69B9"
+					item: { Count: 2, id: "gtceu:vacuum_tube" }
+					type: "item"
+				}
+			]
+			title: "More crafting materials"
+			x: 18.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"22CDC6A11ECAC606"
+				"53B07CE1426DE99B"
+			]
+			description: [
+				"Now it's the time to make yourself &aan actual electric circuit.&r With these, you can apply logic to machines, and not make them be either on or off. Congrats! "
+				""
+				"Tip: set up some kind of delpoyer setup to make these circuits, as you will need them pretty much everywhere. "
+			]
+			id: "143CD9AD72E04DAB"
+			rewards: [
+				{
+					id: "06C2DF21E35C6333"
+					item: "farmersdelight:cake_slice"
+					type: "item"
+				}
+				{
+					id: "476F4574E92496D6"
+					item: "create:deployer"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "first of many, many, many circuits"
+			tasks: [{
+				id: "074BBC4301DEB6DE"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			title: "Actual machine logic"
+			x: 14.75d
+			y: 8.75d
+		}
+		{
+			dependencies: [
+				"6838D1DA33AC327E"
+				"22CDC6A11ECAC606"
+			]
+			description: ["To make electric machines, you have to be a lot more sophisticated with your casings, so you decide to overhaul a generic machine casing by adding additional cables and slots to make a &amachine hull.&r "]
+			id: "4C907FA993E04B7E"
+			rewards: [{
+				count: 4
+				id: "7F24AF00821B6C88"
+				item: "gtceu:tin_single_cable"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "big box "
+			tasks: [{
+				id: "17B063584EF5535E"
+				item: "gtceu:lv_machine_hull"
+				type: "item"
+			}]
+			title: "A more complicated casing"
+			x: 12.0d
+			y: 8.8d
+		}
+		{
+			dependencies: [
+				"1D5EC1D6CF96516F"
+				"6838D1DA33AC327E"
+				"7D1762F7FEE1D4B7"
+			]
+			description: [
+				"This is the last stretch! "
+				"&aA wiremill&r is the first machine you want to make, because you can make &92 1x wire per ingot,&r and not vice versa. Nice!"
+			]
+			id: "5DEDE318AED68BEE"
+			rewards: [
+				{
+					id: "7B99CA27DA6D1B31"
+					item: "gtceu:lv_machine_hull"
+					type: "item"
+				}
+				{
+					id: "1B540E08893A84EF"
+					item: "farmersdelight:melon_popsicle"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "step into the future"
+			tasks: [{
+				id: "10A8C40D2DB2499E"
+				item: "gtceu:lv_wiremill"
+				type: "item"
+			}]
+			title: "You shall proceed, once again"
+			x: 13.400000000000006d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"141B5413155BE653"
+				"3CE269662218ED42"
+				"4704F80AEF78B951"
+			]
+			description: ["With a &aTinker's anvil,&r you can not only make mining hammers and excavators, which mine in a 3x3 area, but also a lot more like spears, laminar armor, the list goes on."]
+			id: "1C385D34D2E7B576"
+			optional: true
+			rewards: [{
+				id: "7C56EF578516C2C3"
+				item: {
+					Count: 1
+					id: "tconstruct:tough_binding"
+					tag: {
+						Material: "tconstruct:steel"
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "so much better"
+			tasks: [{
+				id: "7836344F47A39B09"
+				item: "tconstruct:scorched_anvil"
+				type: "item"
+			}]
+			title: "A better tool station"
+			x: 15.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["078DBCE894B2C38A"]
+			description: ["Now that you can make glass bottles, you can also make yourself a water canteen. This one in particular is able to hold 8 sips of water before it runs out. Gone are the days of water bowls!"]
+			id: "4BB8904567535315"
+			optional: true
+			rewards: [{
+				id: "0DEFE9D50C47F663"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:water"
+					}
+				}
+				type: "item"
+			}]
+			shape: "square"
+			size: 1.0d
+			subtitle: "refreshing"
+			tasks: [{
+				id: "257F9A5760B957EF"
+				item: "thirstcanteen:leather_canteen"
+				type: "item"
+			}]
+			title: "For those dog days"
+			x: 7.0d
+			y: -1.5d
+		}
+		{
+			dependencies: [
+				"14ED5A6BBD1DF58D"
+				"48AD62588489E53F"
+				"0134D1640AB91E36"
+			]
+			description: ["You have done it. You built your blast furnace, and you managed to get your strongest alloy yet, &l&8steel.&r&r Congratulations! This alloy stays relevant up until the &bMV&r-&6HV&r age (not 100% sure), and is used in many, many crafts, so you better make a metric ton of it."]
+			id: "4704F80AEF78B951"
+			rewards: [
+				{
+					id: "7F1B1FBABDCBBCF3"
+					item: "farmersdelight:sweet_berry_cheesecake_slice"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "19A99405E0AA7982"
+					item: "gtceu:steel_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "the moment I understood the weakness of my flesh..."
+			tasks: [{
+				id: "554FBB113C04B44B"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			title: "The strengh and certaninty of steel"
+			x: 18.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: [
+				"Backpacks are pretty useful. They are basically portable chests, and you can upgrade them in the future too. Plus, there are tons of upgrades for them."
+				""
+				"&bYou can also find them in dungeon chests if you're lucky. They might even be upgraded!&r"
+			]
+			id: "2A744AE600745E68"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "47BDF9D2EA13302A"
+				item: "minecraft:leather"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "hooray"
+			tasks: [{
+				id: "698538C80246B65A"
+				item: "sophisticatedbackpacks:backpack"
+				type: "item"
+			}]
+			title: "Portable storage"
+			x: 15.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["&aAugments&r are basically modifiers for your furnaces. They usually offer a positive trait, like less fuel usage, but have a trade-off, like slower smelting times. These augments turn your furnaces into blast furnaces and smokers."]
+			icon: "ironfurnaces:augment_blasting"
+			id: "217BF08961F6EC51"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "6A1F01805FE4E420"
+				item: "gtceu:flawless_coke_gem"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "again and again"
+			tasks: [
+				{
+					id: "24CB27C4E5512B2B"
+					item: "ironfurnaces:augment_blasting"
+					type: "item"
+				}
+				{
+					id: "56E09F5B08BF2232"
+					item: "ironfurnaces:augment_smoking"
+					type: "item"
+				}
+			]
+			title: "Your furnaces, but better"
+			x: 16.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["&aHeaters&r act exactly like blaze burners, with the only diffrence being that heaters need, well, heat. This can be achieved (for now) with solar plates. Keep in mind that you need quite a few solar plates to maintain a constant &6orange glow.&r"]
+			id: "077102B5B55E7CB4"
+			optional: true
+			rewards: [{
+				id: "68C0770644044430"
+				item: "create_new_age:basic_solar_heating_plate"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "fun fact: during summers, in most parts of the world, it's pretty hot"
+			tasks: [{
+				id: "25C4F799C14C74E4"
+				item: "create_new_age:heater"
+				type: "item"
+			}]
+			title: "Heating things up"
+			x: 17.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["Are you STILL finding yourself thirsty? No problem, just make a military canteen! It can hold 12 sips of water. If you need more than this, then &mmaybe stop whatever's making you so thirsty&r grab a couple more."]
+			id: "5007D5B902E36B4F"
+			optional: true
+			rewards: [{
+				id: "71DB09D097BC75BF"
+				item: {
+					Count: 1
+					id: "minecraft:potion"
+					tag: {
+						Potion: "minecraft:water"
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "sing about me, i'm dying of thirst"
+			tasks: [{
+				id: "5F46ACA36A185516"
+				item: "thirstcanteen:military_bottle"
+				type: "item"
+			}]
+			title: "More water"
+			x: 21.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: [
+				"Wish to fight your foes from a greater distance? Fear not!"
+				"With the power of steel, it's possible to make &acannons&r to hurt your enemies from afar."
+			]
+			id: "7BC67923C973D702"
+			optional: true
+			rewards: [{
+				id: "3D3A427CEDD35FBC"
+				item: {
+					Count: 1
+					id: "createbigcannons:big_cartridge"
+					tag: {
+						Power: 0
+					}
+				}
+				type: "item"
+			}]
+			size: 1.0d
+			subtitle: "nobody talk about the previous quest writing"
+			tasks: [{
+				id: "54D5ECBFF3068A80"
+				item: "createbigcannons:cannon_mount"
+				type: "item"
+			}]
+			title: "Artillery engineering"
+			x: 21.0d
+			y: 1.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["You can now craft a couple of notable Create machines. Upgrade your contraptions!"]
+			icon: "create:mechanical_arm"
+			id: "61136518715EDD8B"
+			optional: true
+			rewards: [{
+				count: 16
+				id: "62D5268772F1386C"
+				item: "gtceu:brass_ingot"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "more thingamabobs"
+			tasks: [
+				{
+					id: "22B0F0AA27F27A4D"
+					item: "create:gantry_carriage"
+					type: "item"
+				}
+				{
+					id: "3162434E87B90C9A"
+					item: "create:cart_assembler"
+					type: "item"
+				}
+				{
+					id: "45DC0CD965852DFC"
+					item: "create:elevator_pulley"
+					type: "item"
+				}
+				{
+					id: "1CB8A81B30916C70"
+					item: "create:mechanical_saw"
+					type: "item"
+				}
+				{
+					id: "5FD978BABCAD8660"
+					item: "create:mechanical_drill"
+					type: "item"
+				}
+				{
+					id: "745D395C0D503DDD"
+					item: "create:mechanical_arm"
+					type: "item"
+				}
+			]
+			title: "More Create machines"
+			x: 21.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["Find the iron furnace too slow? Unlike the gold chest, this is more reasonable. To fix this, you should make a &6gold furnace.&r The cooktime is 120 ticks, or 6 seconds, and with some augments, you can cut that time in half. A very good invesment."]
+			id: "5B086F5F3E058C07"
+			optional: true
+			rewards: [{
+				id: "7F0D311FAC0FA3D6"
+				item: "ironfurnaces:upgrade_gold"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "blazing fast"
+			tasks: [{
+				id: "060CCEEC90121784"
+				item: "ironfurnaces:gold_furnace"
+				type: "item"
+			}]
+			title: "Much faster smelting times"
+			x: 20.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["Somehow find iron chests too small? Then go ahead and grab some &6gold chests.&r A single chest has 100 slots. If you still manage to run out of space after this, I'm actually impressed."]
+			id: "0A3DC2FAE10747FE"
+			optional: true
+			rewards: [{
+				id: "1E1C699CB0CA593D"
+				item: "ironchest:iron_to_gold_chest_upgrade"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "this is getting out of hand"
+			tasks: [{
+				id: "55125DE8F9713E50"
+				item: "ironchest:gold_chest"
+				type: "item"
+			}]
+			title: "Much more storage"
+			x: 19.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["Some upgrades for your backpack you can get right now."]
+			icon: "sophisticatedbackpacks:pickup_upgrade"
+			id: "477CB6F7A37F9A58"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "0AAF2C14990AA640"
+				item: "minecraft:cooked_beef"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "it will never end"
+			tasks: [
+				{
+					id: "5897680155D94A9D"
+					item: "sophisticatedbackpacks:pickup_upgrade"
+					type: "item"
+				}
+				{
+					id: "7BE386D8C47B3819"
+					item: "sophisticatedbackpacks:filter_upgrade"
+					type: "item"
+				}
+				{
+					id: "70B926C1C152AC2C"
+					item: "sophisticatedbackpacks:compacting_upgrade"
+					type: "item"
+				}
+				{
+					id: "28364810B465EDA5"
+					item: "sophisticatedbackpacks:smelting_upgrade"
+					type: "item"
+				}
+				{
+					id: "7CCC82ACF45CB9D1"
+					item: "sophisticatedbackpacks:smoking_upgrade"
+					type: "item"
+				}
+				{
+					id: "55031B7B398C2BA0"
+					item: "sophisticatedbackpacks:crafting_upgrade"
+					type: "item"
+				}
+				{
+					id: "38C91FF1EF60A38F"
+					item: "sophisticatedbackpacks:stonecutter_upgrade"
+					type: "item"
+				}
+				{
+					id: "7C078E840099FC7B"
+					item: "sophisticatedbackpacks:jukebox_upgrade"
+					type: "item"
+				}
+				{
+					id: "67A4C992A3E9CD06"
+					item: "sophisticatedbackpacks:anvil_upgrade"
+					type: "item"
+				}
+				{
+					id: "176808002F59ACDA"
+					item: "sophisticatedbackpacks:smithing_upgrade"
+					type: "item"
+				}
+			]
+			title: "More and more"
+			x: 18.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["Now that you got steel, you can upgrade you existing bronze machines to high-pressure ones. They work faster, but use more steam. The choice is yours!"]
+			icon: "gtceu:hp_steam_solid_boiler"
+			id: "28AC2B0E85F3452A"
+			optional: true
+			rewards: [{
+				id: "010848EE6F2D2638"
+				item: "gtceu:tin_alloy_ingot"
+				type: "item"
+			}]
+			subtitle: "make sure you have enough steam"
+			tasks: [{
+				id: "7263CA6116ED44E4"
+				type: "checkmark"
+			}]
+			title: "Better machines"
+			x: 21.0d
+			y: -1.25d
+		}
+		{
+			dependencies: [
+				"4C907FA993E04B7E"
+				"143CD9AD72E04DAB"
+			]
+			description: [
+				"Your generator produces &4Redstone Flux energy (RF),&r also known as &eForge Energy (FE),&r which cannot be used in GT machines, as redstone flux is, well, redstone flux. Your machines need electricity, EU (Electrical Units). So, how do you get it? "
+				""
+				"With a &aconverter!&r It can convert &4RF&r to EU and EU to &4RF&r at a 4/1 ratio. So, 4 RF is 1 EU, and 1 EU is 4 RF."
+				""
+				"Note: while you &n&ocan&r&r get away with a 1A converter, you will run into a lot of problems later, so it's better to make a 4A or greater converter now and forget about it."
+				""
+				"&bIt's wise to check the \"Planning your power plan\" chapter.&r"
+			]
+			id: "7D1762F7FEE1D4B7"
+			rewards: [{
+				count: 4
+				id: "78201542237808EE"
+				item: "gtceu:red_alloy_single_cable"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "EU? the political and economical union in Europe?"
+			tasks: [{
+				id: "2CB3D4166578F559"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_1a_energy_converter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_4a_energy_converter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_8a_energy_converter"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_16a_energy_converter"
+							}
+						]
+					}
+				}
+				title: "Any converter"
+				type: "item"
+			}]
+			title: "Getting *actual* electricity"
+			x: 13.45d
+			y: 10.75d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["Now that you got steel and some means of mass production, you can start to work on &lfirearms.&r Yes, you read that right, &lguns.&r The more useful and powerful they are, the more expensive. For now, you only have access to a couple of handguns, but later on, you'll see how big these guns can get."]
+			id: "0091D45317FBBA99"
+			optional: true
+			rewards: [{
+				id: "7920CA76BC55B846"
+				item: {
+					Count: 1
+					id: "tacz:ammo"
+					tag: {
+						AmmoId: "tacz:45acp"
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "how the tables have turned"
+			tasks: [{
+				id: "0A91F73222791B07"
+				item: "tacz:gun_smith_table"
+				type: "item"
+			}]
+			title: "Rethinking warfare"
+			x: 16.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: ["The &2gold barrel&r stores as many items as the iron chest, however it is a bit more expensive."]
+			id: "7313140443023B3D"
+			rewards: [{
+				id: "3FB615323DD8CC90"
+				item: "metalbarrels:iron_to_gold"
+				type: "item"
+			}]
+			shape: "square"
+			subtitle: "ok man"
+			tasks: [{
+				id: "0E8C53BFD1DBC998"
+				item: "metalbarrels:gold_barrel"
+				type: "item"
+			}]
+			title: "Much more storage 2"
+			x: 19.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: [
+				"Don't want your tools needing constant repairs and maintenance? Wish something that &ojust&r works? "
+				""
+				"Well now that you have steel, you can craft yourself &bGT&r &atools.&r "
+				""
+				"They work just like Tinker's tools except they aren't customizable and vanish when broken."
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:steel_mining_hammer"
+				tag: {
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: {
+						AoEColumn: 1
+						AoELayer: 0
+						AoERow: 1
+						MaxAoEColumn: 1
+						MaxAoELayer: 0
+						MaxAoERow: 1
+						TorchPlacing: 1b
+					}
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						HarvestLevel: 3
+						MaxDamage: 1535
+						ToolSpeed: 6.0f
+					}
+					HideFlags: 2
+				}
+			}
+			id: "11E5524CC9E6C52F"
+			min_width: 250
+			optional: true
+			rewards: [
+				{
+					id: "5115DF3B02233510"
+					item: {
+						Count: 1
+						id: "gtceu:steel_hammer"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 3
+								MaxDamage: 511
+								ToolSpeed: 9.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "26D7EECB17232E8D"
+					item: {
+						Count: 1
+						id: "gtceu:steel_file"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								MaxDamage: 511
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			subtitle: "the war between Greg and the Tinker rages on"
+			tasks: [
+				{
+					id: "6A8409CB8FA1A0D8"
+					item: {
+						Count: 1
+						id: "gtceu:steel_mining_hammer"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								AoEColumn: 1
+								AoELayer: 0
+								AoERow: 1
+								MaxAoEColumn: 1
+								MaxAoELayer: 0
+								MaxAoERow: 1
+								TorchPlacing: 1b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 3
+								MaxDamage: 1535
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "52DF7EDE62860873"
+					item: {
+						Count: 1
+						id: "gtceu:steel_spade"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								AoEColumn: 1
+								AoELayer: 0
+								AoERow: 1
+								MaxAoEColumn: 1
+								MaxAoELayer: 0
+								MaxAoERow: 1
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 3
+								MaxDamage: 1535
+								ToolSpeed: 6.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "66F6078E22F41B0E"
+					item: {
+						Count: 1
+						id: "gtceu:steel_axe"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: {
+								DisableShields: 1b
+								TreeFelling: 1b
+							}
+							GT.Tool: {
+								DefaultEnchantments: [ ]
+								HarvestLevel: 3
+								MaxDamage: 511
+								ToolSpeed: 7.0f
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Not so customizable tools"
+			x: 20.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4704F80AEF78B951"]
+			description: [
+				"&aThe tool belt&r is an item that allows you to &9store your tools and quickly swap them when needed.&r A lifesaver!"
+				""
+				"&bTo add additional pouches, place both the tool belt and a pouch in an anvil and you will get your belt back with one more slot.&r"
+			]
+			id: "60919AF9ABEF1DFE"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "226CE8347944A804"
+				item: {
+					Count: 1
+					id: "gtceu:steel_screwdriver"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							DefaultEnchantments: [ ]
+							MaxDamage: 511
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "finally, a cleaner inventory"
+			tasks: [{
+				id: "7B437148D3328DAA"
+				item: "toolbelt:belt"
+				type: "item"
+			}]
+			title: "A belt for your tools"
+			x: 21.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2BC15F572CB75F8D"]
+			description: ["&aThe terminal&r is an item that allows you to automatically build multiblocks. It takes whatever blocks, hatches, etc you have in your inventory, and by right-clicking onto a multiblock controller, it will attempt to build it. "]
+			id: "4D36C0CB1511A001"
+			rewards: [{
+				id: "6030753D0668BCA0"
+				item: "culturaldelights:corn_kernels"
+				type: "item"
+			}]
+			subtitle: "comes preinstalled with the Linux kernel"
+			tasks: [{
+				id: "6C2D96326A56E8FF"
+				item: "gtceu:terminal"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["53B07CE1426DE99B"]
+			description: [
+				"&aThe configuration tool&r allows you to do a couple of stuff with your drawers, including &blocking them.&r "
+				"This means that even if the item configured to the drawer runs out, there will always be a \"ghost\" item remaining, blocking the drawer from getting any new items."
+			]
+			id: "472FFA08833B2190"
+			min_width: 250
+			rewards: [{
+				id: "449145673F570286"
+				item: "functionalstorage:framed_1"
+				type: "item"
+			}]
+			subtitle: "just lclick and rclick"
+			tasks: [{
+				id: "48888DA11B95E6F7"
+				item: "functionalstorage:configuration_tool"
+				type: "item"
+			}]
+			title: "Under lock and key"
+			x: 20.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["1C385D34D2E7B576"]
+			description: [
+				"&aThe sledge hammer&r is a tool from Tinker's construct that allows you to &bmine in a 3x3 area. You should get one ASAP!!!&r"
+				""
+				"&6Any sledge hammer made from any kind of parts should complete this quest.&r"
+			]
+			id: "6EADEA7A482D7763"
+			rewards: [{
+				id: "59541701EC9E189B"
+				item: {
+					Count: 1
+					id: "tconstruct:tool_binding"
+					tag: {
+						Material: "tconstruct:steel"
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "legendary"
+			tasks: [{
+				id: "3C285B662FD91646"
+				item: {
+					Count: 1
+					id: "tconstruct:sledge_hammer"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
+						tic_materials: [
+							"gm_construct:neutronium"
+							"gm_construct:neutronium"
+							"gm_construct:neutronium"
+							"gm_construct:neutronium"
+						]
+						tic_modifiers: [
+							{
+								level: 12
+								name: "tconstruct:reinforced"
+							}
+							{
+								level: 2
+								name: "tconstruct:smite"
+							}
+						]
+						tic_multipliers: {
+							"tconstruct:attack_damage": 1.35f
+							"tconstruct:durability": 4.0f
+							"tconstruct:mining_speed": 0.4f
+						}
+						tic_persistent: { }
+						tic_stats: {
+							"tconstruct:attack_damage": 139.05f
+							"tconstruct:attack_speed": 0.75f
+							"tconstruct:durability": 262140.0f
+							"tconstruct:harvest_tier": "minecraft:netherite"
+							"tconstruct:mining_speed": 72.0f
+						}
+						tic_volatile_data: {
+							abilities: 1
+							upgrades: 2
+						}
+					}
+				}
+				match_nbt: false
+				title: "Any sledge Hammer"
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "Hammer of the gods"
+			x: 15.5d
+			y: -6.0d
+		}
+		{
+			dependencies: ["1C385D34D2E7B576"]
+			description: [
+				"&aThe excavator&r is simillar to the sledge hammer, in a sense that it also mines 3x3. You don't need a fancy excavator for now, making it out of common materials like iron or brozne should suffice."
+				""
+				"&6Any excavator made from any kind of parts should complete this quest.&r"
+			]
+			id: "05367CBDB015B987"
+			rewards: [{
+				id: "7EFA053884805E8D"
+				item: {
+					Count: 1
+					id: "tconstruct:tough_handle"
+					tag: {
+						Material: "tconstruct:steel"
+					}
+				}
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "spoon of the gods"
+			tasks: [{
+				id: "1EBB8A7C9FDE854C"
+				item: {
+					Count: 1
+					id: "tconstruct:excavator"
+					tag: {
+						Damage: 0
+						tic_broken: 0b
+						tic_materials: [
+							"gm_construct:neutronium"
+							"gm_construct:neutronium"
+							"gm_construct:neutronium"
+							"gm_construct:neutronium"
+						]
+						tic_modifiers: [
+							{
+								level: 12
+								name: "tconstruct:reinforced"
+							}
+							{
+								level: 2
+								name: "tconstruct:knockback"
+							}
+							{
+								level: 1
+								name: "tconstruct:pathing"
+							}
+						]
+						tic_multipliers: {
+							"tconstruct:attack_damage": 1.2f
+							"tconstruct:durability": 3.75f
+							"tconstruct:mining_speed": 0.3f
+						}
+						tic_persistent: { }
+						tic_stats: {
+							"tconstruct:attack_damage": 121.8f
+							"tconstruct:durability": 245756.25f
+							"tconstruct:harvest_tier": "minecraft:netherite"
+							"tconstruct:mining_speed": 54.000004f
+						}
+						tic_volatile_data: {
+							abilities: 1
+							upgrades: 2
+						}
+					}
+				}
+				match_nbt: false
+				title: "Any excavator"
+				type: "item"
+				weak_nbt_match: true
+			}]
+			title: "Every day I'm shovelin'"
+			x: 13.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["2BC15F572CB75F8D"]
+			description: ["With &4red alloy,&r you can make &apistons,&r and with pistons, you can make &acapacity upgrades&r for your drawers. Applying it will make your drawers hold more stuff."]
+			id: "51DB5422A4194793"
+			rewards: [{
+				id: "0FBFD5B22C571E27"
+				item: "functionalstorage:copper_upgrade"
+				type: "item"
+			}]
+			subtitle: "store all of the cobble"
+			tasks: [{
+				id: "3B04CEB267FD1157"
+				item: "functionalstorage:copper_upgrade"
+				type: "item"
+			}]
+			title: "Time to upgrade your drawers"
+			x: 9.0d
+			y: 2.0d
+		}
+	]
+	title: "The steam age"
+}

@@ -1,0 +1,18 @@
+[
+  {
+    "minheight": -64,
+    "hostile": true,
+    "result": "allow"
+  },
+  {
+    "maxheight": -40,
+    "result": "deny"
+  },
+    {
+      "biome": "whythers:underground",
+      "result": "allow"
+    },
+    {
+      "result": "allow"
+    }
+  ]

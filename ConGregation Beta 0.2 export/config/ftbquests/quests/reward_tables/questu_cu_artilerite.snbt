@@ -1,0 +1,24 @@
+{
+	id: "6C54759CC19B0E58"
+	loot_size: 1
+	order_index: 11
+	rewards: [
+		{
+			item: {
+				Count: 1
+				id: "createbigcannons:powder_charge"
+				tag: { }
+			}
+		}
+		{
+			item: {
+				Count: 1
+				id: "createbigcannons:big_cartridge"
+				tag: {
+					Power: 4
+				}
+			}
+		}
+	]
+	title: "questu cu artilerite"
+}

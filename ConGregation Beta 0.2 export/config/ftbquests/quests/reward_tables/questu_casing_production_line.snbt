@@ -1,0 +1,16 @@
+{
+	id: "7CA580C3E2EAB183"
+	loot_size: 1
+	order_index: 14
+	rewards: [
+		{ count: 32, item: "kubejs:9mm_casing" }
+		{ count: 32, item: "kubejs:45acp_casing" }
+		{ count: 32, item: "kubejs:762x25_casing" }
+		{ count: 16, item: "kubejs:556x45_casing" }
+		{ count: 16, item: "kubejs:762x39_casing" }
+		{ count: 16, item: "kubejs:57x28_casing" }
+		{ count: 16, item: "kubejs:50ae_casing" }
+		{ count: 16, item: "kubejs:545x39_casing" }
+	]
+	title: "questu casing production line"
+}
