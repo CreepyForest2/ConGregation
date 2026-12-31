@@ -1,0 +1,472 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "getting_green_electricity"
+	group: "692476E1409B86FD"
+	icon: "minecraft:oak_sapling"
+	id: "441AF11B554CA1B5"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			description: ["This quest chapter is all about renewability! It will teach you how to exploit and refine all sorts of organic products."]
+			icon: "minecraft:oak_sapling"
+			id: "0DCA40515ECFE3A5"
+			rewards: [{
+				id: "3D2331F339BC3B1F"
+				item: "minecraft:spruce_sapling"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "warning: this quest chapter might be inspired by the GTNH one"
+			tasks: [{
+				id: "6327499445D18013"
+				type: "checkmark"
+			}]
+			title: "Dummy's guide to exploiting trees"
+			x: 1.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["0DCA40515ECFE3A5"]
+			description: [
+				"Getting a large amount of wood is essential going forward, as everything past this basically runs on wood. Here are a few solutions you might want to try:"
+				""
+				"-a Create powered log farm"
+				"-word accelerators from &bGregTech&r"
+				"-just regular old chopping of trees (you might want a Lumber axe or GT axe for this)"
+			]
+			icon: "minecraft:oak_log"
+			id: "38F04C15D4552629"
+			min_width: 250
+			rewards: [
+				{
+					count: 32
+					id: "75F1A1C4460D436A"
+					item: "minecraft:oak_log"
+					type: "item"
+				}
+				{
+					exclude_from_claim_all: true
+					id: "2435AB38F4C36D29"
+					table_id: 119263180890789678L
+					type: "choice"
+				}
+			]
+			subtitle: "logging in"
+			tasks: [
+				{
+					id: "6DECFDF598C18192"
+					type: "checkmark"
+				}
+				{
+					count: 256L
+					id: "0AE70D0E6B1D4F06"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					title: "Any logs"
+					type: "item"
+				}
+			]
+			title: "How 2 get log"
+			x: 1.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"38F04C15D4552629"
+				"0BB068822930A299"
+			]
+			description: [
+				"If you wish to power your LV and &bMV&r machines with the power of steam, you're gonna need a lot more charcoal than 1 coke oven makes. It's recommended you actually get &na few more&r than the quest calls for, as the excess can be used later."
+				"These coke ovens can be easily automated with &6coke oven hatches.&r Each one needs 3 of them: 1 for input, 1 for item ouput, and 1 for fluid output."
+			]
+			id: "258CB6CF14F1443E"
+			optional: true
+			rewards: [{
+				count: 32
+				id: "4AE278F559B94572"
+				item: "minecraft:charcoal"
+				type: "item"
+			}]
+			subtitle: "more"
+			tasks: [{
+				count: 9L
+				id: "2842D93EBDA80150"
+				item: { Count: 9, id: "gtceu:coke_oven" }
+				type: "item"
+			}]
+			title: "You need MOOOORE charcoal"
+			x: -0.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"258CB6CF14F1443E"
+				"4CB0EAEDA6890FE3"
+			]
+			description: [
+				"To plan your power around steam, you need &na lot&r of steam troughput."
+				"This is where &athe large boilers&r come in. One boiler can supply &912.5&r LV turbines and &63.125&r &bMV&r turbines."
+				"This means that with &9one boiler dedicated to LV&r and 2&b boilers dedicated to &bMV,&r you can reach &e12 amps&r of LV and &66 amps of&r &bMV.&r This is a lot of power to work with. "
+			]
+			id: "48D7622A92135473"
+			optional: true
+			rewards: [{
+				count: 48
+				id: "62790AC3A7CD7681"
+				item: "gtceu:exquisite_coke_gem"
+				type: "item"
+			}]
+			subtitle: "are you sure you made enough coke ovens?"
+			tasks: [{
+				count: 3L
+				id: "7E5C5A19F79B6D72"
+				item: "gtceu:bronze_large_boiler"
+				type: "item"
+			}]
+			title: "Powering your machines, with steam"
+			x: -2.5d
+			y: -6.5d
+		}
+		{
+			dependencies: [
+				"38F04C15D4552629"
+				"718DD9499D79E4A2"
+			]
+			description: [
+				"The &apyrolyze oven&r is needed to make &8wood tar,&r  the main product that you will work with going foward."
+				"It also makes a lot more charcoal than your coke ovens, but uses electricity. You could build a small boiler setup only to power the pyro oven."
+				"Anyway, you should probably make &banother one,&r as constantly borrowing it to make phenol can get annoying, and in the worst case break your setups."
+			]
+			id: "5473AC67995C703D"
+			rewards: [{
+				count: 4
+				id: "49F9869ACE741D30"
+				item: "gtceu:mv_electric_piston"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "you'll probably want another one"
+			tasks: [{
+				id: "6087ED56F4C724FF"
+				item: "gtceu:pyrolyse_oven"
+				type: "item"
+			}]
+			title: "Pyrolyzing path to the future"
+			x: 1.5d
+			y: -9.0d
+		}
+		{
+			dependencies: [
+				"5473AC67995C703D"
+				"61F0B8569435695B"
+			]
+			description: ["&8Wood tar&r is fluid needed for &6benzene,&r the main thing you'll be burning for power. You can get it directly from the &bpyrolyze oven,&r or by extracting charcoal."]
+			icon: "gtceu:wood_tar_bucket"
+			id: "011184BF56B4F37E"
+			rewards: [{
+				id: "3027E6F3E9062C82"
+				item: "gtceu:wood_tar_bucket"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "where's coal tar... wait, it's right there!"
+			tasks: [
+				{
+					id: "24FC075B867023A4"
+					item: "gtceu:wood_tar_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "083873F35F21E954"
+					type: "checkmark"
+				}
+			]
+			title: "Wood tar"
+			x: 1.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["243183F5FB16C6AB"]
+			description: ["The &bMV&r distillery is needed to distill wood tar, among other things."]
+			id: "61F0B8569435695B"
+			rewards: [{
+				id: "3448557053D73EE5"
+				item: "gtceu:distilled_water_bucket"
+				type: "item"
+			}]
+			subtitle: "and other"
+			tasks: [{
+				id: "36F04BAD7DAAD724"
+				item: "gtceu:mv_distillery"
+				type: "item"
+			}]
+			title: "Distilling wood tar"
+			x: 3.0d
+			y: -14.0d
+		}
+		{
+			dependencies: ["011184BF56B4F37E"]
+			description: ["&6Benzene&r is an aromatic hydrocarbon that's used mainly to burn for power. Later on, it will be used for other stuff."]
+			icon: "gtceu:benzene_bucket"
+			id: "3CB03CEF6A9434A4"
+			rewards: [{
+				id: "264B2878CD7B6798"
+				item: "gtceu:benzene_bucket"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.75d
+			subtitle: "there's no benzine btw"
+			tasks: [
+				{
+					id: "31E525B617BE28B2"
+					item: "gtceu:benzene_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6D438B0E1C4D79FD"
+					type: "checkmark"
+				}
+			]
+			title: "Benzene"
+			x: 5.5d
+			y: -12.5d
+		}
+		{
+			dependencies: ["38F04C15D4552629"]
+			description: [
+				"&eBio diesel&r can be an alternative to benzene. It dosen't generate as much power as &n&ediesel,&r&r but it's still a pretty good fuel. "
+				"To get &ebio diesel,&r you'll need &aseed oil.&r Consider placing some world accelerators near wheat crops, or doing building another farm."
+			]
+			icon: "gtceu:seed_oil_bucket"
+			id: "79DE8CF73C9F33E0"
+			rewards: [{
+				count: 2
+				id: "47B0910E176A16B2"
+				item: "gtceu:seed_oil_bucket"
+				type: "item"
+			}]
+			subtitle: "time for another farm then"
+			tasks: [
+				{
+					count: 128L
+					id: "0B3ADEC251E7E3FA"
+					item: { Count: 128, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					id: "1311BF4CB7C05301"
+					item: "gtceu:seed_oil_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "028CC5C401C61CB9"
+					type: "checkmark"
+				}
+			]
+			title: "The bio diesel route"
+			x: 4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"79DE8CF73C9F33E0"
+				"02E25E60AA753945"
+			]
+			description: ["&eBio diesel&r can be directly burned in generators for power, or be used for later. To make it, it also needs a tiny bit of &9sodium hydroxide,&r but this shouldn't be an issue with how small the amount is."]
+			icon: "gtceu:bio_diesel_bucket"
+			id: "5918081C2D450FF6"
+			rewards: [{
+				id: "61DFD992DBFC49D0"
+				item: "gtceu:bio_diesel_bucket"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "diesel, but biological"
+			tasks: [{
+				id: "5553936099648625"
+				item: "gtceu:bio_diesel_bucket"
+				optional_task: true
+				type: "item"
+			}]
+			title: "Bio diesel"
+			x: 8.0d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"5473AC67995C703D"
+				"0EB85A477157BC55"
+			]
+			description: [
+				"As you chop down your trees, you might notice the massive stockpile of &3saplings&r at your disposal. Well, if you're gonna chop the whole tree, might as well use the whole tree, no? "
+				"So, by compressing these saplings (or any other organic matter really), you get &9plantballs,&r which then after macerating, you get &2bio chaff&r. This bio chaff can either pyrolized or brewed with water for &abiomass,&r a pretty useful fluid to have. "
+			]
+			icon: "gtceu:biomass_bucket"
+			id: "5BD929924A264CCE"
+			min_width: 250
+			rewards: [{
+				count: 32
+				id: "7C141F9E1816AA84"
+				item: "gtceu:bio_chaff"
+				type: "item"
+			}]
+			subtitle: "the ultimate vegetable smoothie"
+			tasks: [
+				{
+					id: "59BE21AE4A2AC60E"
+					item: "gtceu:mv_compressor"
+					type: "item"
+				}
+				{
+					id: "1E496667B0C3CF07"
+					item: "gtceu:mv_macerator"
+					type: "item"
+				}
+				{
+					id: "1A5AFA829371CB83"
+					item: "gtceu:mv_brewery"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "6F2EDE55F30D5358"
+					item: "gtceu:bio_chaff"
+					type: "item"
+				}
+				{
+					id: "66926265F604669B"
+					item: "gtceu:biomass_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5A88505D46D831AF"
+					type: "checkmark"
+				}
+			]
+			title: "Biomass processing"
+			x: 4.5d
+			y: -10.0d
+		}
+		{
+			dependencies: [
+				"5BD929924A264CCE"
+				"54CF342564083A63"
+			]
+			description: [
+				"&6Ethanol&r is an alcohol derived from &dethane.&r It's used in a couple of places, such as &ebio diesel&r production."
+				""
+				"Fun fact: it's also the active ingredient in alcohol drinks!"
+			]
+			icon: "gtceu:ethanol_bucket"
+			id: "02E25E60AA753945"
+			optional: true
+			subtitle: "time to get drunk!"
+			tasks: [
+				{
+					id: "27AD7C1888844594"
+					item: "gtceu:ethanol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "395C59AE35587E67"
+					type: "checkmark"
+				}
+			]
+			title: "Ethanol"
+			x: 5.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["5BD929924A264CCE"]
+			description: [
+				"By fermenting &abiomass&r with a &2fermenter&r or making it directly in the &6pyrolyze oven,&r you get &2fermented biomass.&r It can be distilled into many useful products."
+				""
+				"&bFun fact: the fermenter is only used for this.&r"
+			]
+			icon: "gtceu:fermented_biomass_bucket"
+			id: "54CF342564083A63"
+			subtitle: "ferment it well"
+			tasks: [
+				{
+					id: "006D3896D0140A7D"
+					item: "gtceu:fermented_biomass_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "54AC40F8FA0A05FA"
+					type: "checkmark"
+				}
+			]
+			title: "Fermenting your biomass"
+			x: 8.0d
+			y: -10.0d
+		}
+		{
+			dependencies: ["54CF342564083A63"]
+			description: ["&6Methanol&r is an alcohol, derived from &4methane.&r"]
+			icon: "gtceu:methanol_bucket"
+			id: "3C549C4CD57FCDA0"
+			rewards: [{
+				id: "38263BF185476108"
+				item: "gtceu:methanol_bucket"
+				type: "item"
+			}]
+			subtitle: "more alcohol"
+			tasks: [
+				{
+					id: "18B264F90691F74A"
+					item: "gtceu:methanol_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "5A2C49F9EB41BD95"
+					type: "checkmark"
+				}
+			]
+			title: "Methanol"
+			x: 9.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["54CF342564083A63"]
+			description: ["&7Acetic acid&r is an carboxylic acid derived from ethylene. It's used to make &1etheneone&r and other stuff."]
+			icon: "gtceu:acetic_acid_bucket"
+			id: "550E9D211B4DDA2A"
+			subtitle: "will burn you"
+			tasks: [
+				{
+					id: "6833B4B865CA9197"
+					item: "gtceu:acetic_acid_bucket"
+					optional_task: true
+					type: "item"
+				}
+				{
+					id: "786DCFB45B0BB8A5"
+					type: "checkmark"
+				}
+			]
+			title: "Acetic acid"
+			x: 9.0d
+			y: -11.5d
+		}
+	]
+	title: "Getting green electricity"
+}

@@ -1,0 +1,10 @@
+{
+	id: "5B57B7E42FB61D0B"
+	loot_size: 1
+	order_index: 5
+	rewards: [
+		{ count: 32, item: "gtceu:copper_dust" }
+		{ count: 2, item: "gtceu:zinc_dust" }
+	]
+	title: "questu cu alama"
+}

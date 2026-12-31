@@ -1,0 +1,662 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "generating_power"
+	group: "692476E1409B86FD"
+	icon: "createdeco:decal_electrical"
+	id: "7BD40BAE1E0AA244"
+	order_index: 1
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["1D5EC1D6CF96516F"]
+			description: ["Below this quest you can find ways to generate power."]
+			icon: "gtceu:lv_steam_turbine"
+			id: "4EF9F989DA08DC39"
+			size: 1.5d
+			subtitle: "shaft do a spin"
+			tasks: [{
+				id: "2E3226E3604CB60E"
+				type: "checkmark"
+			}]
+			title: "How to generate power"
+			x: -2.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["1D5EC1D6CF96516F"]
+			description: ["These are your choices for making and storing power in LV."]
+			icon: "gtceu:basic_electronic_circuit"
+			id: "04011EA53B45984D"
+			size: 1.25d
+			subtitle: "only gets better from here"
+			tasks: [{
+				id: "47C783F30577B375"
+				type: "checkmark"
+			}]
+			title: "LV Power options"
+			x: -5.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"04011EA53B45984D"
+				"30B2C3255453F037"
+			]
+			description: [
+				"The &acombustion generator&r is a singleblock generator that consumes any combustion liquid to generate 1A of it's respective tier. In this case, it generates LV power."
+				""
+				"&bYou might wanna do some oil processing if you're thinking of making some.&r"
+			]
+			id: "2FD2D43CF55D559C"
+			rewards: [{
+				id: "6D57378D31DFB989"
+				item: "gtceu:oil_bucket"
+				type: "item"
+			}]
+			subtitle: "1 of the few machines u want to explode"
+			tasks: [{
+				id: "257894AC90CDD81D"
+				item: "gtceu:lv_combustion"
+				type: "item"
+			}]
+			title: "LV combustion generator"
+			x: -2.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["04011EA53B45984D"]
+			description: [
+				"The &asteam turbine&r is a singleblock generator that consumes steam to produce 1A of it's respective tier. In this case, it generates LV power."
+				""
+				"&bYou might want to consider a large bronze boiler if you plan on using these.&r"
+			]
+			id: "3778C97BD8F23F41"
+			min_width: 250
+			rewards: [{
+				id: "3BD84EB5CEFF0F4B"
+				item: "gtceu:steam_bucket"
+				type: "item"
+			}]
+			subtitle: "hot water make shaft go spin"
+			tasks: [{
+				id: "2F68B30FDDF170EE"
+				item: "gtceu:lv_steam_turbine"
+				type: "item"
+			}]
+			title: "LV steam turbine"
+			x: -2.0d
+			y: 3.5d
+		}
+		{
+			dependencies: [
+				"04011EA53B45984D"
+				"30B2C3255453F037"
+			]
+			description: [
+				"The &agas turbine&r is a singleblock generator that consumes gasses to produce 1A of it's respective tier. In this case, it generates LV power."
+				""
+				"&bYou could use benzene or LPG for these.&r"
+			]
+			id: "647EDD3FF0A98D82"
+			rewards: [{
+				id: "213A7A02DD4EDC2E"
+				item: "gtceu:lpg_bucket"
+				type: "item"
+			}]
+			subtitle: "no it dosen't work with air"
+			tasks: [{
+				id: "4101A5CBCD10381E"
+				item: "gtceu:lv_gas_turbine"
+				type: "item"
+			}]
+			title: "LV gas turbine"
+			x: -2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"04011EA53B45984D"
+				"0EB85A477157BC55"
+			]
+			description: ["The choices for power in MV are quite simillar to the ones in LV."]
+			icon: "gtceu:good_electronic_circuit"
+			id: "0BA8FCF2F7483F4E"
+			size: 1.25d
+			subtitle: "same stuff?"
+			tasks: [{
+				id: "4E77644B6E0A72CD"
+				type: "checkmark"
+			}]
+			title: "MV power options"
+			x: -5.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0BA8FCF2F7483F4E"]
+			description: ["In &6HV,&r more possibilities unlock to store and produce power. You can also transform from &bMV&r to &6HV.&r"]
+			icon: "gtceu:advanced_integrated_circuit"
+			id: "08368EA2FFFAE108"
+			size: 1.25d
+			subtitle: "lotta changes"
+			tasks: [{
+				id: "5F278D4F37B3639A"
+				type: "checkmark"
+			}]
+			title: "How to generate in HV"
+			x: -5.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["1D5EC1D6CF96516F"]
+			description: ["Below this quest you can find ways to store power."]
+			icon: "gtceu:mv_battery_hull"
+			id: "3A86D45E0E895EF8"
+			size: 1.5d
+			subtitle: "saving for later"
+			tasks: [{
+				id: "44D8E141C9359601"
+				type: "checkmark"
+			}]
+			title: "How to store power"
+			x: -8.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["04011EA53B45984D"]
+			description: ["&aBattery buffers&r allow for storage of batteries. &bEach battery takes in 2A and outputs 1A.&r So, a 4A battery buffer full of batteries can take a max of 8A and output a max of 4A."]
+			id: "05B14B17A0C015B1"
+			min_width: 250
+			rewards: [{
+				count: 5
+				id: "4B8192DC59FD89E8"
+				item: "gtceu:battery_alloy_plate"
+				type: "item"
+			}]
+			subtitle: "battery box"
+			tasks: [{
+				id: "0835C7DA70A2D8F2"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_battery_buffer_4x"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_battery_buffer_8x"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_battery_buffer_16x"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "Battery buffers"
+			x: -8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["04011EA53B45984D"]
+			description: ["LV batteries store LV power."]
+			icon: "gtceu:lv_lithium_battery"
+			id: "3AE4E0EF765614C3"
+			rewards: [{
+				id: "32059A5CFEC843E1"
+				item: "gtceu:lithium_dust"
+				type: "item"
+			}]
+			subtitle: "don't use cadmium"
+			tasks: [{
+				id: "11597C094BFE7FEF"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:batteries/lv"
+					}
+				}
+				title: "Any LV battery"
+				type: "item"
+			}]
+			title: "LV Batteries"
+			x: -8.0d
+			y: 4.0d
+		}
+		{
+			dependencies: ["0BA8FCF2F7483F4E"]
+			description: ["&bMV&r battery buffers work like the LV ones but store and output &bMV&r power."]
+			id: "05734032FA66622A"
+			rewards: [{
+				id: "10A6BCFDC4F0607B"
+				item: "gtceu:mv_battery_hull"
+				type: "item"
+			}]
+			subtitle: "same old same old"
+			tasks: [{
+				id: "73C38A8A34D1EA52"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:mv_battery_buffer_4x"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_battery_buffer_8x"
+							}
+							{
+								Count: 1b
+								id: "gtceu:mv_battery_buffer_16x"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "MV battery buffers"
+			x: -8.0d
+			y: 7.5d
+		}
+		{
+			dependencies: ["0BA8FCF2F7483F4E"]
+			description: ["&bMV&r batteries store &bMV&r power."]
+			icon: "gtceu:mv_sodium_battery"
+			id: "57218D721C0650C4"
+			rewards: [{
+				id: "0742134F4AD11131"
+				item: "gtceu:mv_lithium_battery"
+				type: "item"
+			}]
+			subtitle: "again don't use cadmium"
+			tasks: [{
+				id: "2EA71918555785C9"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "gtceu:batteries/mv"
+					}
+				}
+				title: "Any #gtceu:batteries/mv"
+				type: "item"
+			}]
+			title: "MV batteries"
+			x: -8.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["0BA8FCF2F7483F4E"]
+			description: ["The &bMV&r combustion generator works like the LV one, but generates &bMV&r power and uses 4x the amount of fuel."]
+			id: "25B98798A0B49E52"
+			rewards: [{
+				id: "03EB0A172173BE66"
+				item: "gtceu:diesel_bucket"
+				type: "item"
+			}]
+			subtitle: "like the lv one"
+			tasks: [{
+				id: "6D5FA0B25E5C0387"
+				item: "gtceu:mv_combustion"
+				type: "item"
+			}]
+			title: "MV combustion generator"
+			x: -2.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["0BA8FCF2F7483F4E"]
+			description: ["The &bMV&r steam turbine works like the LV one, but generates &bMV&r power and uses 4x the amount of steam."]
+			id: "14822322D5ADC7CB"
+			rewards: [{
+				id: "4DDF5C4E61840739"
+				item: "gtceu:steam_bucket"
+				type: "item"
+			}]
+			subtitle: "yep, like the lv one"
+			tasks: [{
+				id: "2EFDAE6CFE64E818"
+				item: "gtceu:mv_steam_turbine"
+				type: "item"
+			}]
+			title: "MV Steam turbine"
+			x: -2.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["0BA8FCF2F7483F4E"]
+			description: ["The &bMV&r gas turbine works like the LV one, but generates &bMV&r power and uses 4x the amount of fuel."]
+			id: "478E44132A1EDDDC"
+			rewards: [{
+				id: "1B2C73CEEA51FD44"
+				item: "gtceu:benzene_bucket"
+				type: "item"
+			}]
+			subtitle: "i think you get it by now"
+			tasks: [{
+				id: "43B793300E41FCAB"
+				item: "gtceu:mv_gas_turbine"
+				type: "item"
+			}]
+			title: "MV gas turbine"
+			x: -2.0d
+			y: 9.5d
+		}
+		{
+			dependencies: ["08368EA2FFFAE108"]
+			description: ["The &6HV&r combustion generator works like the &bMV&r one, but generates &bHV&r power and uses 4x the amount of fuel."]
+			id: "14C4F63260F6F329"
+			rewards: [{
+				count: 2
+				id: "6EFB2B5C81AE1559"
+				item: "gtceu:diesel_bucket"
+				type: "item"
+			}]
+			subtitle: "use diesel"
+			tasks: [{
+				id: "6DF2509B894BFB9F"
+				item: "gtceu:hv_combustion"
+				type: "item"
+			}]
+			title: "HV combustion generator"
+			x: -2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["08368EA2FFFAE108"]
+			description: ["The &6HV&r steam turbine  works like the &bMV&r one, but generates &bHV&r power and uses 4x the amount of steam."]
+			id: "100B6687F6A0D488"
+			rewards: [{
+				id: "51373491B1F0828D"
+				item: "gtceu:steam_bucket"
+				type: "item"
+			}]
+			subtitle: "use the boilers"
+			tasks: [{
+				id: "4B68A634AF8F1092"
+				item: "gtceu:hv_steam_turbine"
+				type: "item"
+			}]
+			title: "HV steam turbine"
+			x: -0.5d
+			y: 13.0d
+		}
+		{
+			dependencies: ["08368EA2FFFAE108"]
+			description: ["The &6HV&r gas turbine works like the &bMV&r one, but generates &bHV&r power and uses 4x the amount of fuel."]
+			id: "0196C12DE8EE73CA"
+			rewards: [{
+				id: "0D956298A65E89EA"
+				item: "gtceu:nitrobenzene_bucket"
+				type: "item"
+			}]
+			subtitle: "like the mv one"
+			tasks: [{
+				id: "2237FB3CAEC02EF5"
+				item: "gtceu:hv_gas_turbine"
+				type: "item"
+			}]
+			title: "HV Gas turbine"
+			x: -2.0d
+			y: 14.0d
+		}
+		{
+			dependencies: ["08368EA2FFFAE108"]
+			description: ["&6HV&r battery buffers work like &bthe&r MV ones but store and output &6HV&r power."]
+			id: "4126699DBEA43517"
+			rewards: [{
+				id: "18044AB0E42EE29F"
+				item: "gtceu:hv_battery_hull"
+				type: "item"
+			}]
+			subtitle: "this didn't change tho"
+			tasks: [{
+				id: "248AF3CA1D09C0B1"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:hv_battery_buffer_4x"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_battery_buffer_8x"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_battery_buffer_16x"
+							}
+						]
+					}
+				}
+				type: "item"
+			}]
+			title: "HV battery buffers"
+			x: -8.0d
+			y: 11.5d
+		}
+		{
+			dependencies: ["08368EA2FFFAE108"]
+			description: [
+				"The &alarge steam turbine&r is, as the name suggests, &aa large steam turbine.&r It needs a &adynamo hatch&r to output it's power. It also needs rotors. The best one in HV is the stainless steel one."
+				""
+				"&bUse the large steel boiler to supply enough steam to it.&r"
+			]
+			icon: "gtceu:steam_large_turbine"
+			id: "534072BBCC17B1DB"
+			rewards: [{
+				count: 4
+				id: "7517FF1C7680F9B5"
+				item: "gtceu:advanced_integrated_circuit"
+				type: "item"
+			}]
+			subtitle: "use the steel boiler"
+			tasks: [
+				{
+					id: "0E59BABC3384E57D"
+					item: "gtceu:steam_large_turbine"
+					type: "item"
+				}
+				{
+					count: 28L
+					id: "2A990A5DD3622832"
+					item: { Count: 28, id: "gtceu:steel_turbine_casing" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3261AB844B6C2CF5"
+					item: { Count: 2, id: "gtceu:steel_gearbox" }
+					type: "item"
+				}
+				{
+					id: "22645096A6277502"
+					item: "gtceu:hv_energy_output_hatch"
+					type: "item"
+				}
+				{
+					id: "22DEB7E8453CD228"
+					item: "gtceu:hv_input_hatch"
+					type: "item"
+				}
+				{
+					id: "67E89A2AA6B9C218"
+					item: "gtceu:hv_rotor_holder"
+					type: "item"
+				}
+				{
+					id: "5781A04FB41C76B9"
+					item: "gtceu:lv_output_hatch"
+					type: "item"
+				}
+			]
+			title: "The large steam turbine"
+			x: -0.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["08368EA2FFFAE108"]
+			description: ["&6HV&r batteries store &6HV&r power."]
+			icon: "gtceu:hv_sodium_battery"
+			id: "3646BEB9FBA94DE3"
+			rewards: [{
+				id: "369E1C85F6505A52"
+				item: "gtceu:hv_lithium_battery"
+				type: "item"
+			}]
+			subtitle: "do not use cadmium"
+			tasks: [{
+				id: "6299E7D5F4714948"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:hv_sodium_battery"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_sodium_battery"
+								tag: {
+									Charge: 1200000L
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_lithium_battery"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_lithium_battery"
+								tag: {
+									Charge: 1800000L
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_cadmium_battery"
+							}
+							{
+								Count: 1b
+								id: "gtceu:hv_cadmium_battery"
+								tag: {
+									Charge: 1600000L
+								}
+							}
+						]
+					}
+				}
+				title: "Any HV battery"
+				type: "item"
+			}]
+			title: "HV batteries"
+			x: -8.0d
+			y: 12.5d
+		}
+		{
+			dependencies: ["08368EA2FFFAE108"]
+			description: ["The &cenergium crystal&r is a &6HV&r battery that stores more power than traditional batteries."]
+			id: "1C5859BA4D2290C3"
+			rewards: [{
+				count: 10
+				id: "63C4E288CC53D7F1"
+				item: "gtceu:energium_dust"
+				type: "item"
+			}]
+			subtitle: "things have changed"
+			tasks: [{
+				id: "0AF309C343A1671C"
+				item: {
+					Count: 1
+					id: "gtceu:energy_crystal"
+					tag: {
+						Charge: 6400000L
+					}
+				}
+				type: "item"
+			}]
+			x: -8.0d
+			y: 13.5d
+		}
+		{
+			dependencies: ["7D1762F7FEE1D4B7"]
+			description: [
+				"Before you begin your second industrial revolution, we need to talk about &apower.&r"
+				""
+				"While any amount of &4RF&r can be sent into any &4RF&r compatible machine, things work very differently with &3GT&r machines."
+				""
+				"{@pagebreak}"
+				"For starters, cables &6lose the energy they recieve&r over distances, even if they are insulated. You can check the tooltip of these cables to check how much energy is lost per block. "
+				""
+				"The only cables that do not lose energy are &csuperconductors,&r but these are pretty expensive and complicated to make. "
+				""
+				"{@pagebreak}"
+				"Second, sending &4too much energy or too many amps&r into a wire/cable will burn it out!"
+				"So, for example, your &24A converter&r supplies, well, &a4 amps of energy,&r so this means you have to make cables that can withstand &a4 amps or more.&r"
+				"The same can be said about energy."
+				""
+				"{@pagebreak}"
+				"Third, plugging in machines to a power grid &nwith a higher voltage than they can withstand&r with &4&lINSTANTLY&r&r blow them up!"
+				"For example, you have a LV machine, which is rated at &732EU/t.&r IF you plug it in a &bMV&r cable, with &bMV&r energy flowing through it, rated at &b128EU/t,&r the machine will blow up!"
+				""
+				"{@pagebreak}"
+				"Fourth, keep your machines away from &1moisture&r and &cheat!&r This includes water, rain, fire and lava. Failing to do so will, you guessed it, blow up your machines."
+				""
+				"{@pagebreak}"
+				"Lastly, touching un-insulated wires WILL &6burn&r you, and the higher the voltage, the greater the effect."
+			]
+			icon: "createdeco:decal_electrical"
+			id: "1D5EC1D6CF96516F"
+			min_width: 300
+			rewards: [{
+				id: "0107EC13C42D0AE3"
+				item: "minecraft:salmon"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "wall of text"
+			tasks: [{
+				id: "3CA83C01D6A11607"
+				type: "checkmark"
+			}]
+			title: "About electricity"
+			x: -4.950000000000001d
+			y: -1.05d
+		}
+		{
+			dependencies: ["0BA8FCF2F7483F4E"]
+			description: ["The LV transformer can transform 4A of LV into 1A of MV. I don't really recommend it, but it's an option."]
+			id: "462B935D17423D6D"
+			rewards: [{
+				id: "2CD329F2DB2EE66F"
+				item: "gtceu:aluminium_ingot"
+				type: "item"
+			}]
+			subtitle: "don't do this"
+			tasks: [{
+				id: "65022C9449679E42"
+				item: "gtceu:lv_transformer_1a"
+				type: "item"
+			}]
+			title: "Transforming into MV"
+			x: -4.0d
+			y: 9.5d
+		}
+	]
+	title: "Planning your power plan"
+}

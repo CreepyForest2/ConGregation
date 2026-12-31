@@ -1,0 +1,17 @@
+
+[Drinks]
+	#Defines items that will recover thirst when drunk
+	#Format: [["item-id-1", hydration-amount, quenching-amount], ["item-id-2", hydration-amount, quenching-amount], ...etc]
+	drinks = [["minecraft:potion", 6, 8], ["thirst:terracotta_water_bowl", 4, 5], ["create:builders_tea", 8, 12], ["farmersdelight:apple_cider", 8, 12], ["farmersdelight:melon_juice", 8, 12], ["farm_and_charm:strawberry_tea", 8, 12], ["farm_and_charm:strawberry_tea_cup", 4, 6], ["farm_and_charm:nettle_tea", 8, 12], ["farm_and_charm:nettle_tea_cup", 4, 6], ["farm_and_charm:ribwort_tea", 8, 12], ["farm_and_charm:ribwort_tea_cup", 4, 6], ["gtceu:purple_drink", 6, 8]]
+
+[Foods]
+	#Defines items that will recover thirst when eaten
+	#Format: [["item-id-1", hydration-amount, quenching-amount], ["item-id-2", hydration-amount, quenching-amount], ...etc]
+	foods = [["minecraft:apple", 2, 3], ["minecraft:golden_apple", 2, 3], ["minecraft:enchanted_golden_apple", 2, 3], ["minecraft:melon_slice", 4, 5], ["minecraft:carrot", 1, 2], ["minecraft:mushroom_stew", 2, 3], ["minecraft:rabbit_stew", 2, 3], ["minecraft:beetroot_soup", 5, 7], ["minecraft:beetroot", 1, 2], ["minecraft:sweet_berries", 1, 2], ["minecraft:glow_berries", 1, 2], ["minecraft:golden_carrot", 1, 2], ["farmersdelight:pumpkin_slice", 2, 1], ["farmersdelight:cabbage", 2, 4], ["farmersdelight:cabbage_leaf", 1, 2], ["farmersdelight:melon_popsicle", 4, 3], ["farmersdelight:fruit_salad", 6, 8], ["farmersdelight:tomato_sauce", 4, 5], ["farmersdelight:mixed_salad", 4, 5], ["farmersdelight:beef_stew", 4, 5], ["farmersdelight:chicken_soup", 4, 5], ["farmersdelight:vegetable_soup", 4, 5], ["farmersdelight:fish_stew", 4, 5], ["farmersdelight:pumpkin_soup", 4, 5], ["farmersdelight:baked_cod_stew", 4, 5], ["farmersdelight:noodle_soup", 4, 5], ["farmersdelight:tomato", 1, 2], ["culturaldelights:cucumber", 2, 4], ["culturaldelights:cut_cucumber", 1, 2], ["culturaldelights:picke", 2, 3], ["culturaldelights:cut_pickle", 1, 1], ["culturaldelights:smoked_tomato", 2, 2], ["culturaldelights:corn_cob", 1, 2], ["farm_and_charm:simple_tomato_soup", 4, 5], ["farm_and_charm:barley_soup", 4, 5], ["farm_and_charm:onion_soup", 4, 5], ["farm_and_charm:potato_soup", 4, 5], ["farm_and_charm:goulash", 2, 2], ["farm_and_charm:strawberry", 2, 1]]
+
+[Blacklist]
+	#A mod may have added thirst compatibility to an item via code. If you want to edit the thirst values
+	#of that item, add an entry in one of the first two lists. If instead you want to remove thirst support for that item, add an entry in this list
+	#Format: ["examplemod:example_item_1", "examplemod:example_item_2"]
+	itemsBlacklist = []
+

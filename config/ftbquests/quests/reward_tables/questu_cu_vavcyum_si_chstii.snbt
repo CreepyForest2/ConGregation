@@ -1,0 +1,11 @@
+{
+	id: "16849FA0A84933E8"
+	loot_size: 1
+	order_index: 10
+	rewards: [
+		{ item: "gtceu:vacuum_tube" }
+		{ count: 2, item: "gtceu:resistor" }
+		{ count: 4, item: "gtceu:resin_printed_circuit_board" }
+	]
+	title: "questu cu vavcyum si chstii"
+}

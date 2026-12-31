@@ -1,0 +1,1500 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "farm"
+	group: "740358A9434C7D47"
+	icon: "minecraft:bread"
+	id: "578D3603FF28D7B3"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["3C367B327B70809A"]
+			description: [
+				"In this quest chapter, you can learn how to grow and make all sorts of foods and drinks. Bon appetit!"
+				""
+				"Note that not &nevery single&r food item is here, as there would be over 200 quests."
+			]
+			icon: "farmersdelight:tomato"
+			id: "49AF026C9D84A69E"
+			rewards: [{
+				id: "4C3C84C5F0B6CB3B"
+				item: {
+					Count: 1
+					id: "minecraft:iron_hoe"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "eltitbus"
+			tasks: [{
+				id: "210D98DF2AE09EAC"
+				title: "mata"
+				type: "checkmark"
+			}]
+			title: "Introduction"
+			x: -1.5d
+			y: -0.5d
+		}
+		{
+			dependencies: [
+				"08141920617A39A0"
+				"2798B9B3818BD01D"
+			]
+			description: ["Now that you got &2dough and an oven,&r it's finally time you get that bread! You can now make sandwiches."]
+			id: "12CC34AAAFC8B691"
+			rewards: [{
+				count: 4
+				id: "00071826D7A29D11"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			subtitle: "a staple of food culture everywhere except maybe Asia idk"
+			tasks: [{
+				id: "2F2E87A80145BB1F"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			title: "Finally, bread"
+			x: 8.0d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"12CC34AAAFC8B691"
+				"6DDD5CC6173BAF7E"
+			]
+			description: ["By cutting &2bread&r into &2toast slices&r and then &otoasting&r them you get &2toast.&r Now you can make some bacon sandwiches. Phenomenal"]
+			icon: "coregregation:toast"
+			id: "73514EADC1264490"
+			rewards: [{
+				id: "49A0084F2EA66C69"
+				item: "minecraft:melon_slice"
+				type: "item"
+			}]
+			subtitle: "too bad there's no butter toast... yet"
+			tasks: [
+				{
+					count: 8L
+					id: "4AFB2F2A76B56640"
+					item: "coregregation:slice_of_bread"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "475EA35C23DBA045"
+					item: "coregregation:toast"
+					type: "item"
+				}
+			]
+			title: "Goes well with butter in the morning"
+			x: 9.0d
+			y: 8.0d
+		}
+		{
+			dependencies: ["3D190C6636B8823D"]
+			description: ["While carrots and potatoes do the job well enough, you might want something else. After all, you can only eat so many carrots (no really, try it!). So, if you seek more, go and get some &2rice, tomatoes and cabbage.&r"]
+			icon: "farmersdelight:rice"
+			id: "5F711F0012119612"
+			rewards: [{
+				count: 4
+				id: "6ABF231D1A1E5734"
+				item: "farmersdelight:rice"
+				type: "item"
+			}]
+			subtitle: "scrumptious"
+			tasks: [
+				{
+					id: "31CBF7EF9B0B293D"
+					item: "farmersdelight:cabbage_seeds"
+					type: "item"
+				}
+				{
+					id: "65693AD4F366D687"
+					item: "farmersdelight:tomato_seeds"
+					type: "item"
+				}
+				{
+					id: "7FC5D7B1D0ED8A3F"
+					item: "farmersdelight:rice"
+					type: "item"
+				}
+				{
+					id: "1D611C23E4956710"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+			]
+			title: "Some more crops"
+			x: 5.0d
+			y: -0.5d
+		}
+		{
+			dependencies: ["49AF026C9D84A69E"]
+			description: [
+				"Cutting vegetables and meat onto whatever surface you find is not very hygenic, so it's a good ideea to make a &2cutting board.&r It's really just a bunch of wood, so you can have it done in no time."
+				""
+				"&lDon't ask why it needs screws and not bolts.&r"
+			]
+			hide_dependency_lines: true
+			icon_scale: 1.25d
+			id: "6DDD5CC6173BAF7E"
+			rewards: [{
+				id: "7563D858934ACB12"
+				item: {
+					Count: 1
+					id: "gtceu:iron_knife"
+					tag: {
+						Damage: 182
+						GT.Behaviours: { }
+						GT.Tool: {
+							AttackDamage: 2.0f
+							AttackSpeed: 3.0f
+							DefaultEnchantments: [ ]
+							MaxDamage: 256
+						}
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "watch your fingers"
+			tasks: [{
+				id: "71AAE93CADA49AAB"
+				item: "farmersdelight:cutting_board"
+				type: "item"
+			}]
+			x: 3.501020408163285d
+			y: 4.001020408163264d
+		}
+		{
+			dependencies: ["5F711F0012119612"]
+			description: ["It's a good ideea to start stockpiling some produce, either for when you want to eat it or use it in other dishes. "]
+			icon: "farmersdelight:cabbage"
+			id: "6C0ECBE0D778EEED"
+			rewards: [
+				{
+					count: 4
+					id: "554D3D693DA45136"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "5E84F6A4008A8713"
+					item: "farmersdelight:tomato"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "3EA947DAAE7D217B"
+					item: "farmersdelight:onion"
+					type: "item"
+				}
+			]
+			subtitle: "winter is harsh, be prepared"
+			tasks: [
+				{
+					count: 8L
+					id: "5DADC1BD82CD4B3E"
+					item: "farmersdelight:cabbage"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7687058DAF302475"
+					item: { Count: 8, id: "farmersdelight:tomato" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "49F7A70BA141CC89"
+					item: { Count: 8, id: "farmersdelight:onion" }
+					type: "item"
+				}
+			]
+			title: "Stocking up"
+			x: 5.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["12CC34AAAFC8B691"]
+			description: ["Do normal toast sandwiches not satisfy you? Wish you had something bigger? Then get yourself some baguette sandwiches. Currently, you can make chicken and egg sandwiches with these baguette slices. "]
+			icon: "farmersdelight:chicken_sandwich"
+			id: "580F9E81FF31F932"
+			rewards: [{
+				id: "0D47AB764EDD1DE5"
+				item: "farmersdelight:apple_pie_slice"
+				type: "item"
+			}]
+			subtitle: "5 dollar footlong"
+			tasks: [
+				{
+					count: 8L
+					id: "273B945C05BA7079"
+					item: { Count: 8, id: "coregregation:cut_bread" }
+					type: "item"
+				}
+				{
+					id: "266593F558C8E997"
+					item: "farmersdelight:chicken_sandwich"
+					type: "item"
+				}
+				{
+					id: "395BB5B980E57219"
+					item: "farmersdelight:egg_sandwich"
+					type: "item"
+				}
+			]
+			title: "Sandwiches, the long way"
+			x: 6.0d
+			y: 4.5d
+		}
+		{
+			dependencies: ["08141920617A39A0"]
+			description: ["Regular dough isn't very sweet, so it isn't suibtable for sweet things, like cookies and cake. So, by adding a bit of sugar into your dough, you get sweet dough. "]
+			id: "39973416F36F6996"
+			rewards: [{
+				count: 2
+				id: "40CAD387FEF69E68"
+				item: "farmersdelight:wheat_dough"
+				type: "item"
+			}]
+			subtitle: "nice"
+			tasks: [{
+				id: "1065E1350A592279"
+				item: "farmersdelight:wheat_dough"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["49AF026C9D84A69E"]
+			description: ["It's time you put your spear to use. Go out there and hunt some animals."]
+			hide_dependency_lines: true
+			icon: "minecraft:beef"
+			id: "642B3431BF35C3FA"
+			rewards: [{
+				count: 4
+				id: "7E83DDF847D590B1"
+				item: "farmersdelight:onion"
+				type: "item"
+			}]
+			subtitle: "hunting in a videogame to imitate a succesful hunt"
+			tasks: [
+				{
+					entity: "minecraft:pig"
+					id: "07A93C1BBA8EEF3B"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "minecraft:sheep"
+					id: "02386D0460124360"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "minecraft:cow"
+					id: "7C2704753E7E67C9"
+					type: "kill"
+					value: 3L
+				}
+				{
+					entity: "minecraft:chicken"
+					id: "640267BC6FF2F515"
+					type: "kill"
+					value: 3L
+				}
+				{
+					count: 3L
+					id: "2706EA55A73793A8"
+					item: { Count: 3, id: "minecraft:porkchop" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "564FC84A5A51473B"
+					item: { Count: 3, id: "minecraft:mutton" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "65DA974B5D42F301"
+					item: { Count: 3, id: "minecraft:beef" }
+					type: "item"
+				}
+				{
+					count: 3L
+					id: "1043D5CD29715D2D"
+					item: { Count: 3, id: "minecraft:chicken" }
+					type: "item"
+				}
+			]
+			title: "Meat"
+			x: 3.5d
+			y: 6.0d
+		}
+		{
+			dependencies: [
+				"6DDD5CC6173BAF7E"
+				"642B3431BF35C3FA"
+			]
+			description: ["Time to put that knife to use! Go out there and gather some meat, then cut it into smaller pieces, to be used as ingridients."]
+			icon: "farmersdelight:beef_patty"
+			id: "4D4681944FBC141C"
+			rewards: [{
+				count: 4
+				id: "5BC2B35345C9BFA4"
+				item: "minecraft:beef"
+				type: "item"
+			}]
+			subtitle: "Yum"
+			tasks: [
+				{
+					count: 2L
+					id: "3E25E3B8D864643E"
+					item: { Count: 2, id: "farmersdelight:bacon" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5E0CF1195EEE39DB"
+					item: { Count: 2, id: "farmersdelight:minced_beef" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5D11A8E75EAB66E9"
+					item: { Count: 2, id: "farmersdelight:chicken_cuts" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "56EF31D21D3A7385"
+					item: { Count: 2, id: "farmersdelight:cooked_bacon" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "57327593E6820C42"
+					item: { Count: 2, id: "farmersdelight:beef_patty" }
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "3CFDC6C259EA4E2D"
+					item: { Count: 2, id: "farmersdelight:cooked_chicken_cuts" }
+					type: "item"
+				}
+			]
+			title: "Grilling time"
+			x: 2.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["642B3431BF35C3FA"]
+			description: ["Nothing beats the taste of a good shaorma. Not even the best hamburger, the best pizza, the best nothing. The best thing is a shaorma along with your friends."]
+			hide_dependency_lines: false
+			id: "0D2EF6692C934A87"
+			rewards: [{
+				id: "6D1D11CE3B340437"
+				item: "farm_and_charm:strawberry"
+				type: "item"
+			}]
+			subtitle: "with extra sauce"
+			tasks: [{
+				id: "46FE3BC42FA396CF"
+				item: "farmersdelight:mutton_wrap"
+				type: "item"
+			}]
+			title: "What else is there to want other than shaorma?"
+			x: 3.5d
+			y: 7.5d
+		}
+		{
+			dependencies: [
+				"5135760D48188EBE"
+				"2798B9B3818BD01D"
+			]
+			description: ["Making cake is a lengthy process, which starts with a cake base. It can be made in any mixer."]
+			icon: "createaddition:cake_base_baked"
+			id: "1522DF1AAD1EFA4C"
+			rewards: [{
+				count: 4
+				id: "7C00025E903846F4"
+				item: "minecraft:egg"
+				type: "item"
+			}]
+			subtitle: "lies!!!!!!!!!!!"
+			tasks: [
+				{
+					id: "3EAEF6FCEE08C6EB"
+					item: "createaddition:cake_base"
+					type: "item"
+				}
+				{
+					id: "02FEB62AF435470C"
+					item: "createaddition:cake_base_baked"
+					type: "item"
+				}
+			]
+			title: "The base of the cake"
+			x: 14.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1522DF1AAD1EFA4C"]
+			description: ["Scroumptious"]
+			id: "333627016EA37810"
+			rewards: [{
+				id: "6F5A5F7878FE6425"
+				item: "create:sweet_roll"
+				type: "item"
+			}]
+			subtitle: "amaizing"
+			tasks: [{
+				id: "034E2AD8C9F54008"
+				item: "minecraft:cake"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1522DF1AAD1EFA4C"]
+			description: ["Delicious"]
+			id: "70726E9EBCDA0A2F"
+			rewards: [{
+				id: "6CD4673D996671F9"
+				item: "create:chocolate_glazed_berries"
+				type: "item"
+			}]
+			subtitle: "my favourite"
+			tasks: [{
+				id: "2450957B7BB2BF16"
+				item: "createaddition:chocolate_cake"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1522DF1AAD1EFA4C"]
+			description: ["Unbelivable"]
+			id: "17CDD6C61F1C82EA"
+			rewards: [{
+				id: "686A7DF4FB8EA8CE"
+				item: "farmersdelight:honey_cookie"
+				type: "item"
+			}]
+			subtitle: "nice"
+			tasks: [{
+				id: "11B0AC67C1CC4620"
+				item: "createaddition:honey_cake"
+				type: "item"
+			}]
+			x: 15.0d
+			y: 3.0d
+		}
+		{
+			dependencies: [
+				"338C15849BC1B7D6"
+				"5E58BAA763E18749"
+				"3D190C6636B8823D"
+			]
+			description: [
+				"How can you make bread without dough? Short answer: you can't, so grab some first."
+				""
+				"By the way, this quest also requires you to complete the &2oven quest,&r as you can't really make bread without baking it first."
+				""
+				"{ \"text\": \"The oven quest:\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"338C15849BC1B7D6\" } }"
+			]
+			id: "08141920617A39A0"
+			rewards: [{
+				id: "31952CA003D55F36"
+				item: "minecraft:bread"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "every day you get closer to bread"
+			tasks: [{
+				count: 16L
+				id: "30CBA19CF708DC8E"
+				item: { Count: 16, id: "create:dough" }
+				type: "item"
+			}]
+			title: "D'oh!"
+			x: 3.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["49AF026C9D84A69E"]
+			description: ["You can't really make dishes without ingridients, can you? The most important ones &2are carrots, potatoes and wheat,&r so better find some. "]
+			icon: "minecraft:carrot"
+			id: "3D190C6636B8823D"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "0E8DBFC06FADC71A"
+				table_id: 3337560167109233393L
+				type: "choice"
+			}]
+			subtitle: "staples"
+			tasks: [
+				{
+					count: 8L
+					id: "6C6F1AB9A991774B"
+					item: { Count: 8, id: "minecraft:wheat_seeds" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "7787516DCD19F2CC"
+					item: { Count: 8, id: "minecraft:carrot" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "2FA85D65874592F1"
+					item: { Count: 8, id: "minecraft:potato" }
+					type: "item"
+				}
+			]
+			title: "Basic crops"
+			x: 3.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["49AF026C9D84A69E"]
+			description: ["The salt you probably saw in the mines needs to be extracted, washed, crushed, yada yada. It's much easier to boil water to get salt. Altough you don't get as much, you don't really need industrial amounts of salt."]
+			icon: "gtceu:tiny_salt_dust"
+			id: "5E58BAA763E18749"
+			rewards: [{
+				count: 4
+				id: "13F81BB9200F8511"
+				item: "gtceu:salt_dust"
+				type: "item"
+			}]
+			subtitle: "fun fact: there's an eastern european tale talking about why salt is needed in every dish"
+			tasks: [
+				{
+					count: 64L
+					id: "7AFD28434B5B915E"
+					item: { Count: 64, id: "coregregation:fresh_water" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "5EEC0BC06A04D78E"
+					item: { Count: 16, id: "gtceu:tiny_salt_dust" }
+					type: "item"
+				}
+			]
+			title: "The most important ingridient of them all"
+			x: 0.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some buns for all of your burger needs."]
+			id: "45C14712016A8071"
+			subtitle: "foarte tare"
+			tasks: [{
+				id: "1CBC92420A69BCE9"
+				item: "coregregation:bun"
+				type: "item"
+			}]
+			title: "Don't be such a bun!"
+			x: 15.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["49AF026C9D84A69E"]
+			description: ["If you can, make sure to grab these crops listed above, as they are used pretty often."]
+			icon: "culturaldelights:corn_cob"
+			id: "75D72E22E73C8ED8"
+			subtitle: "cool"
+			tasks: [
+				{
+					id: "5C3CE743B97CF59A"
+					item: "culturaldelights:corn_kernels"
+					type: "item"
+				}
+				{
+					id: "73733FCFB47F9CAD"
+					item: "culturaldelights:eggplant_seeds"
+					type: "item"
+				}
+				{
+					id: "5BCF8FEA85AF7909"
+					item: "culturaldelights:cucumber_seeds"
+					type: "item"
+				}
+				{
+					id: "5FDE67FFA9AEDDB8"
+					item: "culturaldelights:avocado_pit"
+					type: "item"
+				}
+			]
+			title: "Even more crops"
+			x: -5.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["75D72E22E73C8ED8"]
+			description: ["&2Oat and barley&r are used in a few recipes, but not as much as other stuff. Still, you should grab some if you stumble upon them."]
+			icon: "farm_and_charm:barley"
+			id: "4EAB7E09BB1662DB"
+			subtitle: "more and more"
+			tasks: [
+				{
+					id: "1E567CDEEE1BB53B"
+					item: "farm_and_charm:oat_seeds"
+					type: "item"
+				}
+				{
+					id: "5A8E602624C3594A"
+					item: "farm_and_charm:barley_seeds"
+					type: "item"
+				}
+			]
+			title: "Even MORE crops"
+			x: -9.5d
+			y: -0.5d
+		}
+		{
+			dependencies: ["75D72E22E73C8ED8"]
+			description: ["With the corn you just gathered, you can make some corn dough. With that, you can make some tortillias."]
+			icon: "culturaldelights:tortilla"
+			id: "7289D2801EB40770"
+			subtitle: "nice"
+			tasks: [
+				{
+					id: "0039A04B4CEA5081"
+					item: "culturaldelights:corn_dough"
+					type: "item"
+				}
+				{
+					id: "7349CBAFD1D03850"
+					item: "culturaldelights:tortilla"
+					type: "item"
+				}
+			]
+			title: "Tortillias"
+			x: -4.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["7289D2801EB40770"]
+			description: ["Some tortillia chips. Don't snack too hard on those!"]
+			id: "158AF662678559E8"
+			subtitle: "yum"
+			tasks: [{
+				id: "7E4F4F1CC3177D32"
+				item: "culturaldelights:tortilla_chips"
+				type: "item"
+			}]
+			x: -2.5d
+			y: 1.0d
+		}
+		{
+			dependencies: [
+				"75D72E22E73C8ED8"
+				"7289D2801EB40770"
+			]
+			id: "63BC50BF00DFD4F9"
+			subtitle: "i've ever eaten"
+			tasks: [{
+				id: "50922EE206822B89"
+				item: "culturaldelights:beef_burrito"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["75D72E22E73C8ED8"]
+			description: ["A burger with some smoked eggplant instead of a beef patty. For all of the vegans out there!"]
+			id: "04E9D43811BE2FAF"
+			subtitle: "probably tastes better than it looks"
+			tasks: [{
+				id: "2860DECC3144171A"
+				item: "culturaldelights:eggplant_burger"
+				type: "item"
+			}]
+			x: -5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["75D72E22E73C8ED8"]
+			description: ["A salad made with some corn, avocado, tomatoes and cucumber. Not much else to say."]
+			id: "31B8A3EF9CAEFECD"
+			subtitle: "hits hard on a cool summer night"
+			tasks: [{
+				id: "4F1AC687D3F247EE"
+				item: "culturaldelights:hearty_salad"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 2.0d
+		}
+		{
+			dependencies: ["75D72E22E73C8ED8"]
+			description: ["Sushi with cucumber. I don't know who would even come up with this, but here you go, I guess."]
+			id: "034BE2F0B9574A76"
+			subtitle: "cucumber sushi"
+			tasks: [{
+				id: "1B2FB7B8586988E7"
+				item: "culturaldelights:midori_roll"
+				type: "item"
+			}]
+			x: -7.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["75D72E22E73C8ED8"]
+			description: ["An empanada is a baked pastry filled with vegetables, meat and cheese. The more you know!"]
+			id: "56830C7AC490E600"
+			subtitle: "really nice"
+			tasks: [{
+				id: "5D79C1091C534E63"
+				item: "culturaldelights:empanada"
+				type: "item"
+			}]
+			x: -5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["75D72E22E73C8ED8"]
+			description: ["A taco with some chicken. If you really like chicken, here you go!"]
+			id: "490A31B9EC0D36F3"
+			subtitle: "a bit unusual"
+			tasks: [{
+				id: "472C267E5E2E29E3"
+				item: "culturaldelights:chicken_taco"
+				type: "item"
+			}]
+			x: -7.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some barley soup, with a boiled egg and potatoes."]
+			id: "7B081C788D02ED39"
+			subtitle: "waiter, waiter! there's an egg in my soup"
+			tasks: [{
+				id: "73B32B1994BEF81D"
+				item: "farm_and_charm:barley_soup"
+				type: "item"
+			}]
+			x: -5.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["4EAB7E09BB1662DB"]
+			description: ["Some oatmeal with sour cream sweeted with sugar and strawberries. Yep."]
+			id: "444FD3D7FBA97F43"
+			subtitle: "solid option for breakfast"
+			tasks: [{
+				id: "1AD15FC92FDED039"
+				item: "farm_and_charm:oatmeal_with_strawberries"
+				type: "item"
+			}]
+			x: -9.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["45C14712016A8071"]
+			description: ["Your classic hamburger. You can never go wrong with it!"]
+			id: "5FD2D63BF8F2B980"
+			subtitle: "a classic"
+			tasks: [{
+				id: "1AF69700E7169F28"
+				item: "farmersdelight:hamburger"
+				type: "item"
+			}]
+			x: 16.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["45C14712016A8071"]
+			description: ["A burger with some chicken instead of a beef patty. To be honest, this is probably tastier."]
+			id: "4174838A49A01289"
+			subtitle: "better than beef"
+			tasks: [{
+				id: "06A76F4C93C8B24B"
+				item: "delightfulburgers:chicken_burger"
+				type: "item"
+			}]
+			x: 16.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["45C14712016A8071"]
+			description: ["A burger 2 beef patties. You must really like meat, huh?"]
+			id: "364EDD3C6C43E4AB"
+			subtitle: "meaty"
+			tasks: [{
+				id: "1279CE1BDFEFED48"
+				item: "delightfulburgers:double_patty_burger"
+				type: "item"
+			}]
+			x: 14.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["45C14712016A8071"]
+			description: ["A burger with some bacon instead of a beef patty. For when you really like pork."]
+			id: "4BFDEACEE09ED048"
+			subtitle: "i'm running out of adjectives"
+			tasks: [{
+				id: "568DC0D96392270E"
+				item: "delightfulburgers:bacon_burger"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["73514EADC1264490"]
+			id: "35285168A9873886"
+			tasks: [{
+				id: "004629142E96F2E5"
+				item: "farmersdelight:bacon_sandwich"
+				type: "item"
+			}]
+			x: 10.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["73514EADC1264490"]
+			id: "3AE87E2BE2B1C3BB"
+			tasks: [{
+				id: "1E8E3DE3F4EBF999"
+				item: "culturaldelights:mutton_sandwich"
+				type: "item"
+			}]
+			x: 9.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["73514EADC1264490"]
+			id: "51076205C6E56A8F"
+			tasks: [{
+				id: "1BF785F34A1F2ABE"
+				item: "delightfulsandwich:bacon_and_egg_sandwich"
+				type: "item"
+			}]
+			x: 8.5d
+			y: 10.0d
+		}
+		{
+			dependencies: ["73514EADC1264490"]
+			id: "3D390CCF51742D29"
+			tasks: [{
+				id: "6676E9A04FB2A441"
+				item: "delightfulsandwich:tomato_and_lettuce_sandwich"
+				type: "item"
+			}]
+			x: 7.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["73514EADC1264490"]
+			description: ["Some avocado toast."]
+			id: "10AA33A8307FCCFE"
+			tasks: [{
+				id: "55F6A41A398CBBC9"
+				item: "culturaldelights:avocado_toast"
+				type: "item"
+			}]
+			title: "ok"
+			x: 6.0d
+			y: 8.0d
+		}
+		{
+			dependencies: [
+				"49AF026C9D84A69E"
+				"2A21FA66B55A8963"
+			]
+			description: ["Here are some things you can do with the cooking pot. Happy cooking!"]
+			icon: "coregregation:cooking_pot"
+			id: "3BF48FBAEC5FBFE3"
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "more than just soup"
+			tasks: [{
+				id: "461A352F522E1474"
+				type: "checkmark"
+			}]
+			title: "What the pot unlocks"
+			x: -1.5d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Say what you want about the hungarians, but they sure make some delicious food. The goulash is a tomato soup loaded with meat and vegetables."]
+			id: "0CF64DBFB188DB87"
+			subtitle: "so nice"
+			tasks: [{
+				id: "34AB5A03D396C457"
+				item: "farm_and_charm:goulash"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Pasta with meatballs."]
+			id: "435444B0F9205317"
+			subtitle: "cool"
+			tasks: [{
+				id: "746CCC2EB5D0B8B3"
+				item: "farmersdelight:pasta_with_meatballs"
+				type: "item"
+			}]
+			x: -4.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some onion soup."]
+			id: "0D1CB5CE5B6338A4"
+			tasks: [{
+				id: "6832FBD24732F9B8"
+				item: "farm_and_charm:onion_soup"
+				type: "item"
+			}]
+			x: -3.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some polenta. A delicacy here in Romania!"]
+			id: "2F74A25D64F0744F"
+			subtitle: "this along with sour cream"
+			tasks: [{
+				id: "2165CFC14C7BB173"
+				item: "farm_and_charm:corn_grits"
+				type: "item"
+			}]
+			x: -2.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some boiled rice with mushrooms."]
+			id: "38DEA8D769893A69"
+			tasks: [{
+				id: "3D8D70FCBB015B17"
+				item: "farmersdelight:mushroom_rice"
+				type: "item"
+			}]
+			x: -1.0d
+			y: -7.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some beef stew."]
+			id: "62B2BFFB70447862"
+			tasks: [{
+				id: "0F148081E2EBB6B4"
+				item: "farmersdelight:beef_stew"
+				type: "item"
+			}]
+			x: 0.0d
+			y: -7.0d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some chicken soup."]
+			id: "53638918788F407B"
+			tasks: [{
+				id: "511E7B1CC077E882"
+				item: "farmersdelight:chicken_soup"
+				type: "item"
+			}]
+			x: 1.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some noodles with vegetables."]
+			id: "107E37FDDF34E489"
+			tasks: [{
+				id: "02AA109D9A8F2794"
+				item: "farmersdelight:vegetable_noodles"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some pasta with onion sauce."]
+			id: "22907997C50A2AA5"
+			tasks: [{
+				id: "745D02848079EF43"
+				item: "farm_and_charm:pasta_with_onion_sauce"
+				type: "item"
+			}]
+			x: 2.0d
+			y: -4.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some strawberry tea, altough with the amount of sugar added, it's more of a straberry juice. Anyway, I'm sure you will enjoy it!"]
+			id: "1E1D45EC5BC8BFB3"
+			subtitle: "not really tea but what can you do"
+			tasks: [{
+				id: "10C6883076944F43"
+				item: "farm_and_charm:strawberry_tea"
+				type: "item"
+			}]
+			x: 1.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some nettle tea."]
+			id: "597125E2FCBE0820"
+			tasks: [{
+				id: "7880FC88F27EDF58"
+				item: "farm_and_charm:nettle_tea"
+				type: "item"
+			}]
+			x: 0.5d
+			y: -3.0d
+		}
+		{
+			dependencies: ["3BF48FBAEC5FBFE3"]
+			description: ["Some ribwort tea. "]
+			id: "1490468EEEE48365"
+			subtitle: "get those glasses out"
+			tasks: [{
+				id: "0F7F549171DFE4E7"
+				item: "farm_and_charm:ribwort_tea"
+				type: "item"
+			}]
+			x: -4.5d
+			y: -3.5d
+		}
+		{
+			dependencies: [
+				"39973416F36F6996"
+				"08141920617A39A0"
+				"338C15849BC1B7D6"
+			]
+			description: ["With your oven, you can now make a lot of new food, so enjoy!"]
+			icon: "coregregation:oven"
+			id: "2798B9B3818BD01D"
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "wake and bake"
+			tasks: [{
+				id: "6B4E880280A86DF5"
+				type: "checkmark"
+			}]
+			title: "What the oven unlocks"
+			x: 11.0d
+			y: 1.5d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some barley with potato and vegetables."]
+			id: "4849A79D75BB1A8B"
+			subtitle: "awsome"
+			tasks: [{
+				id: "16D18797385D7255"
+				item: "farm_and_charm:barley_patties_with_potatoes"
+				type: "item"
+			}]
+			x: 9.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some cooked beef patties with vegetables."]
+			id: "0638EA3BD9A042B1"
+			subtitle: "looks so delicious"
+			tasks: [{
+				id: "327819CF6A8A87FF"
+				item: "farm_and_charm:beef_patty_with_vegetables"
+				type: "item"
+			}]
+			x: 10.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some cooked chicken with vegetables."]
+			id: "3D1AD7231663584C"
+			subtitle: "a delicacy"
+			tasks: [{
+				id: "4B16BF52F3248856"
+				item: "farm_and_charm:roasted_chicken"
+				type: "item"
+			}]
+			x: 11.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some roasted corn. These along with a calm summer afternoon are simply divine."]
+			id: "33D2895523F131B3"
+			subtitle: "this hits different in the summer"
+			tasks: [{
+				id: "7B69B94E3D0F1491"
+				item: "farm_and_charm:roasted_corn"
+				type: "item"
+			}]
+			x: 12.0d
+			y: -1.5d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some cooked salmon with vegetables."]
+			id: "7580FCF480959784"
+			subtitle: "nice"
+			tasks: [{
+				id: "46D3F36F80F66CC6"
+				item: "farm_and_charm:cooked_salmon"
+				type: "item"
+			}]
+			x: 13.0d
+			y: -1.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some cooked cod with vegetables."]
+			id: "78EC08582D133A36"
+			subtitle: "ecin"
+			tasks: [{
+				id: "1D8F4CE7591F877B"
+				item: "farm_and_charm:cooked_cod"
+				type: "item"
+			}]
+			title: "Cooked salmon"
+			x: 13.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Yep"]
+			id: "1DC8B89C1C8DB91D"
+			subtitle: "what a mouthful"
+			tasks: [{
+				id: "49E22FA7038ABE73"
+				item: "farm_and_charm:chicken_wrapped_in_bacon"
+				type: "item"
+			}]
+			x: 12.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some cooked lamb sclices with corn and vegetables."]
+			id: "4469CF7F249694C6"
+			subtitle: "looks really nice"
+			tasks: [{
+				id: "0298097DB201BC42"
+				item: "farm_and_charm:lamb_with_corn"
+				type: "item"
+			}]
+			x: 12.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some baked lamb with vegetables."]
+			id: "5A6C0C0965C76C25"
+			subtitle: "oh yea"
+			tasks: [{
+				id: "5303ED4DDD5905E4"
+				item: "farm_and_charm:baked_lamb_ham"
+				type: "item"
+			}]
+			x: 11.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Some cooked rabbit stuffed with vegetables."]
+			id: "013804406B1E7E16"
+			subtitle: "delicious"
+			tasks: [{
+				id: "36F8800ABF79CE11"
+				item: "farm_and_charm:stuffed_rabbit"
+				type: "item"
+			}]
+			x: 10.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Bread made with more dough and water. Farmer bread, the best bread!"]
+			id: "009A9F998A8B678D"
+			subtitle: "the best bread"
+			tasks: [{
+				id: "398CD2DBDBD180F5"
+				item: "farm_and_charm:farmers_bread"
+				type: "item"
+			}]
+			x: 8.0d
+			y: 3.0d
+		}
+		{
+			dependencies: ["2798B9B3818BD01D"]
+			description: ["Just like grandma used to make! A strawberry cake."]
+			id: "6EE6C4A0FED9D9A5"
+			subtitle: "sweet"
+			tasks: [{
+				id: "2991280B549C30A1"
+				item: "farm_and_charm:grandmothers_strawberry_cake"
+				type: "item"
+			}]
+			x: 13.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["49AF026C9D84A69E"]
+			description: [
+				"Waiting for those materials to make? Then how about you start making some wine? It is a pretty interesting process, and it starts with the items listed above. "
+				""
+				"For more information, please look up a video about the mod \"Let's do: Vinery\" on the internet, as I would probably just explain it wrong."
+				""
+				"Note: this mod will 100% be overhauled in update 0.2.1, so stay tuned!"
+			]
+			icon: "vinery:fermentation_barrel"
+			id: "2933A67B6813F80F"
+			subtitle: "time to get drunk"
+			tasks: [
+				{
+					id: "5E0EB22E918E5845"
+					item: "vinery:grapevine_pot"
+					type: "item"
+				}
+				{
+					id: "6A4DAB3F3132EBB7"
+					item: "vinery:fermentation_barrel"
+					type: "item"
+				}
+			]
+			title: "Making wine"
+			x: -1.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["2933A67B6813F80F"]
+			id: "3007DF654691B61F"
+			tasks: [{
+				id: "62C1C2A081F6FE2B"
+				item: {
+					Count: 1
+					id: "vinery:cherry_wine"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: 0.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2933A67B6813F80F"]
+			id: "3DCB8C0E881B4836"
+			tasks: [{
+				id: "6A8B8CD0D4954D4D"
+				item: {
+					Count: 1
+					id: "vinery:noir_wine"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -0.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2933A67B6813F80F"]
+			id: "1FFA9DC03B9B942B"
+			tasks: [{
+				id: "5FEB94A1310300FE"
+				item: {
+					Count: 1
+					id: "vinery:apple_wine"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -1.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["2933A67B6813F80F"]
+			id: "5FAE668FB3A6AB2A"
+			tasks: [{
+				id: "177E134CFD5AC834"
+				item: {
+					Count: 1
+					id: "vinery:clark_wine"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -2.5d
+			y: 6.0d
+		}
+		{
+			dependencies: ["2933A67B6813F80F"]
+			id: "5B185C47F673581B"
+			tasks: [{
+				id: "7012E5DACC03B12E"
+				item: {
+					Count: 1
+					id: "vinery:solaris_wine"
+					tag: { }
+				}
+				type: "item"
+			}]
+			x: -3.5d
+			y: 5.5d
+		}
+		{
+			dependencies: ["2933A67B6813F80F"]
+			icon: "vinery:oak_wine_rack_big"
+			id: "1A30682615F7B87F"
+			tasks: [{
+				id: "0F67C68D6C71B531"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "vinery:oak_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:oak_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:oak_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:spruce_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:spruce_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:spruce_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:birch_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:birch_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:birch_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:jungle_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:jungle_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:jungle_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:acacia_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:acacia_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:acacia_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:dark_oak_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:dark_oak_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:dark_oak_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:mangrove_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:mangrove_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:mangrove_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:bamboo_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:bamboo_wine_rack_big"
+							}
+							{
+								Count: 1b
+								id: "vinery:bamboo_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:cherry_wine_rack_small"
+							}
+							{
+								Count: 1b
+								id: "vinery:cherry_wine_rack_mid"
+							}
+							{
+								Count: 1b
+								id: "vinery:cherry_wine_rack_big"
+							}
+						]
+					}
+				}
+				title: "Any wine rack"
+				type: "item"
+			}]
+			x: -4.0d
+			y: 4.5d
+		}
+	]
+	title: "Reaping what you sow"
+}

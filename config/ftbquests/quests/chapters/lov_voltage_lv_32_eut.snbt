@@ -1,0 +1,3511 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "lov_voltage_lv_32_eut"
+	group: "43FA1D497F0497A9"
+	icon: "gtceu:aluminium_ingot"
+	id: "1DCD5AE704B5A284"
+	order_index: 3
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["4747028B9DFAE7D3"]
+			description: [
+				"Before you continue on with your rapidly expanding roster of machines, you should first get some supplies."
+				""
+				"&bYou should put about 1 stack of copper on circuit 1 in the wiremill, another stack of copper on circuit 3, and a stack of tin on circuit 1. While this might seem like total overkill, you'll see how quickly these materials vanish.&r"
+			]
+			icon: "gtceu:lv_electric_motor"
+			id: "51B0CA08F2848303"
+			rewards: [{
+				count: 8
+				id: "5CB719E4F9C54083"
+				item: "gtceu:lv_electric_motor"
+				type: "item"
+			}]
+			subtitle: "always be prepared"
+			tasks: [
+				{
+					count: 32L
+					id: "565BB8230E7AD56F"
+					item: { Count: 32, id: "gtceu:copper_single_wire" }
+					type: "item"
+				}
+				{
+					count: 32L
+					id: "4E37200E2B878F06"
+					item: { Count: 32, id: "gtceu:tin_single_wire" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "20470F1E032BEE75"
+					item: { Count: 16, id: "gtceu:steel_plate" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "777CE1AAE8503FF3"
+					item: { Count: 4, id: "gtceu:basic_electronic_circuit" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "266F13C1AAA17753"
+					item: { Count: 4, id: "gtceu:lv_electric_motor" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "6EF758F6D87A1D78"
+					item: { Count: 8, id: "gtceu:rubber_plate" }
+					type: "item"
+				}
+			]
+			title: "But first, some materials"
+			x: 0.5d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"51B0CA08F2848303"
+				"00FCA7C003C4E61D"
+			]
+			description: [
+				"It's a piston, but smaller and electric. idk"
+				""
+				"&3You better get used to recipes like this.&r"
+			]
+			id: "1A06F888E14F02AF"
+			rewards: [
+				{
+					id: "7E92A5550A6926BF"
+					item: "gtceu:small_steel_gear"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "5447602EE53AF6C8"
+					item: "gtceu:steel_plate"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "one must imagine yourself happy"
+			tasks: [{
+				id: "539E21442A40C7BC"
+				item: "gtceu:lv_electric_piston"
+				type: "item"
+			}]
+			title: "This sucks: 3"
+			x: 8.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: [
+				"&aThe bender&r is a &n&6legendary&r&r machine that will finally give you &91:1 ingot to plate ratios.&r Gone are the days of wasting material!"
+				""
+				"Not only that, but it also can also make foils significantly cheaper, &9the ingot to foil ratio being 1:4.&r"
+				""
+				"&9And make cheaper springs too!&r"
+				""
+				"&bForget everything and grab one now!&r"
+			]
+			id: "26D7AED7D4E90D98"
+			min_width: 300
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "about time"
+			tasks: [{
+				id: "69456DA4984CDAE9"
+				item: "gtceu:lv_bender"
+				type: "item"
+			}]
+			title: "Finally, cheap plates"
+			x: 8.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["26D7AED7D4E90D98"]
+			description: [
+				"&aThe lathe&r is a machine that spins a rod tipped with diamond dust really fast to carve something in a circular motion. "
+				""
+				"This means that it can make &9rods and get you some of the material back!&r"
+				""
+				"It can also make &9cheaper screws.&r"
+				""
+				"Overall, having one isn't a bad idea."
+			]
+			hide_dependency_lines: false
+			id: "753B6E02A442E468"
+			min_required_dependencies: 1
+			min_width: 250
+			optional: true
+			progression_mode: "linear"
+			rewards: [{
+				id: "62BFC2C5783EAE6A"
+				item: "gtceu:diamond_rod"
+				type: "item"
+			}]
+			size: 1.1d
+			subtitle: "gotta love getting some of my material back"
+			tasks: [{
+				id: "4117138F5C8DFE0F"
+				item: "gtceu:lv_lathe"
+				type: "item"
+			}]
+			title: "A bigger file"
+			x: 5.5d
+			y: -4.0d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: [
+				"&aThe robot arm&r can &nalso&r be used to &9move items&r from one container to another, however it's &n&omuch&r&r smarter than a conveyor."
+				""
+				"It allows for &9filtered I/O, white/blacklisting items, only entering a specific amount of items in a container,&r to name a few."
+				""
+				"&bIt's also used in some machine recipes.&r"
+				""
+				"{@pagebreak}"
+				""
+				"Fun fact: these were almost made as a placeable block in the world, functioning similar to Create mechanical arms."
+			]
+			id: "3138825E6A2FE21F"
+			min_width: 250
+			rewards: [{
+				id: "178DCEC8E63A2F0F"
+				item: "gtceu:basic_electronic_circuit"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "when will this end"
+			tasks: [{
+				id: "690D7543ADA51509"
+				item: "gtceu:lv_robot_arm"
+				type: "item"
+			}]
+			title: "This sucks: 4"
+			x: 12.5d
+			y: 0.0d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"&aThe electric pump&r can be used to move fluids from one tank to the other. It's also used in many machine recipes."
+				""
+				"&3They're annoying to craft, aren't they?&r "
+			]
+			id: "5F75C297C98077CD"
+			rewards: [{
+				count: 4
+				id: "3D6EAD403C130AF1"
+				item: "gtceu:bronze_normal_fluid_pipe"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "literally"
+			tasks: [{
+				id: "3266186F827E0429"
+				item: "gtceu:lv_electric_pump"
+				type: "item"
+			}]
+			title: "This sucks: 2"
+			x: 6.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["3138825E6A2FE21F"]
+			description: [
+				"&aThe assmebler&r is the &9jack of all trades:&r it can make a &nLOT&r of items. When I say a lot, I mean a &nLOT.&r There are around &n&o2000 recipes&r &rfor the assembler as of writing this, with many more to come. "
+				""
+				"Not only that, but &bmany of them&r can be made &9cheaper than in a crafting table!&r"
+				""
+				"Check the nearby quest for more info."
+				""
+				"Trust me, &byou &nWILL need&r this machine if you want to save resources."
+			]
+			id: "30B2C3255453F037"
+			min_width: 300
+			rewards: [
+				{
+					count: 2
+					id: "4F0B8321116A3F44"
+					item: "gtceu:basic_electronic_circuit"
+					type: "item"
+				}
+				{
+					id: "222DBB16B49D6EF1"
+					item: "gtceu:lv_electric_piston"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "crafting 3"
+			tasks: [{
+				id: "016A051B832FBCE5"
+				item: "gtceu:lv_assembler"
+				type: "item"
+			}]
+			title: "Assemble all the things!"
+			x: 14.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: ["The &aforge hammer,&r &9but electric.&r"]
+			id: "4023F81DE1696BA9"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "6C99BCD5F0A20B0F"
+				item: "gtceu:iron_rod"
+				type: "item"
+			}]
+			subtitle: "daring today aren't we"
+			tasks: [{
+				id: "0E4F44D31084FFC9"
+				item: "gtceu:lv_forge_hammer"
+				type: "item"
+			}]
+			title: "Stop! Hammer time"
+			x: 9.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"The&a polarizer&r is a machine that allows you to make all sorts of magnetic stuff without needing redstone."
+				""
+				"&9It also does not need any circuits,&r just some steel and cables! "
+				""
+				"Moreover, you will have to craft it sooner or later, as it's needed for MV, so better grab one now."
+				""
+				"{@pagebreak}"
+				""
+				"The old sounds from GT:NH for this machine were so cool :D"
+			]
+			id: "720875A102D74B09"
+			rewards: [{
+				count: 4
+				id: "13C3861F1FDC7E56"
+				item: "gtceu:magnetic_iron_rod"
+				type: "item"
+			}]
+			subtitle: "wwuuuuuuaaaaappp"
+			tasks: [{
+				id: "20D52CC091563B3B"
+				item: "gtceu:lv_polarizer"
+				type: "item"
+			}]
+			title: "Cheaper magnetic stuff"
+			x: 2.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"...and so little time to try out all of them. "
+				""
+				"Luckily, the &achemical reactor&r can help you with this. Basically, &9things go in, things go blub-blub, new thing come out.&r"
+			]
+			hide_dependency_lines: true
+			id: "6B93947CF7EF68D5"
+			min_width: 300
+			rewards: [{
+				id: "6ACEE3587437A44F"
+				item: "gtceu:sulfuric_acid_bucket"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "my head hurts"
+			tasks: [{
+				id: "5ED8FB07EA94CC20"
+				item: "gtceu:lv_chemical_reactor"
+				type: "item"
+			}]
+			title: "So many reactions.."
+			x: 3.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: ["&aThe compressor,&r &9but electric.&r"]
+			id: "4F7E083274DE5C68"
+			optional: true
+			rewards: [{
+				count: 9
+				id: "3482A8DD343CA096"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			subtitle: "but electric ig"
+			tasks: [{
+				id: "776244B083DFA763"
+				item: "gtceu:lv_compressor"
+				type: "item"
+			}]
+			title: "Compressing more stuff"
+			x: 7.5d
+			y: -2.0d
+		}
+		{
+			dependencies: ["4747028B9DFAE7D3"]
+			description: [
+				"While digging in the caves, you might noticed &5the mighty amethyst crab.&r It's &damethyst shards&r seem to have &elights more playful than that of any regular amethyst.&r While you were about to leave, you noticed that one said shard &bhad fallen off&r the crab, so you decied to take it to base for a closer look."
+				""
+				"Turns out, these aren't any normal amethyst shards. Upon closer inspection, you notice &4faint specks of netherrack&r scattered at the base of the shard. These shards must have managed to come all the way from &cthe Nether&r into the &aOverworld,&r where the &5amethyst crab&r picked up the shards for treasuring."
+				""
+				"&6If only you could use these almost magical properties of the shards to open the portal to the Nether...&r You would have to gather more of it, though. "
+				""
+				"&2Grab your trusty pistol, hit the caves, and face off your first boss:&r the &5Amethyst Crab.&r "
+				""
+				"&bYou are getting those shards one way or another!&r"
+			]
+			hide_dependency_lines: true
+			icon: "cataclysm:amethyst_crab_shell"
+			id: "5A3407C758DC99BE"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "70CEB3BDF9B03B6A"
+				table_id: 8946182458715391990L
+				type: "choice"
+			}]
+			subtitle: "...what the hell are you talking about?"
+			tasks: [
+				{
+					entity: "cataclysm:amethyst_crab"
+					id: "766C80A60992A464"
+					type: "kill"
+					value: 1L
+				}
+				{
+					count: 2L
+					id: "78BEC696881EFBA8"
+					item: "cataclysm:amethyst_crab_shell"
+					type: "item"
+				}
+			]
+			title: "Strange crystals only grow on moving stone"
+			x: 12.5d
+			y: 9.5d
+		}
+		{
+			dependencies: [
+				"5A3407C758DC99BE"
+				"30B2C3255453F037"
+				"7990363909FC53F8"
+			]
+			description: [
+				"With some amethyst crab shells, a certus quartz plate and some other bits and bobs, you can now make a portal activator and enter &athe Nether.&r"
+				""
+				"&bNow is not a bad idea to invest in some better ore processing.&r"
+			]
+			icon: "minecraft:netherrack"
+			id: "36B886AE2C5E5097"
+			min_width: 280
+			rewards: [
+				{
+					id: "1176673BEAAED29E"
+					item: {
+						Count: 1
+						id: "spartanweaponry:iron_spear"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1B745E1139833310"
+					item: {
+						Count: 1
+						id: "spartanshields:bronze_tower_shield"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.75d
+			subtitle: "people in the Netherlands be like"
+			tasks: [
+				{
+					id: "23AD12D1EDF23891"
+					item: "coregregation:nether_portal_activator"
+					type: "item"
+				}
+				{
+					dimension: "minecraft:the_nether"
+					id: "56AE145B0929B607"
+					type: "dimension"
+				}
+			]
+			title: "Hell under earth"
+			x: 14.5d
+			y: 9.0d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: [
+				"Another classic, &athe macerator,&r now electric. "
+				""
+				"You would be surprised to know &9how little electricity&r the macerator consumes when grinding ores. "
+				""
+				"Only 2 EU/t! &aFor reference,&r that is 20 EU per second! Comically small!"
+				""
+				"&7It can also grind up other stuff, of course.&r"
+				""
+				"&dNote that byproducts do not appear until the &6HV&r &dmacerator.&r&r"
+				""
+				"&bForget about your crushing wheels and get yourself some electric macerators!&r"
+			]
+			id: "29A8E623272E1233"
+			min_width: 250
+			optional: true
+			progression_mode: "linear"
+			rewards: [{
+				count: 16
+				id: "0201C3AD24D399AA"
+				item: "minecraft:raw_iron"
+				type: "item"
+			}]
+			subtitle: "what about my crushing wheels?"
+			tasks: [{
+				id: "4C8F56E0C9DA2A2B"
+				item: "gtceu:lv_macerator"
+				type: "item"
+			}]
+			title: "Electric millstone"
+			x: 9.5d
+			y: 2.0d
+		}
+		{
+			dependencies: [
+				"5F75C297C98077CD"
+				"1A06F888E14F02AF"
+			]
+			description: [
+				"The &aextractor and fluid solidifer&r are a duo as iconic as the &ncrafting table and furnace.&r Sure, you can use one without the other, but they are best &9paired togheter.&r"
+				""
+				"&bThe extractor&r can melt your ingots into molten material, and &bthe solidifier&r can harden it into most machine parts. This can save you a lot of material, as making parts this way is cheaper than making them by hand."
+			]
+			id: "32DA63DD0F21CBC0"
+			min_width: 250
+			optional: true
+			rewards: [{
+				count: 2
+				id: "5EE79C50AB5ECB9F"
+				item: "gtceu:empty_mold"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "Terraria reference"
+			tasks: [
+				{
+					id: "77CED8488369EE27"
+					item: "gtceu:lv_extractor"
+					type: "item"
+				}
+				{
+					id: "51B6D0E354E8DB44"
+					item: "gtceu:lv_fluid_solidifier"
+					type: "item"
+				}
+			]
+			title: "The twins"
+			x: 6.5d
+			y: 1.5d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: [
+				"&aThe sifter&r is a machine that can sift through crushed ores for a chance of various quality of crystals. "
+				""
+				"&bLater on, these will help you a lot.&r "
+			]
+			id: "16F2292C5EE3F653"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "1033EC2CD3AED4C0"
+				item: "gtceu:purified_diamond_ore"
+				type: "item"
+			}]
+			subtitle: "keep calm and keep on sifting"
+			tasks: [{
+				id: "423D7C5E56B8E0B9"
+				item: "gtceu:lv_sifter"
+				type: "item"
+			}]
+			title: "Oregon gaming 2"
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["30B2C3255453F037"]
+			description: [
+				"Now that you have an &bassembler,&r you can finally make yourself some &aelectric generators.&r These allow you to generate EU directly by supplying them with their respective fuel."
+				""
+				"However, your current coil generator setup &ncould&r produce more electricity, but in turn would need &7more resources, and a steady source of fuel.&r "
+				""
+				"Still, getting some generators isn't a bad choice. It allows for compacter setups."
+				""
+				"&bThe choice is yours.&r"
+			]
+			id: "667473F2F291CE36"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "7565B99ACC2E0922"
+				item: "gtceu:steam_bucket"
+				type: "item"
+			}]
+			size: 1.5d
+			subtitle: "are really all of your power solutions something spinning?"
+			tasks: [{
+				id: "2244E4E851FF2A35"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "gtceu:lv_steam_turbine"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_gas_turbine"
+							}
+							{
+								Count: 1b
+								id: "gtceu:lv_combustion"
+							}
+						]
+					}
+				}
+				title: "Any LV generator"
+				type: "item"
+			}]
+			title: "Making electricty in other ways"
+			x: 16.0d
+			y: 0.5d
+		}
+		{
+			dependencies: ["36B886AE2C5E5097"]
+			description: [
+				"While exploring, you might have stumbled upon some &boil sprouts.&r They are pretty useful, &ohowever&r they are filled with &5raw oil,&r a kind of oil that isn't as thick as heavy oil but isn't as thin as light oil, meaning that you can't process it now. So, where to get oil? "
+				""
+				"Luckily for you, there is plenty of &alight oilsand&r in the Nether. It can be found amongst normal oilsands, but gives &9light oil&r instead, which you can conveniently process."
+				""
+				"With this light oil, you will need a &adistillery&r to distill said oil into useful fluids, such as &esulfuric fuels.&r While these kinds of fuels alone can and will work into your generators, you should &6desulfurize&r it, as then they will produce much more electricity."
+				""
+				"Also, you will need to distill your oil into other&a hydrocarbons&r for plastics."
+				""
+				"Hope you haven't been slacking off your chemistry homework!"
+			]
+			icon: "gtceu:oil_light_bucket"
+			id: "1B6812CA1D59F211"
+			min_width: 300
+			rewards: [{
+				id: "27C526014B69E206"
+				item: "gtceu:lv_electric_pump"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "hope you got your notes ready"
+			tasks: [{
+				id: "01486AACCA26A40D"
+				title: "Petrochem"
+				type: "checkmark"
+			}]
+			title: "Introduction to petrochemistry"
+			x: 12.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["36B886AE2C5E5097"]
+			description: [
+				"While &anickel&r can't be made into much on it's own, it is used to make &3invar,&r and &6cupronickel,&r pretty versatile alloys, so better grab a lot."
+				""
+				"You &lcan&r also get it from &5ore byproducts,&r but if you need a lot of it it's easier to just go and mine for it."
+			]
+			id: "5734261C42F2A98A"
+			min_width: 230
+			progression_mode: "linear"
+			rewards: [{
+				count: 8
+				id: "7F93CD76D2F40D0D"
+				item: "gtceu:nickel_ingot"
+				type: "item"
+			}]
+			size: 1.0d
+			subtitle: "damn, I thought this was copper"
+			tasks: [{
+				count: 8L
+				id: "4102141256EB5691"
+				item: { Count: 8, id: "gtceu:nickel_ingot" }
+				type: "item"
+			}]
+			title: "Kupfernickel "
+			x: 14.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["36B886AE2C5E5097"]
+			description: ["&aCobaltite&r is an ore that can be found in the Nether. It needs to be &9roasted&r first into an &6Electric Blast Furnace&r to process further."]
+			id: "07CDF333ADDED17C"
+			min_width: 300
+			rewards: [{
+				count: 8
+				id: "6E5B7932CDB90009"
+				item: "gtceu:raw_cobaltite"
+				type: "item"
+			}]
+			subtitle: "or sapphire"
+			tasks: [{
+				count: 8L
+				id: "7F84CD66F69F4471"
+				item: { Count: 8, id: "gtceu:raw_cobaltite" }
+				type: "item"
+			}]
+			title: "Not lapis lazuli"
+			x: 16.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["36B886AE2C5E5097"]
+			description: [
+				"&aNether ores&r &9yield 2 times the amount of ore&r a normal ore does. "
+				""
+				"If you're low on materials, it might be worth the risk to venture out there and get some of that ore."
+			]
+			icon: "gtceu:netherrack_sphalerite_ore"
+			id: "55ABFAD84CB549E6"
+			min_width: 250
+			optional: true
+			rewards: [{
+				count: 4
+				id: "1B7415EF36BADF3D"
+				item: "gtceu:netherrack_iron_ore"
+				type: "item"
+			}]
+			subtitle: "get ALL the ore"
+			tasks: [{
+				id: "5D78E4CE5E4E9A93"
+				type: "checkmark"
+			}]
+			title: "High risk, high reward"
+			x: 16.5d
+			y: 9.5d
+		}
+		{
+			dependencies: ["36B886AE2C5E5097"]
+			description: ["&eSulfur&r can be found as an ore in &9the Nether.&r cool"]
+			icon: "gtceu:sulfur_dust"
+			id: "0859F57913C71632"
+			optional: true
+			rewards: [{
+				id: "02A70FEEDEF352B4"
+				item: "gtceu:small_sulfur_dust"
+				type: "item"
+			}]
+			subtitle: "mmmmm, more rotten eggs"
+			tasks: [{
+				id: "4C7ECD86DE1857CA"
+				title: "sulf"
+				type: "checkmark"
+			}]
+			title: "Easier sulfur"
+			x: 16.5d
+			y: 8.5d
+		}
+		{
+			dependencies: [
+				"1B6812CA1D59F211"
+				"467203FB362178F9"
+				"4ED960D3D04F5DFA"
+			]
+			description: [
+				"Since &braw oil&r is too thick for you to process now, you will need some &6light oil&r from &alight oilsands.&r Better grab a few more stacks of it."
+				""
+				"&bYou should probably check the \"Refining black gold\" chapter first.&r"
+			]
+			icon: "coregregation:netherrack_light_oilsands_ore"
+			id: "69BBD3C0E3F5B1DF"
+			min_width: 300
+			rewards: [{
+				count: 8
+				id: "2C83D1B7A7EB6027"
+				item: "coregregation:light_oilsands_dust"
+				type: "item"
+			}]
+			subtitle: "mmmmm, oil ore"
+			tasks: [{
+				count: 32L
+				icon: "coregregation:netherrack_light_oilsands_ore"
+				id: "6538FB5426139FF7"
+				item: {
+					Count: 1
+					id: "itemfilters:or"
+					tag: {
+						items: [
+							{
+								Count: 1b
+								id: "itemfilters:tag"
+								tag: {
+									value: "forge:ores/light_oilsands"
+								}
+							}
+							{
+								Count: 1b
+								id: "gtceu:raw_light_oilsands"
+							}
+						]
+					}
+				}
+				title: "Any light oilsands ore"
+				type: "item"
+			}]
+			title: "Your first drops of oil"
+			x: 10.0d
+			y: 13.0d
+		}
+		{
+			dependencies: ["5F75C297C98077CD"]
+			description: ["&aA distillery&r, well, &9distills liquids.&r You will primarly use it to distill your &blight oil&r into numerous other fluids."]
+			hide_dependency_lines: true
+			id: "467203FB362178F9"
+			min_width: 300
+			rewards: [{
+				id: "39756DB29AC9EB22"
+				item: "gtceu:lv_electric_pump"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "who knew dead things can be so useful"
+			tasks: [{
+				id: "4C3270D3C6E5EEFF"
+				item: "gtceu:lv_distillery"
+				type: "item"
+			}]
+			title: "Refine all the oil!"
+			x: 7.5d
+			y: 12.0d
+		}
+		{
+			dependencies: ["6B93947CF7EF68D5"]
+			description: ["&9The chemical reactor&r allows you to make all sorts of substances now. It's used to make &2hydrocarbons,&r &6rubbers,&r &dacids,&r &boxides,&r and more."]
+			icon: "gtceu:butadiene_bucket"
+			id: "6BCB8A704940451B"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "11EB4A304473236B"
+				item: {
+					Count: 1
+					id: "gtceu:fluid_cell"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "gtceu:carbon_dioxide"
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "damn you, chemistry"
+			tasks: [{
+				id: "5E003A8A17D77DBD"
+				title: "o2, h2, gazele"
+				type: "checkmark"
+			}]
+			title: "CH₄, C₄H₆, CHCl₄, (C₂H₃Cl)ₙ..."
+			x: 5.0d
+			y: 11.0d
+		}
+		{
+			dependencies: [
+				"467203FB362178F9"
+				"6B93947CF7EF68D5"
+				"69BBD3C0E3F5B1DF"
+			]
+			description: [
+				"&aPolyethylene (or polyethene or PE)&r is one of the first plastics discovered by man. It has &omany many&r applications and is overrall pretty useful. So, how do you get it?"
+				""
+				"There are a lot of ways to make polyethylene. You can always check &dE&r&aM&r&bI&r for more info. "
+				""
+				"&5Since for now your power solution is either steam or converting from FE, consider doing the naphtha route.&r"
+				""
+				"&bDon't forget to check the voltage tier for machine recipes!&r"
+				""
+				"&bAlso, keep half of it in liquid form, and make the other half into sheets.&r"
+			]
+			id: "33D0C184021D0AB9"
+			min_width: 300
+			progression_mode: "linear"
+			rewards: [{
+				count: 8
+				id: "0F691149A51BE6D5"
+				item: "gtceu:polyethylene_plate"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "mmmmm, microplastics"
+			tasks: [{
+				count: 8L
+				id: "45481DE2563C8E86"
+				item: { Count: 8, id: "gtceu:polyethylene_plate" }
+				type: "item"
+			}]
+			title: "Plastics"
+			x: 5.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["3138825E6A2FE21F"]
+			description: [
+				"&aThe packer&r is a machine that can &9pack and depack all of your dusts, wires and cables&r for you."
+				""
+				"Fun fact: &6no&r packer recipe is above &7LV.&r"
+			]
+			id: "3795AA5C11451AB4"
+			min_width: 230
+			rewards: [{
+				count: 8
+				id: "72D4C60FF65FDDC7"
+				item: "gtceu:steel_plate"
+				type: "item"
+			}]
+			subtitle: "and depack it loose"
+			tasks: [{
+				id: "5D5E9C605CEA07DC"
+				item: "gtceu:lv_packer"
+				type: "item"
+			}]
+			title: "Pack it tight"
+			x: 12.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: ["The &abrass puncher&r is a machine that allows you to mak&be brass and steel disks for making casings, and copper disks, for bullets,&r which are also made in it. If you plan to get a couple of firearms, you should get one."]
+			id: "7A75A43EB66250AC"
+			min_width: 250
+			optional: true
+			rewards: [{
+				count: 16
+				id: "77F6E67F053FF07B"
+				item: "coregregation:medium_sized_brass_casing_disk"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "not to be confused with the forge hammer"
+			tasks: [{
+				id: "0E5035A4AF345D4A"
+				item: "coregregation:lv_brass_puncher"
+				type: "item"
+			}]
+			title: "Punching all day"
+			x: 8.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["33D0C184021D0AB9"]
+			description: [
+				"The &asuper tank&r is a &9fluid container&r that can store &b&lenormous&r&r amount of fluids (4000 buckets of fluid!), but only one type of fluid. Think of them like a &nfluid drawer.&r"
+				""
+				"&bYou might want to grab a few of these sooner or later.&r"
+			]
+			id: "6AEE50FC5760843C"
+			optional: true
+			rewards: [{
+				count: 8
+				id: "6F9A27849532C15A"
+				item: "gtceu:polyethylene_large_fluid_pipe"
+				type: "item"
+			}]
+			subtitle: "how is this balanced at all"
+			tasks: [{
+				id: "7C4FDC3B25351AD7"
+				item: "gtceu:lv_super_tank"
+				type: "item"
+			}]
+			title: "Big boi fluid storage"
+			x: 7.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["5F75C297C98077CD"]
+			description: [
+				"The &achemical bath&r is a machine that bathes things into fluids. "
+				""
+				"&9It's mostly used for treating ores,&r where by washing them with fluids such as &3sodium persulfate&r or &7mercury,&r various ores can yield useful byproducts."
+				""
+				"It can also &9dye&r dyeable materials and other stuff. You have &dE&r&aM&r&bI&r for a reason!"
+			]
+			id: "6901BB3CE134DD5C"
+			optional: true
+			subtitle: "Squeezing every last bit of dust from your ores"
+			tasks: [{
+				id: "17288C12031528E5"
+				item: "gtceu:lv_chemical_bath"
+				type: "item"
+			}]
+			title: "Bath time!"
+			x: 4.5d
+			y: 5.0d
+		}
+		{
+			dependencies: ["5F75C297C98077CD"]
+			description: [
+				"The &aautoclave&r can crystallize (most) dusts into their respective crytals. "
+				""
+				"The &7LV autoclave&r isn't really useful now, only getting relevant around &6HV,&r but if you &nreally&r want some crystals, go ahead and make one."
+			]
+			id: "66FB1FA9943D4277"
+			optional: true
+			rewards: [{
+				id: "6643673EF9863667"
+				item: "gtceu:flawless_diamond_gem"
+				type: "item"
+			}]
+			subtitle: "I swear I did not copy the title from GT:NH"
+			tasks: [{
+				id: "1A1E754B73164E8E"
+				item: "gtceu:lv_autoclave"
+				type: "item"
+			}]
+			title: "From dusts to crystals"
+			x: 6.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"You know it, you love it. "
+				""
+				"&aThe alloy smelter&r can be made &9electric aswell,&r and as a bonus it is faster."
+			]
+			id: "27A2F89890D899C7"
+			rewards: [{
+				count: 8
+				id: "017F136CCC8457D2"
+				item: "gtceu:red_alloy_ingot"
+				type: "item"
+			}]
+			subtitle: "one of those machines that will always be near your disposal"
+			tasks: [{
+				id: "1E87F7883EC8E2D4"
+				item: "gtceu:lv_alloy_smelter"
+				type: "item"
+			}]
+			title: "A cult classic, now electric"
+			x: -1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"Do you really need more info about this machine? "
+				""
+				"Useful for when you don't want to waste any fuel."
+			]
+			id: "05782F4654427C3C"
+			rewards: [{
+				count: 8
+				id: "469BD739A4263BE3"
+				item: "minecraft:iron_ingot"
+				type: "item"
+			}]
+			subtitle: "not an air fryer"
+			tasks: [{
+				id: "5528DD0658CD5E53"
+				item: "gtceu:lv_electric_furnace"
+				type: "item"
+			}]
+			title: "Cooking things with electricity"
+			x: 1.0d
+			y: -2.0d
+		}
+		{
+			dependencies: [
+				"5734261C42F2A98A"
+				"62FE8D9F748A0E22"
+			]
+			description: [
+				"By &9mixing nickel and iron dust&r into a mixer, you get &ainvar dust.&r Then, by smelting it in any furnace, you get &3invar.&r"
+				""
+				"&3Invar&r is a &nvery useful&r alloy, being used in ugrades for your backpack, better guns, and others. It's also the main material used in the &6Electric Blast Furnace.&r"
+			]
+			id: "483A0E728D656D39"
+			min_width: 300
+			rewards: [{
+				id: "0C1CFB68065F6554"
+				item: {
+					Count: 1
+					id: "spartanweaponry:invar_javelin"
+					tag: {
+						AmmoUsed: 0
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "really useful"
+			tasks: [{
+				count: 8L
+				id: "3401507ED29F7A18"
+				item: { Count: 8, id: "gtceu:invar_ingot" }
+				type: "item"
+			}]
+			title: "Another alloy - invar"
+			x: 14.5d
+			y: 17.5d
+		}
+		{
+			dependencies: [
+				"483A0E728D656D39"
+				"1F632A7C155C5235"
+			]
+			description: [
+				"With &3invar,&r you can now make all sorts of &6more advanced firearms.&r "
+				""
+				"These better guns are made in the &bfirearm assembler,&r a new multiblock. Have a look around &dE&r&aM&r&bI&r to see what suits you best."
+			]
+			icon: {
+				Count: 1
+				id: "tacz:modern_kinetic_gun"
+				tag: {
+					GunCurrentAmmoCount: 30
+					GunFireMode: "BURST"
+					GunId: "tacz:m16a4"
+					HasBulletInBarrel: 1b
+				}
+			}
+			icon_scale: 1.4d
+			id: "18EF146BD77641BC"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "152D6E44A530CB31"
+				item: "crusty_chunks:firing_pin"
+				type: "item"
+			}]
+			subtitle: "give those skeletons a taste of their own medicine"
+			tasks: [{
+				id: "636D58CE564450C7"
+				title: "pustile"
+				type: "checkmark"
+			}]
+			title: "An upgrade for your arsenal"
+			x: 16.0d
+			y: 17.5d
+		}
+		{
+			dependencies: ["483A0E728D656D39"]
+			description: ["&3Invar&r allows you to make you an iron backpack, an upgrade to your &6copper&r backpack with more slots, and some &bother upgrades&r for you backpack too."]
+			icon: "sophisticatedbackpacks:iron_backpack"
+			id: "1C326031BE74DDEA"
+			min_width: 250
+			optional: true
+			progression_mode: "linear"
+			rewards: [{
+				id: "3853314394FF7D82"
+				item: "sophisticatedbackpacks:smelting_upgrade"
+				type: "item"
+			}]
+			subtitle: "and for the modules"
+			tasks: [
+				{
+					id: "608FEAA52A238032"
+					item: "sophisticatedbackpacks:iron_backpack"
+					type: "item"
+				}
+				{
+					id: "04F8476DA19A3C9B"
+					item: "sophisticatedbackpacks:anvil_upgrade"
+					type: "item"
+				}
+				{
+					id: "6041E3476C3A0A2A"
+					item: "sophisticatedbackpacks:smithing_upgrade"
+					type: "item"
+				}
+			]
+			title: "Upgrade for your backpack"
+			x: 14.5d
+			y: 19.0d
+		}
+		{
+			dependencies: [
+				"07CDF333ADDED17C"
+				"2A83F9565B5B506A"
+			]
+			description: ["&aGallium arsenide&r is a semiconductor used to make all &9sorts of electronic components,&r such as &6diodes.&r"]
+			hide_dependency_lines: true
+			icon: "gtceu:gallium_arsenide_dust"
+			id: "07DA297A2740ACAA"
+			min_width: 300
+			rewards: [{
+				count: 2
+				id: "75F4E46B667FA9ED"
+				item: "gtceu:gallium_arsenide_dust"
+				type: "item"
+			}]
+			subtitle: "yum"
+			tasks: [
+				{
+					count: 4L
+					id: "6E489E3DAE304318"
+					item: "gtceu:arsenic_dust"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "6C0651502CE1D20A"
+					item: "gtceu:gallium_dust"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "14D37BB017917A03"
+					item: { Count: 8, id: "gtceu:gallium_arsenide_dust" }
+					type: "item"
+				}
+			]
+			title: "Gallium, arsenic, gallium arsenide?"
+			x: 1.0d
+			y: 13.5d
+		}
+		{
+			dependencies: [
+				"33D0C184021D0AB9"
+				"07DA297A2740ACAA"
+			]
+			description: ["&aA diode&r is an electronic component that conducts electric current primarily in one direction. You will need them if you want to make some &6&ogood&r&r circuits."]
+			id: "626ED0AFF2328E2D"
+			min_width: 300
+			rewards: [{
+				count: 2
+				id: "33B02D9EE166E0E6"
+				item: "gtceu:small_gallium_arsenide_dust"
+				type: "item"
+			}]
+			size: 1.0d
+			subtitle: "dyeing dying diodes"
+			tasks: [{
+				count: 4L
+				id: "0F7E4F5C8537D1A3"
+				item: { Count: 4, id: "gtceu:diode" }
+				type: "item"
+			}]
+			title: "Diyeing diodes"
+			x: 2.5d
+			y: 14.5d
+		}
+		{
+			dependencies: ["236C84DA94F51547"]
+			description: [
+				"Just like how &8steel&r was the primary material for &7LV,&r &baluminium&r is the primary material for &bMV.&r "
+				""
+				"&5At your current tier,&r &baluminium&r dust can be obtained from &dore processing all sorts of ores, or by blasting blue or green sapphire in an EBF.&r You have &dE&r&aM&r&bI&r for a reason, no? &eGo take a look!&r"
+			]
+			id: "521EDE5BE5BE81B7"
+			min_width: 250
+			rewards: [
+				{
+					count: 8
+					id: "30284A0C8B9EC485"
+					item: "gtceu:aluminium_ingot"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "69F92C9FEF4C272E"
+					item: "gtceu:steel_ingot"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "mmmmm, ingot of blue"
+			tasks: [{
+				count: 8L
+				id: "3D06C39A74229348"
+				item: { Count: 8, id: "gtceu:aluminium_ingot" }
+				type: "item"
+			}]
+			title: "It's spelled Alumin&ni&rum"
+			x: 9.0d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"33D0C184021D0AB9"
+				"521EDE5BE5BE81B7"
+			]
+			description: [
+				"For some more complex machinery, you're gonna need some&a better hulls.&r So, make some!"
+				""
+				"&bMaybe reread that &e\"About Electricity\"&b &bquest again.&r&r"
+				""
+				"{ \"text\": \"About Electricity:\", \"underlined\": \"true\", \"clickEvent\": { \"action\": \"change_page\", \"value\": \"1D5EC1D6CF96516F\"}}"
+			]
+			id: "570A1F73666D4320"
+			min_width: 250
+			rewards: [{
+				count: 4
+				id: "2DE76491F1DF3D5D"
+				item: "gtceu:mv_electric_motor"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "&bblue"
+			tasks: [{
+				id: "0B567607150CBEC8"
+				item: "gtceu:mv_machine_hull"
+				type: "item"
+			}]
+			title: "A bluer box"
+			x: 5.5d
+			y: 18.5d
+		}
+		{
+			dependencies: [
+				"5D7323D73E2BF16C"
+				"30B2C3255453F037"
+			]
+			description: [
+				"Your resin circuit board isn't very good. Sure, it was good &oenough,&r until now. If you want to advance further, you will need some better boards."
+				""
+				"With a&6 resin circuit board&r and some &6phenol&r you got from distilling coal tar, you can make yourself some &aphenolic circuit boards.&r"
+				""
+				"&bWhile it might be tempting to craft the printed circuit boards with silver wire in the crafting table, you should &nreally&r &btry not to, as you will waste a lot of material.&r &9Besides,&r you're going to need &3sodium persulfate&r or &8iron III chloride&r later on anyways, so better set up production for one of them now."
+				""
+				"&7(Tip: set up sodium persulfate and thank me later)&r"
+			]
+			hide_dependency_lines: true
+			id: "5BF10F29CF5847E8"
+			min_width: 300
+			rewards: [{
+				count: 16
+				id: "78CD0CCAF2199CD7"
+				item: "gtceu:silver_foil"
+				type: "item"
+			}]
+			subtitle: "no more bread boards, only baguettes from here on out"
+			tasks: [{
+				id: "3AC8D0D634BC2BE8"
+				item: "gtceu:phenolic_printed_circuit_board"
+				type: "item"
+			}]
+			title: "Better boards"
+			x: 1.5d
+			y: 17.0d
+		}
+		{
+			dependencies: [
+				"5BF10F29CF5847E8"
+				"626ED0AFF2328E2D"
+			]
+			description: [
+				"Probably not, but the &agood electronic circuit&r is a major step up from the last generation. It allows for more complex operations, unlocking machine tasks never thought of before."
+				""
+				"&bTip: you should ever only craft 2 of these in the crafting table, as doing it this way wastes a lot of resources. Instead, craft a circuit assembler, which will make these circuits cheaper (and other circuits, too).&r"
+			]
+			id: "5C4D8319BA5C5088"
+			min_width: 250
+			rewards: [
+				{
+					count: 8
+					id: "33D3BD14A0018546"
+					item: "gtceu:diode"
+					type: "item"
+				}
+				{
+					id: "3FE09316AA167E9B"
+					item: {
+						Count: 1
+						id: "vinery:red_wine"
+						tag: { }
+					}
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "asking the real questions"
+			tasks: [{
+				id: "54A11A846220C0B6"
+				item: "gtceu:good_electronic_circuit"
+				type: "item"
+			}]
+			title: "But can it run Doom?"
+			x: 2.5d
+			y: 18.5d
+		}
+		{
+			dependencies: ["5C4D8319BA5C5088"]
+			description: [
+				"&aThe circuit assembler&r is a machine that is able to &6make cheaper circuits,&r whether that be &7LV&r or &bMV&r circuits."
+				""
+				"Moreover, &6HV&r circuits &nneed&r to be made into an LV circuit assembler, so better grab one now."
+			]
+			id: "3B1A102B6ADA07FA"
+			min_width: 300
+			rewards: [
+				{
+					id: "0CD58C7112AA4A87"
+					item: "gtceu:basic_electronic_circuit"
+					type: "item"
+				}
+				{
+					count: 16
+					id: "790BA1C61BD7067A"
+					item: "gtceu:soldering_alloy_dust"
+					type: "item"
+				}
+			]
+			size: 1.25d
+			subtitle: "pick and place all over the place"
+			tasks: [{
+				id: "7E52EBC6489439D7"
+				item: "gtceu:lv_circuit_assembler"
+				type: "item"
+			}]
+			title: "Cheaper circuits"
+			x: 0.0d
+			y: 18.5d
+		}
+		{
+			dependencies: ["1A06F888E14F02AF"]
+			description: [
+				"&aThe forming press&r is a machine mainly used to&9 press stuff into other stuff. &r"
+				""
+				"&bYou'll use it to make mica insulator sheets, and later on for turbine rotors.&r"
+			]
+			id: "773D2269CB4B013B"
+			rewards: [{
+				id: "228E1BAF970D08E0"
+				item: "coregregation:mica_insulator_foil"
+				type: "item"
+			}]
+			subtitle: "i'm running out of title ideas"
+			tasks: [{
+				id: "46FD14997D8980C3"
+				item: "gtceu:lv_forming_press"
+				type: "item"
+			}]
+			title: "Press it hard"
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"The &amixer&r can be used for all of your mixing needs. "
+				""
+				"Whether or not it's dusts, dough or anything else, the mixer will mix it. "
+				""
+				"&bIt will also give you more alloy if you were to mix the materials for said alloy.&r"
+			]
+			hide_dependency_lines: false
+			hide_dependent_lines: true
+			id: "62FE8D9F748A0E22"
+			rewards: [{
+				count: 16
+				id: "51158E3C26E91510"
+				item: "create:dough"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "*vinyl scratching sounds*"
+			tasks: [{
+				id: "0E8C553086F51967"
+				item: "gtceu:lv_mixer"
+				type: "item"
+			}]
+			title: "Mix it good"
+			x: -0.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"To move items from and into containers, you will need &aconveyor belts.&r They are also used in a lot of machine recipes."
+				""
+				"Hope you have some sort of depolyer setup ready!"
+				""
+				"&bThey are pretty annoying to craft,&r but not as annoying as the &o&nothers.&r&r"
+			]
+			id: "00FCA7C003C4E61D"
+			rewards: [{
+				id: "514610ED0920F98C"
+				item: "coregregation:rubber_belt"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "you're gonna hate this"
+			tasks: [{
+				id: "33B6607C98F07FB7"
+				item: "gtceu:lv_conveyor_module"
+				type: "item"
+			}]
+			title: "This sucks: 1"
+			x: 4.5d
+			y: -1.5d
+		}
+		{
+			dependencies: ["30B2C3255453F037"]
+			description: [
+				"With your assembler, it's now possible to make machine parts &n&9much easier.&r&r "
+				""
+				"If you're confused, search in &dE&aM&bI&r the assembling recipes for the &aelectric parts, vacuum tube, resistor, cables, all kinds of parts.&r "
+				"As you can see, not only are most of them cheaper, but you also get more of them. "
+				""
+				"And for &aparts that need Create depolyers or crafters, &ryou can now also &9skip them and make the parts directly in the assembler!&r "
+				"(for example, electronic circuits)"
+				""
+				"Treasure this machine, as few others offer this amount of value."
+			]
+			icon: "gtceu:smd_diode"
+			id: "107C46232294CC90"
+			min_width: 350
+			rewards: [{
+				id: "17DB086478C989F5"
+				item: "farmersdelight:kelp_roll_slice"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "the gift that keeps on giving"
+			tasks: [{
+				id: "386EA29E0609541D"
+				type: "checkmark"
+			}]
+			title: "What the assembler gives you"
+			x: 17.0d
+			y: 3.5d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"&aThe centrifuge&r is a machine that spins &overy very&r fast to &9separate various byproducts from things and process some things into others. &r"
+				""
+				"It is a &npretty expensive machine,&r needing &54 circuits to craft,&r but you will definitely get your value back, as it allows you to get all sorts of byproducts from ore dusts. "
+				""
+				"{@pagebreak}"
+				"&bThey don't want you to know this, but this is how a centrifuge actually works:&r"
+				""
+				"https://youtu.be/8k5vqajrHVw"
+			]
+			hide_dependent_lines: true
+			id: "4ED960D3D04F5DFA"
+			min_width: 300
+			rewards: [{
+				count: 4
+				id: "5F5393609BF6D1F4"
+				item: "gtceu:sticky_resin"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "around the world around the woooooooorld"
+			tasks: [{
+				id: "1457D4B494E1EDBF"
+				item: "gtceu:lv_centrifuge"
+				type: "item"
+			}]
+			title: "Centrifuge all the things!"
+			x: 1.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["4747028B9DFAE7D3"]
+			description: [
+				"&4The Nether&r is a dangeorus place: countless monsters that won't think twice to kill you, pools of lava as deep as oceans, even the air can be the end of you. So, you better make some preparations first."
+				""
+				"First and foremost, you &l&nwill&r&r need a &afull hazmat suit.&r The Nether air is about &524% Hydrogen Sulfide,&r a very corrosive gas, so a hazmat suit will protect you against the air."
+				""
+				"Secondly, &9bring a lot of water and food.&r The Nether will drain both your hunger and your thirst bar like crazy."
+				""
+				"Lastly, &9bring a gun.&r The mobs there are no joke."
+			]
+			hide_dependency_lines: true
+			icon: "architects_palette:hazard_sign"
+			id: "7990363909FC53F8"
+			min_width: 300
+			optional: true
+			progression_mode: "linear"
+			rewards: [{
+				id: "30616E67AAAFAC3A"
+				item: "farmersdelight:steak_and_potatoes"
+				type: "item"
+			}]
+			subtitle: "be prepared"
+			tasks: [
+				{
+					id: "3C38DBE277BA64A2"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:hazmat_headpiece"
+					}
+					type: "item"
+				}
+				{
+					id: "1BE7B96EF357BBA6"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:hazmat_chestpiece"
+					}
+					type: "item"
+				}
+				{
+					id: "282E5186AC0E10AA"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:hazmat_leggings"
+					}
+					type: "item"
+				}
+				{
+					id: "02FD72B34E0EA13E"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:hazmat_boots"
+					}
+					type: "item"
+				}
+			]
+			title: "Preparations for the Nether"
+			x: 12.5d
+			y: 8.5d
+		}
+		{
+			dependencies: ["6B93947CF7EF68D5"]
+			description: [
+				"Now that you have a &bchemical reactor,&r you can make &arubber&r much more efficiently."
+				""
+				"&99 Raw rubber pulp and one sulfur dust make 1296mb of liquid rubber. &r"
+				""
+				"&bUse a fluid solidifer to turn them into sheets, or keep it as a liquid to coat cables in the assembler.&r"
+			]
+			icon: "gtceu:rubber_plate"
+			id: "73EF5BCEE723DE76"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "5ED16F9BC26C0CE0"
+				item: "gtceu:rubber_ingot"
+				type: "item"
+			}]
+			subtitle: "fun fact: Lego is the biggest rubber manufacturer in the world"
+			tasks: [{
+				id: "7521D48525693774"
+				title: "ruber mai usor"
+				type: "checkmark"
+			}]
+			title: "Easier rubber making"
+			x: 2.0d
+			y: 11.0d
+		}
+		{
+			dependencies: ["07CDF333ADDED17C"]
+			description: [
+				"You'd be surprised to learn &lhow&r useful &9cobalt&r can be. "
+				""
+				"&9Cobalt&r can be used to make &btools comparable to diamond, whether that be GT tools or Tinker's tool parts, and some very good item pipes.&r You might want to grab some."
+			]
+			id: "6CC6B5B1F012FEE3"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "68135C1C5F3AB94A"
+				item: {
+					Count: 1
+					id: "gtceu:cobalt_knife"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							AttackDamage: 9.0f
+							AttackSpeed: 3.0f
+							DefaultEnchantments: [ ]
+							MaxDamage: 1435
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "oh yea"
+			tasks: [{
+				count: 8L
+				id: "797DF42753A4FE47"
+				item: { Count: 8, id: "gtceu:cobalt_ingot" }
+				type: "item"
+			}]
+			title: "Better tools, better life"
+			x: 18.0d
+			y: 14.5d
+		}
+		{
+			dependencies: ["5734261C42F2A98A"]
+			description: [
+				"&aCupronickel&r is a pretty cheap alloy that is very good at conducting electricity. "
+				""
+				"&bIt's used for high-temperature applications and for cables.&r"
+			]
+			id: "28B9067E781C8447"
+			min_width: 300
+			rewards: [{
+				count: 4
+				id: "783969991DD98D5C"
+				item: "gtceu:cupronickel_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "not to be mistaken with annealed copper"
+			tasks: [{
+				count: 16L
+				id: "6922A257DC07A6EA"
+				item: { Count: 16, id: "gtceu:cupronickel_ingot" }
+				type: "item"
+			}]
+			title: "Copper v3"
+			x: 11.5d
+			y: 15.5d
+		}
+		{
+			dependencies: [
+				"28B9067E781C8447"
+				"5E9FA3E59EBCC1E6"
+			]
+			description: [
+				"&9By keeping bundles of cupronickel wires uninsulated and running current into them,&r you can take advantage of &6resistive heating,&r thus achieving &btemperatures higher than ever before.&r "
+				""
+				"However, such heat would radiate all over your base, wasting it. So, by adding some &amica insulator sheets,&r you can keep the heat inside and not waste a single degree of heat."
+			]
+			id: "236C84DA94F51547"
+			min_width: 300
+			rewards: [{
+				count: 4
+				id: "1BCB98FA458E2B7A"
+				item: "gtceu:aluminium_dust"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "*insert image of that one pipe glowing orange with the caption \"suboptimal\"*"
+			tasks: [{
+				count: 16L
+				id: "103D77A9439D2DC8"
+				item: { Count: 16, id: "gtceu:cupronickel_coil_block" }
+				type: "item"
+			}]
+			title: "Hot hot coils"
+			x: 9.0d
+			y: 15.5d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"&aThe electrolyzer&r &9separates dusts into their constituents&r using electricity. "
+				""
+				"You can use it to get some very important items and fluids from not-so-important items and fluids. &bFor example,&r you can electrolyze &2chalcopyrite&r to get &6copper,&r iron and&e sulfur.&r"
+				""
+				"Have a look in &dE&r&aM&r&bI&r to see for yourself."
+			]
+			id: "2A83F9565B5B506A"
+			min_width: 300
+			rewards: [{
+				count: 9
+				id: "499B6ED9C35DE965"
+				item: "gtceu:pyrite_dust"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "bzzzzzzzt"
+			tasks: [{
+				id: "12A3B2C804286E08"
+				item: "gtceu:lv_electrolyzer"
+				type: "item"
+			}]
+			title: "Separating things, with electricity"
+			x: -2.0d
+			y: 2.5d
+		}
+		{
+			dependencies: ["6CC6B5B1F012FEE3"]
+			description: [
+				"A lot more."
+				""
+				"&aCobalt brass&r is a more &oniche&r alloy that is primarly used for the LV cutter."
+			]
+			hide_dependent_lines: true
+			id: "71FC835E8166A6F1"
+			optional: true
+			rewards: [{
+				id: "38C8667B2EE14376"
+				item: "farmersdelight:cabbage_leaf"
+				type: "item"
+			}]
+			subtitle: "how many more are there"
+			tasks: [{
+				count: 8L
+				id: "1B64F6C2D7800F06"
+				item: { Count: 8, id: "gtceu:cobalt_brass_ingot" }
+				type: "item"
+			}]
+			title: "More alloys?"
+			x: 20.0d
+			y: 14.5d
+		}
+		{
+			dependencies: [
+				"51B0CA08F2848303"
+				"71FC835E8166A6F1"
+			]
+			description: [
+				"&aThe cutter&r gives you &9cheaper bolts and plates from materials you can't bend in the bender.&r &6(gems, plastics etc) &r"
+				""
+				"&bUse lubricant if you can.&r"
+			]
+			id: "49CAB8D17AF92B59"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "4E33B38BE3553420"
+				item: "gtceu:diamond_plate"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "*angle grinder sound effect*"
+			tasks: [{
+				id: "5361788BF76F851D"
+				item: "gtceu:lv_cutter"
+				type: "item"
+			}]
+			title: "Slice and dice"
+			x: 2.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["5DEDE318AED68BEE"]
+			description: [
+				"&6So,&r you just got your first &awiremill&r and ended up here. "
+				""
+				"Don't worry, this quest line shall teach you the wonders of electricity, and guide you towards the next tier,&b MV.&r"
+			]
+			icon: "gtceu:lv_machine_hull"
+			id: "4747028B9DFAE7D3"
+			min_width: 250
+			rewards: [{
+				id: "2D9736C9EF984364"
+				item: "gtceu:steel_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 3.0d
+			subtitle: "welcome to electricity brother"
+			tasks: [{
+				id: "1D3DB1C053521197"
+				item: "gtceu:lv_wiremill"
+				type: "item"
+			}]
+			title: "Getting started with electric machines and &7LV&r"
+			x: -4.0d
+			y: 0.0d
+		}
+		{
+			dependencies: ["30B2C3255453F037"]
+			description: [
+				"&9Mainly used&r in the crafting recipe for the &6circuit assembler.&r "
+				""
+				"&bCan only be made in the assembler.&r"
+			]
+			id: "397B9817CAA13461"
+			rewards: [{
+				count: 4
+				id: "7DD9AE27B2A25A47"
+				item: "gtceu:quartzite_gem"
+				type: "item"
+			}]
+			subtitle: "what does this actually emmit"
+			tasks: [{
+				id: "732E33428C2B1B58"
+				item: "gtceu:lv_emitter"
+				type: "item"
+			}]
+			title: "This sucks: 5"
+			x: 15.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["30B2C3255453F037"]
+			description: [
+				"Used in some more &oniche&r machines."
+				""
+				"&bCan only be made in the assembler.&r"
+			]
+			id: "72558AE6E5E54D71"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "675EB821A462A37D"
+				item: "gtceu:quartzite_gem"
+				type: "item"
+			}]
+			subtitle: "now with 3G wifi posibilities"
+			tasks: [{
+				id: "593C89460199A144"
+				item: "gtceu:lv_sensor"
+				type: "item"
+			}]
+			title: "This sucks: 6"
+			x: 17.0d
+			y: 5.0d
+		}
+		{
+			dependencies: ["4747028B9DFAE7D3"]
+			description: [
+				"&aAntimony&r is used both in &9battery alloy and in soldering alloy.&r "
+				""
+				"&bYou can get antimony without going into &4the Nether&r by processing realgar ore.&r"
+			]
+			id: "04FCA4E26E595056"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "16518810FBE3FFD6"
+				item: "gtceu:antimony_ingot"
+				type: "item"
+			}]
+			subtitle: "more things"
+			tasks: [{
+				count: 8L
+				id: "7D31E857D5F0C836"
+				item: { Count: 8, id: "gtceu:antimony_dust" }
+				type: "item"
+			}]
+			title: "Antimony"
+			x: -4.5d
+			y: 4.0d
+		}
+		{
+			dependencies: ["4747028B9DFAE7D3"]
+			description: [
+				"&aLead&r is used in &9a couple alloys,&r including battery alloy."
+				"&b"
+				"It can only be found in &4the Nether.&r&r"
+			]
+			id: "672982A259C7A3D1"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "7AF34A1992685418"
+				item: "gtceu:lead_ingot"
+				type: "item"
+			}]
+			subtitle: "plumb"
+			tasks: [{
+				count: 8L
+				id: "4F46334A98008FDE"
+				item: { Count: 8, id: "gtceu:lead_dust" }
+				type: "item"
+			}]
+			title: "Leading the way to lead"
+			x: -3.5d
+			y: 4.0d
+		}
+		{
+			dependencies: [
+				"04FCA4E26E595056"
+				"672982A259C7A3D1"
+			]
+			description: [
+				"Don't want to waste any electricity you produce? "
+				""
+				"Then make some &abatteries!&r It all starts with &6some hulls.&r"
+			]
+			icon: "gtceu:lv_battery_hull"
+			id: "09B10307AB23685F"
+			min_width: 200
+			optional: true
+			rewards: [{
+				count: 8
+				id: "280E68994A4F4D31"
+				item: "gtceu:spodumene_dust"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "don't eat these"
+			tasks: [
+				{
+					count: 8L
+					id: "64C584E1CF1DCAC4"
+					item: { Count: 10, id: "gtceu:battery_alloy_plate" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "640A95299D67CC41"
+					item: { Count: 5, id: "gtceu:tin_single_cable" }
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "13DFCA006988D975"
+					item: { Count: 4, id: "gtceu:lv_battery_hull" }
+					type: "item"
+				}
+			]
+			title: "Battery hulls"
+			x: -4.0d
+			y: 7.0d
+		}
+		{
+			dependencies: ["09B10307AB23685F"]
+			description: ["&aThe canner&r is a machine that is mainly used to &9make batteries and fill spray cans with dye.&r"]
+			id: "2DFE7FEA2FCBA47C"
+			ignore_reward_blocking: true
+			min_width: 230
+			optional: true
+			progression_mode: "linear"
+			rewards: [{
+				id: "225B51C2D5FF980E"
+				item: "gtceu:empty_spray_can"
+				type: "item"
+			}]
+			subtitle: "fluid can it"
+			tasks: [{
+				id: "2C952A5A91BE8B26"
+				item: "gtceu:lv_canner"
+				type: "item"
+			}]
+			title: "Can it"
+			x: -4.0d
+			y: 10.0d
+		}
+		{
+			dependencies: [
+				"2DFE7FEA2FCBA47C"
+				"09B10307AB23685F"
+			]
+			description: [
+				"&aBatteries&r allow you to &astore energy that you make.&r &bThis allows you to run your machines in situations with fluctuations in power or even when there is no power flow at all!&r"
+				""
+				"You should use &dlithium&r if you can, &1sodium&r if you're on a budget, and &5cadmium,&r I guess."
+				""
+				"&6Lithium isn't too hard to get, having a 11% chance of dropping as a byproduct from centrifuging lepidolite or spodumene dust.&r"
+				""
+				"&7Also, do not make the 1A battery buffer, unless you want to use it only for one machine. Just don't.&r"
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:lv_sodium_battery"
+				tag: {
+					Charge: 80000L
+				}
+			}
+			id: "44C2360B4C6078DC"
+			min_width: 290
+			optional: true
+			rewards: [{
+				id: "0E13BEE102B98841"
+				item: "gtceu:lv_machine_hull"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "no electricity coming? no problem"
+			tasks: [
+				{
+					count: 4L
+					id: "1F30F458704CDCDA"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lv_sodium_battery"
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_lithium_battery"
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_cadmium_battery"
+								}
+							]
+						}
+					}
+					title: "Any 4 batteries"
+					type: "item"
+				}
+				{
+					id: "01FA171A0B380093"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lv_battery_buffer_4x"
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_battery_buffer_8x"
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_battery_buffer_16x"
+								}
+							]
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "How to store power"
+			x: -1.0d
+			y: 8.5d
+		}
+		{
+			dependencies: ["51B0CA08F2848303"]
+			description: [
+				"&aAn arc furnace&r is a machine that gets you &9annealed copper, easier glass and (much) easier wrought iron.&r"
+				""
+				"&bIt's also used to recycle pretty much every machine and material.&r"
+			]
+			id: "71794CD9BD42C4CF"
+			rewards: [{
+				count: 4
+				id: "124320D024FEE605"
+				item: {
+					Count: 1
+					id: "gtceu:fluid_cell"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "gtceu:oxygen"
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "who needs normal furnaces"
+			tasks: [{
+				id: "534D7D62BD6FC903"
+				item: "gtceu:lv_arc_furnace"
+				type: "item"
+			}]
+			title: "Furnace v2"
+			x: 0.0d
+			y: -1.9999999999999996d
+		}
+		{
+			dependencies: ["71794CD9BD42C4CF"]
+			description: [
+				"&aAnnealed copper&r is a materail you'll run into needing quite often."
+				""
+				"&9It's used to get more electric components&r &6such as vacuum tubes, resistors, diodes, etc.&r"
+			]
+			id: "70F10D3C51CC5637"
+			min_width: 250
+			optional: true
+			rewards: [{
+				count: 4
+				id: "5CB0337C18DA80AE"
+				item: "gtceu:annealed_copper_ingot"
+				type: "item"
+			}]
+			subtitle: "not to be mistaken with cupronickel"
+			tasks: [{
+				id: "4301E45E6D1F461B"
+				item: "gtceu:annealed_copper_ingot"
+				type: "item"
+			}]
+			title: "Copper v2"
+			x: 0.0d
+			y: -3.5999999999999996d
+		}
+		{
+			dependencies: ["44C2360B4C6078DC"]
+			description: [
+				"Now that you can make batteries, how about you make some electric tools? "
+				""
+				"&bThey will lose far less durability while they have electric charge in them. &r"
+				""
+				"&9Be aware:&r you &ncannot&r repair damaged electric tools, so make sure you always keep them charged!"
+				""
+				"&7Also, it's not really worth it to make any other power tools now.&r"
+			]
+			icon: {
+				Count: 1
+				id: "gtceu:lv_steel_wrench"
+				tag: {
+					Charge: 2147483647L
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: {
+						Mode: 2b
+					}
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						HarvestLevel: 3
+						MaxDamage: 511
+						ToolSpeed: 14.0f
+					}
+					HideFlags: 2
+					MaxCharge: 2147483647L
+				}
+			}
+			id: "30959858BBD76F71"
+			optional: true
+			rewards: [{
+				id: "1523F691C447D91B"
+				item: "gtceu:lv_lithium_battery"
+				type: "item"
+			}]
+			subtitle: "electricity all the way"
+			tasks: [
+				{
+					id: "50758FCF6E809F10"
+					item: "gtceu:lv_power_unit"
+					type: "item"
+				}
+				{
+					id: "158121065FF06DFA"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lv_blue_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 1023
+											ToolSpeed: 34.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_tungsten_carbide_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 4
+											MaxDamage: 1023
+											ToolSpeed: 124.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_sterling_silver_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 2
+											MaxDamage: 767
+											ToolSpeed: 10.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_iron_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 2
+											MaxDamage: 255
+											ToolSpeed: 8.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_bronze_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 2
+											MaxDamage: 191
+											ToolSpeed: 10.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_tungsten_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 4
+											MaxDamage: 2047
+											ToolSpeed: 22.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_red_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 2559
+											ToolSpeed: 18.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_naquadah_alloy_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+											RelocateMinedBlocks: 1b
+											RelocateMobDrops: 1b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 5
+											MaxDamage: 3071
+											ToolSpeed: 84.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:iv_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 511
+											ToolSpeed: 24.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_invar_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 2
+											MaxDamage: 383
+											ToolSpeed: 12.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_stainless_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 1023
+											ToolSpeed: 18.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_neutronium_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+											RelocateMinedBlocks: 1b
+											RelocateMobDrops: 1b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 6
+											MaxDamage: 65534
+											ToolSpeed: 364.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+										Unbreakable: 1b
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_wrought_iron_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 1
+											MaxDamage: 383
+											ToolSpeed: 16.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_cobalt_brass_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 2
+											MaxDamage: 1023
+											ToolSpeed: 9.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_rose_gold_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 2
+											MaxDamage: 767
+											ToolSpeed: 28.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_vanadium_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 1535
+											ToolSpeed: 10.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 511
+											ToolSpeed: 14.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_ultimet_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 4
+											MaxDamage: 2047
+											ToolSpeed: 24.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_diamond_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 767
+											ToolSpeed: 16.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_netherite_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											AttackDamage: 5.0f
+											AttackSpeed: -2.8f
+											DefaultEnchantments: [ ]
+											HarvestLevel: 4
+											MaxDamage: 2031
+											ToolSpeed: 24.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_hsse_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 4
+											MaxDamage: 3071
+											ToolSpeed: 14.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_aluminium_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											HarvestLevel: 2
+											MaxDamage: 767
+											ToolSpeed: 16.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_duranium_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+											RelocateMinedBlocks: 1b
+											RelocateMobDrops: 1b
+										}
+										GT.Tool: {
+											AttackDamage: 13.0f
+											AttackSpeed: -2.5f
+											DefaultEnchantments: [ ]
+											HarvestLevel: 5
+											MaxDamage: 8191
+											ToolSpeed: 32.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_damascus_steel_wrench"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											Mode: 2b
+										}
+										GT.Tool: {
+											AttackDamage: 5.0f
+											AttackSpeed: -2.5f
+											DefaultEnchantments: [ ]
+											HarvestLevel: 3
+											MaxDamage: 1023
+											ToolSpeed: 16.0f
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+							]
+						}
+					}
+					title: "Any LV electric wrench"
+					type: "item"
+				}
+				{
+					id: "0D9711400B05D4C6"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:lv_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 511
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_ultimet_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 2047
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_diamond_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 767
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_netherite_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 2031
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_hsse_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 3071
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_aluminium_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 767
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_duranium_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											RelocateMinedBlocks: 1b
+											RelocateMobDrops: 1b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 8191
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_damascus_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 1023
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_vanadium_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											AttackDamage: 2.0f
+											AttackSpeed: 2.8f
+											DefaultEnchantments: [ ]
+											MaxDamage: 1535
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_naquadah_alloy_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											RelocateMinedBlocks: 1b
+											RelocateMobDrops: 1b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 3071
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_red_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 2559
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_tungsten_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 2047
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_bronze_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 191
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_iron_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 255
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_sterling_silver_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 767
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_tungsten_carbide_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 1023
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_blue_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 1023
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_rose_gold_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 767
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_cobalt_brass_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 1023
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_wrought_iron_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 383
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_neutronium_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: {
+											RelocateMinedBlocks: 1b
+											RelocateMobDrops: 1b
+										}
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 65534
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+										Unbreakable: 1b
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_stainless_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 1023
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:lv_invar_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 383
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+								{
+									Count: 1b
+									id: "gtceu:iv_steel_screwdriver"
+									tag: {
+										Charge: 2147483647L
+										Damage: 0
+										DisallowContainerItem: 0b
+										GT.Behaviours: { }
+										GT.Tool: {
+											DefaultEnchantments: [ ]
+											MaxDamage: 511
+										}
+										HideFlags: 2
+										MaxCharge: 2147483647L
+									}
+								}
+							]
+						}
+					}
+					title: "Any LV electric screwdriver"
+					type: "item"
+				}
+			]
+			title: "Power tools"
+			x: -1.0d
+			y: 10.5d
+		}
+		{
+			dependencies: [
+				"2A83F9565B5B506A"
+				"4ED960D3D04F5DFA"
+			]
+			description: [
+				"As you progress, you'll notice that some fluids tend to appear in recipes more than others."
+				""
+				"Those fluids are: &bOxygen,&r &dHydrogen,&r &3Nitrogen&r and &2Chlorine.&r Better keep a stockpile of these."
+			]
+			icon: "gtceu:oxygen_bucket"
+			id: "49C67B09098B80B0"
+			optional: true
+			rewards: [{
+				id: "1BF4191B166F9CFD"
+				item: "farm_and_charm:butter"
+				type: "item"
+			}]
+			subtitle: "H for hydrogen, O for oxygen, better not talk about the rest"
+			tasks: [{
+				id: "54C54307BE734A77"
+				type: "checkmark"
+			}]
+			title: "Important fluids "
+			x: -0.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"5C4D8319BA5C5088"
+				"570A1F73666D4320"
+			]
+			description: [
+				"The last step into getting in &bMV&r is producing enough electricity for &bMV&r machines. This is done by gettting an &bMV&r converter or generator."
+				"&7It's not recommednded to transform from LV to MV, as 4 amps of LV convert only to 1 amp of MV,&r but if you just want to power a couple of machines, go ahead, I guess."
+				""
+				"&bYou have officially entered the MV age. "
+				""
+				"&eCongratulations!&r"
+			]
+			icon: "gtceu:mv_4a_energy_converter"
+			id: "6856B79104F0832E"
+			min_width: 250
+			rewards: [{
+				id: "523A3B4499B4B111"
+				item: "gtceu:mv_machine_hull"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 3.0d
+			subtitle: "he said the thing! he said the thing! "
+			tasks: [
+				{
+					id: "0500529F5BE11A76"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "gtceu:mv_1a_energy_converter"
+								}
+								{
+									Count: 1b
+									id: "gtceu:mv_4a_energy_converter"
+								}
+								{
+									Count: 1b
+									id: "gtceu:mv_8a_energy_converter"
+								}
+								{
+									Count: 1b
+									id: "gtceu:mv_16a_energy_converter"
+								}
+								{
+									Count: 1b
+									id: "gtceu:mv_combustion"
+								}
+								{
+									Count: 1b
+									id: "gtceu:mv_steam_turbine"
+								}
+								{
+									Count: 1b
+									id: "gtceu:mv_gas_turbine"
+								}
+							]
+						}
+					}
+					title: "Any converter or generator"
+					type: "item"
+				}
+				{
+					id: "000F1F92BD6386E2"
+					item: "gtceu:lv_transformer_1a"
+					optional_task: true
+					type: "item"
+				}
+			]
+			title: "To new horizons"
+			x: 4.0d
+			y: 21.5d
+		}
+		{
+			dependencies: ["30B2C3255453F037"]
+			description: ["...but not the ones you like? The &anature's compass&r allows you to search for any biome in a &950K block radius.&r"]
+			id: "5A117C6D221818C7"
+			optional: true
+			rewards: [{
+				count: 4
+				id: "2DDEF03DC6104AC3"
+				item: "gtceu:steel_screw"
+				type: "item"
+			}]
+			subtitle: "about 200"
+			tasks: [{
+				id: "5C7F31562BAF022B"
+				item: {
+					Count: 1
+					id: "naturescompass:naturescompass"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "So many biomes..."
+			x: 12.5d
+			y: 2.0d
+		}
+		{
+			dependencies: ["4747028B9DFAE7D3"]
+			description: [
+				"&aMica&r is a unique ore with the property of insulating &nreally well.&r If you happen to find it somewhere, better mark it's coordinates, or consult the world map, because it's used in a number of things."
+				""
+				"&bAlso, it isn't stupidly rare like in GT:NH, so don't worry about that.&r"
+			]
+			hide_dependent_lines: true
+			id: "5E9FA3E59EBCC1E6"
+			min_width: 250
+			rewards: [{
+				count: 8
+				id: "10781C156A283C88"
+				item: "gtceu:small_mica_dust"
+				type: "item"
+			}]
+			subtitle: "fun fact: \"Mica\" directly translates in romanian as \"mică\", which can mean small for feminine gender words, or the ore itself"
+			tasks: [{
+				count: 8L
+				id: "52D0CA0726097F93"
+				item: { Count: 8, id: "gtceu:raw_mica" }
+				type: "item"
+			}]
+			title: "A small ore"
+			x: -4.0d
+			y: -3.0d
+		}
+		{
+			dependencies: ["26D7AED7D4E90D98"]
+			description: ["With your newly made bender you can now make &afluid cells.&r They each hold &b1 bucket of fluid&r and stack to 64. Useful for when you need to be precise with recipes."]
+			id: "7D61904F4457F01D"
+			optional: true
+			rewards: [{
+				id: "2193BEB81E66A007"
+				item: {
+					Count: 1
+					id: "gtceu:fluid_cell"
+					tag: {
+						Fluid: {
+							Amount: 1000
+							FluidName: "minecraft:water"
+						}
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "1 bucket at a time"
+			tasks: [{
+				id: "5A97F26AB8EF5592"
+				item: "gtceu:fluid_cell"
+				type: "item"
+			}]
+			title: "Making fluids, precisely"
+			x: 8.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["30B2C3255453F037"]
+			description: [
+				"&aSpray cans&r can be filled up with one of the 16 dyes and &9paint cables, pipes, and machines.&r"
+				""
+				"&bTo clear away the paint, use a &nsolvent spray can.&r&r"
+			]
+			id: "75EA5F943EE92713"
+			optional: true
+			rewards: [{
+				id: "700CF0078E4D34CD"
+				item: "gtceu:solvent_spray_can"
+				type: "item"
+			}]
+			subtitle: "Hey!"
+			tasks: [{
+				id: "691401C9E0DFEDEC"
+				item: "gtceu:empty_spray_can"
+				type: "item"
+			}]
+			title: "Metro boarders"
+			x: 12.5d
+			y: 3.5d
+		}
+		{
+			dependencies: ["672982A259C7A3D1"]
+			description: [
+				"&aPotin&r is an alloy of tin, copper and lead that is used to make some &9pretty good pipes and steam multiblocks.&r "
+				""
+				"Not a bad idea to make some."
+			]
+			icon: "gtceu:potin_normal_fluid_pipe"
+			id: "602D7EADECF3F3F9"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "0F1759D55C0F6D57"
+				item: "gtceu:potin_huge_fluid_pipe"
+				type: "item"
+			}]
+			subtitle: "MORE steam throughput"
+			tasks: [
+				{
+					count: 16L
+					id: "06DB3E2A9B1E19BC"
+					item: { Count: 16, id: "gtceu:potin_dust" }
+					type: "item"
+				}
+				{
+					id: "697473EBFFB57CBF"
+					item: "gtceu:potin_normal_fluid_pipe"
+					type: "item"
+				}
+			]
+			title: "Better pipes"
+			x: -2.0d
+			y: 5.5d
+		}
+		{
+			dependencies: ["72558AE6E5E54D71"]
+			description: [
+				"&aThe miner&r is a machine that &9mines for you.&r Place it on top of an ore vein and watch the ores pouring in! Better miners have more range."
+				""
+				"&bMake sure to chunkload the area where the miner is working, and MAKE SURE the miner is protected from rain!&r"
+			]
+			id: "125B9837753D58BA"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "26B863F5FDD176F6"
+				item: {
+					Count: 1
+					id: "gtceu:lv_sodium_battery"
+					tag: {
+						Charge: 80000L
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "Diamonds! OOOOOO!"
+			tasks: [{
+				id: "0ACA5F9945185C43"
+				item: "gtceu:lv_miner"
+				type: "item"
+			}]
+			title: "Mining away..."
+			x: 18.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"72558AE6E5E54D71"
+				"397B9817CAA13461"
+			]
+			description: [
+				"&aThe prospector scanner&r is a tool that will &9discover nearby ores for you.&r It comes in 3 tiers: &7LV,&r &6HV,&r and &5LuV.&r As the tier increases, so does the range. &bLater tiers also allow for fluid prospection.&r"
+				""
+				"For now, the range for the prospector is 3 chunks."
+			]
+			id: "049E2210FAC57324"
+			min_width: 250
+			optional: true
+			rewards: [{
+				id: "4AA78F052B88839E"
+				item: "gtceu:lv_emitter"
+				type: "item"
+			}]
+			subtitle: "gold rush 2"
+			tasks: [{
+				id: "5A07519231C09B33"
+				item: "gtceu:prospector.lv"
+				type: "item"
+			}]
+			title: "Looking for ores more easily"
+			x: 17.0d
+			y: 6.5d
+		}
+		{
+			dependencies: ["3B1A102B6ADA07FA"]
+			description: ["With &bMV&r on the horizon, you should really consider stockpiling up on important resources, like &bcircuits and aluminium.&r The material costs are no joke!"]
+			id: "758A52A736B7458C"
+			min_width: 250
+			optional: true
+			rewards: [{
+				count: 4
+				id: "69C55520F1B10CFF"
+				item: "gtceu:good_electronic_circuit"
+				type: "item"
+			}]
+			subtitle: "seriously, do it"
+			tasks: [{
+				count: 32L
+				id: "5DF28B3BB6FEB262"
+				item: { Count: 32, id: "gtceu:basic_electronic_circuit" }
+				type: "item"
+			}]
+			title: "Bulk craft everything!"
+			x: -2.5d
+			y: 18.5d
+		}
+		{
+			dependencies: ["521EDE5BE5BE81B7"]
+			description: ["With &baluminium,&r you can now make a &aCreate logistics network&r A Create logistics network works a bit like an AE one, but isn't as powerful. Still, you should consider building one. The ponders for the machines needed will help a lot."]
+			icon: {
+				Count: 1
+				id: "create:cardboard_package_12x12"
+				tag: { }
+			}
+			id: "552E5A0FB8408884"
+			rewards: [{
+				id: "0B7C29337962D61D"
+				item: "create:packager"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "ae2 soon?"
+			tasks: [{
+				id: "24A4726702040F1E"
+				title: "create logistics"
+				type: "checkmark"
+			}]
+			title: "Create logistics"
+			x: 9.0d
+			y: 21.0d
+		}
+		{
+			dependencies: ["04FCA4E26E595056"]
+			description: ["&aSoldering alloy&r is an alloy of antimony, lead and tin, used in the production of circuits. It's wise you make some."]
+			id: "43070B162A484AC7"
+			rewards: [{
+				count: 4
+				id: "4BC2B7E8FF192AE4"
+				item: "gtceu:soldering_alloy_dust"
+				type: "item"
+			}]
+			subtitle: "for your circuits"
+			tasks: [{
+				count: 8L
+				id: "0779C48AAA1A8F2F"
+				item: { Count: 8, id: "gtceu:soldering_alloy_dust" }
+				type: "item"
+			}]
+			title: "Soldering alloy"
+			x: -6.0d
+			y: 4.0d
+		}
+	]
+	title: "Low Voltage (LV, 32 EU/T)"
+}

@@ -1,0 +1,11 @@
+{
+	id: "709D0148764B8B6D"
+	loot_size: 1
+	order_index: 12
+	rewards: [
+		{ count: 16, item: "culturaldelights:corn_cob" }
+		{ count: 16, item: "culturaldelights:eggplant" }
+		{ count: 16, item: "culturaldelights:avocado" }
+	]
+	title: "questu cu proumb si altese"
+}

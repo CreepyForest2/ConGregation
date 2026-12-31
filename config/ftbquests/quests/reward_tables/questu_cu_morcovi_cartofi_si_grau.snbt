@@ -1,0 +1,11 @@
+{
+	id: "2E516549F10A0AF1"
+	loot_size: 1
+	order_index: 4
+	rewards: [
+		{ count: 16, item: "minecraft:carrot" }
+		{ count: 16, item: "minecraft:potato" }
+		{ count: 32, item: "minecraft:wheat" }
+	]
+	title: "questu cu morcovi cartofi si grau"
+}

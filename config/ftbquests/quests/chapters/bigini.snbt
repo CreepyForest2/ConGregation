@@ -1,0 +1,1773 @@
+{
+	default_hide_dependency_lines: false
+	default_quest_shape: ""
+	filename: "bigini"
+	group: "43FA1D497F0497A9"
+	icon: "minecraft:flint"
+	id: "2C0CE1A75680EACC"
+	order_index: 0
+	quest_links: [ ]
+	quests: [
+		{
+			dependencies: ["750175F4A4ECD719"]
+			description: [
+				"At last, a staple of every modpack!"
+				""
+				"As you can see, the &erecipe&r of the crafting table has been changed, to make it a &o&lbit&r&r more complex. So how do you make it?"
+				""
+				"First, you need &awood,&r so get your newly crafted hatchet and get chopping! While you don't need a lot of wood right now, you should still grab a few more than you need."
+				""
+				"Then, make &aplanks&r with some logs. Also, make some &asticks.&r"
+				""
+				"Now, grab some more flint to make &a2 flint saws (one for the crafting table, one for later).&r "
+				"&6(Tip: you can grab all the flint you need for the previous quest rewards)&r"
+				""
+				"Make &a2 wooden mallets (one for the crafting table, one for later).&r With it, a flint saw and some planks, you can get yourself that &2crafting table!&r"
+				" "
+			]
+			icon: "minecraft:crafting_table"
+			id: "53609416DA7CC86A"
+			rewards: [{
+				id: "081515EED452F77B"
+				item: "minecraft:torch"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "the one, the only, the holy"
+			tasks: [
+				{
+					count: 4L
+					id: "0E362824E097C282"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					title: "Any logs"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "5D0751D581E9183D"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:planks"
+						}
+					}
+					title: "Any planks"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "796A21E28708EAAD"
+					item: {
+						Count: 1
+						id: "coregregation:flint_saw"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					count: 2L
+					id: "68E6A9AF9EAF74E3"
+					item: {
+						Count: 1
+						id: "gtceu:wood_mallet"
+						tag: {
+							Damage: 0
+							DisallowContainerItem: 0b
+							GT.Behaviours: { }
+							GT.Tool: {
+								MaxDamage: 127
+							}
+							HideFlags: 2
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5C6FD275FDE24D43"
+					item: "minecraft:crafting_table"
+					type: "item"
+				}
+			]
+			title: "Crafting time"
+			x: 6.75d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4586ACDF4206B475"
+				"01BF6C2C282994C7"
+			]
+			description: [
+				"To prepare for your technological revolution, you first need materials to fuel it, so grab some &2treated planks.&r"
+				""
+				"&bNote: this quest also needs the \"Getting charcoal and coke\" quest, being found in the \"Multiblocks galore\" tab!&r"
+			]
+			icon: "gtceu:treated_wood_planks"
+			id: "5A93E881A5A37D68"
+			min_width: 230
+			rewards: [{
+				count: 8
+				id: "4262F2E8C8E85CB0"
+				item: "gtceu:treated_wood_planks"
+				type: "item"
+			}]
+			subtitle: "you'll need a looot of this"
+			tasks: [{
+				count: 16L
+				id: "3DDDC6C102EB1B65"
+				item: { Count: 16, id: "gtceu:treated_wood_planks" }
+				type: "item"
+			}]
+			title: "The wood of the future"
+			x: 19.0d
+			y: -10.5d
+		}
+		{
+			dependencies: ["53609416DA7CC86A"]
+			description: [
+				"Now that you got a crafting table, it's time to get some &2tools.&r"
+				""
+				"If you're wondering why are the tools custom made and not from &bGregtech,&r it's because for whatever reason the script that modifies their mining level &1dosen't work.&r &mThese tools will be replaced with the GT ones once I figure out why it dosen't work&r It looks like you can't modify GT tools to have a mining level of 0, so these tools are here to stay."
+				""
+				"The quest reward gives you and &2iron spade,&r which you can't make until you get an assembler, so take good care of it!"
+			]
+			icon: {
+				Count: 1
+				id: "coregregation:flint_pickaxe"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "29A8C7665A9CC53D"
+			min_width: 300
+			rewards: [{
+				id: "7ADD83AD1D62825C"
+				item: {
+					Count: 1
+					id: "gtceu:iron_spade"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: {
+							AoEColumn: 1
+							AoELayer: 0
+							AoERow: 1
+							MaxAoEColumn: 1
+							MaxAoELayer: 0
+							MaxAoERow: 1
+						}
+						GT.Tool: {
+							HarvestLevel: 2
+							MaxDamage: 767
+							ToolSpeed: 4.8f
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "imposters!"
+			tasks: [
+				{
+					id: "1937CA28F11D0F6B"
+					item: {
+						Count: 1
+						id: "coregregation:flint_pickaxe"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "4474DD72824AF410"
+					item: {
+						Count: 1
+						id: "coregregation:flint_axe"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "1E90D45381506790"
+					item: {
+						Count: 1
+						id: "coregregation:flint_shovel"
+						tag: {
+							Damage: 0
+						}
+					}
+					match_nbt: false
+					type: "item"
+					weak_nbt_match: true
+				}
+				{
+					id: "7107AEEA99D96570"
+					item: {
+						Count: 1
+						id: "coregregation:flint_sword"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "57E1B9C6AC188714"
+					item: {
+						Count: 1
+						id: "coregregation:flint_hoe"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Basic tools"
+			x: 8.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["1F9842EABEC41C7A"]
+			description: [
+				"&rWhen you are above Y=120 or below Y=0, you'll start to slowly run out of breath, as the air is getting thinner, and the higher or deeper you are, the thinner the air gets. So how do you go to these places?"
+				""
+				"With a &2respirator!&r It can be made pretty easily, and has decent amount of durability. Later on, you could use more methods of breathing where you can't breath."
+			]
+			id: "6756A6F4A9716A22"
+			optional: true
+			rewards: [{
+				id: "18095B5E4572829A"
+				item: "thinair:safety_lantern"
+				type: "item"
+			}]
+			size: 1.0d
+			subtitle: "for those long mining trips"
+			tasks: [{
+				id: "4DC13C0E2BC61598"
+				item: {
+					Count: 1
+					ForgeCaps: {
+						"cold_sweat:item_insulation": {
+							Insulation: [ ]
+						}
+					}
+					id: "thinair:respirator"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			title: "These are more important than you think"
+			x: 25.5d
+			y: -7.0d
+		}
+		{
+			dependencies: [
+				"53609416DA7CC86A"
+				"369FFA55F786AA4E"
+			]
+			description: ["With chests being gated behind &liron&r, you'll have to make yourself a &abarrel.&r It's much cheaper than a chest, only costing you some wood and flint. The downsides of barrels are that they cannot double-stack like chests do, and that their metal counterparts are a bit more expensive than their chest cousins, but they are still very good value."]
+			id: "229F181F134FC8E3"
+			rewards: [{
+				id: "139AB88DAE4D8492"
+				item: "farmersdelight:honey_cookie"
+				type: "item"
+			}]
+			shape: "hexagon"
+			subtitle: "chests are overrated"
+			tasks: [{
+				id: "0551E283F66C82B0"
+				item: "minecraft:barrel"
+				type: "item"
+			}]
+			title: "Early game storage"
+			x: 5.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["53609416DA7CC86A"]
+			description: [
+				"To set up a &2campfire,&r you will need a &asaw and a firestarter.&r"
+				" "
+				"First, right-click on any log with any saw (note that only logs with the tag &2#minecraft:logs work&r) to make an &9unlit campfire.&r "
+				""
+				"Then, simply light it up with the firestarter."
+				"&r"
+				"{@pagebreak}"
+				"That's pretty much it."
+				"{@pagebreak}"
+				"Yep."
+				"{@pagebreak}"
+				"Why are you still here?"
+				"{@pagebreak}"
+				"Go claim your reward, it's a firestarter."
+				"{@pagebreak}"
+				"You know you can leave, right?"
+				"{@pagebreak}"
+				"Go!"
+			]
+			icon: "minecraft:campfire"
+			id: "5CF8C99A63606B58"
+			rewards: [{
+				id: "741BFCF0958B286B"
+				item: {
+					Count: 1
+					id: "coregregation:fire_starter"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "caveman technology"
+			tasks: [{
+				icon: "minecraft:campfire"
+				id: "743C4BC33E55519B"
+				observe_type: 0
+				timer: 0L
+				title: "Look at a campfire"
+				to_observe: "minecraft:campfire"
+				type: "observation"
+			}]
+			title: "How to set up a campfire"
+			x: 5.5d
+			y: 2.5d
+		}
+		{
+			dependencies: ["29A8C7665A9CC53D"]
+			description: ["You also need clay, so you know what to do!"]
+			id: "77601F2D9B7DA50D"
+			rewards: [{
+				count: 8
+				id: "401BEF9826980863"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			subtitle: "Baby zombies see ghosts better"
+			tasks: [{
+				count: 64L
+				id: "470EA04EAED2929A"
+				item: "minecraft:clay_ball"
+				type: "item"
+			}]
+			title: "Clayzus"
+			x: 8.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["29A8C7665A9CC53D"]
+			description: ["You'll also need a lot of sand, so get digging!"]
+			id: "618229B0EE759DAD"
+			rewards: [{
+				count: 8
+				id: "64CA68FC07609528"
+				item: "minecraft:sand"
+				type: "item"
+			}]
+			subtitle: "to pimp some andesite better"
+			tasks: [{
+				count: 64L
+				id: "135AB3E32D159803"
+				item: { Count: 64, id: "minecraft:sand" }
+				type: "item"
+			}]
+			title: "Sand."
+			x: 10.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["29A8C7665A9CC53D"]
+			description: ["You also need a lot of andesite, so get mining!"]
+			id: "30E1B5335484D365"
+			rewards: [{
+				count: 8
+				id: "027A3F3BABC15E78"
+				item: "minecraft:andesite"
+				type: "item"
+			}]
+			subtitle: "cobbleboys better"
+			tasks: [{
+				count: 64L
+				id: "6A296801C2AECD29"
+				item: { Count: 64, id: "minecraft:andesite" }
+				type: "item"
+			}]
+			title: "Andesiteworld"
+			x: 10.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["5CF8C99A63606B58"]
+			description: ["Using some spare clay you gathered (I hope) you can make &2terracota bowls.&r These bowls will help you get &aclean water and grout,&r needed to make a melter."]
+			id: "4BB184EE3DF35F9A"
+			rewards: [{
+				id: "32159C5BF045E9D6"
+				item: {
+					Count: 1
+					id: "thirst:terracotta_water_bowl"
+					tag: { }
+				}
+				type: "item"
+			}]
+			subtitle: "yes, you CAN grind these up for alumite"
+			tasks: [{
+				count: 4L
+				id: "3F1254567C8CB0B0"
+				item: { Count: 4, id: "thirst:terracotta_bowl" }
+				type: "item"
+			}]
+			title: "Bottle alternative"
+			x: 5.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["4BB184EE3DF35F9A"]
+			description: [
+				"If you have played the modpack &8&lGT:New horizons,&r&o&r you might be familliar with the item called \"fresh water\". This item serves as an alternative to a water bucket in recipes that require it, making crafting easier. "
+				""
+				"So, I decided to port it here. While it is not required to use fresh water in your crafts, there isn't really something you can lose from it, as to craft some you just need a full bucket of water, plus you get your bucket back too."
+				""
+				"&bNote that not every recipe can accept fresh water as an input.&r"
+				""
+				"Happy crafting!"
+			]
+			id: "2CBA4747AF2A3327"
+			optional: true
+			rewards: [{
+				id: "5690B2A77AA6997F"
+				item: "ceramicbucket:ceramic_bucket"
+				type: "item"
+			}]
+			subtitle: "one stack of water please"
+			tasks: [{
+				count: 32L
+				id: "50E69B7CC81B0AA9"
+				item: "coregregation:fresh_water"
+				type: "item"
+			}]
+			title: "Easier water crafting"
+			x: 12.5d
+			y: 6.5d
+		}
+		{
+			dependencies: ["30E1B5335484D365"]
+			description: [
+				""
+				"To make &2grout,&r you need to mix andesite dust alongside clay, sand and water. But andesite is way too big to fit in a bowl. So how will you do it?"
+				""
+				"With a &2mortar&r! Luckily for you, andesite is very brittle and easy to crush (this does not apply to real life btw), so you can sprinkle some andesite dust and get that grout."
+				""
+				"You can also use them to get a 1:1 flint to gravel ratio."
+			]
+			id: "3D5D261303F96DBF"
+			rewards: [{
+				count: 5
+				id: "63300886D7B3F1AD"
+				item: "minecraft:andesite"
+				type: "item"
+			}]
+			subtitle: "one step closer to bread"
+			tasks: [{
+				id: "747EAE72F0D7B64B"
+				item: {
+					Count: 1
+					id: "gtceu:flint_mortar"
+					tag: {
+						Damage: 0
+						DisallowContainerItem: 0b
+						GT.Behaviours: { }
+						GT.Tool: {
+							MaxDamage: 63
+						}
+						HideFlags: 2
+					}
+				}
+				type: "item"
+			}]
+			title: "Mobile millstone"
+			x: 12.5d
+			y: 1.0d
+		}
+		{
+			dependencies: ["77601F2D9B7DA50D"]
+			description: [
+				"Since you don't have access to iron yet, you also don't have access to buckets. So how will you move liquids around? With a &2clay bucket!&r It can be made pretty easily, needing only some clay."
+				""
+				"If you wish to carry around hot liquids, like lava, the bucket will &2crack,&r and will get destroyed when you place down the liquid. So, if you wish to carry some lava with you, better grab some more buckets!"
+			]
+			hide_dependent_lines: true
+			icon: "ceramicbucket:ceramic_bucket"
+			id: "5B6CEC299D559586"
+			rewards: [{
+				id: "3E099C283B5DDD75"
+				item: "farmersdelight:mixed_salad"
+				type: "item"
+			}]
+			subtitle: "new farming tech"
+			tasks: [{
+				count: 2L
+				id: "623A0E80DD1AA96C"
+				item: "ceramicbucket:ceramic_bucket"
+				type: "item"
+			}]
+			title: "Moving liquids around primitive style"
+			x: 8.5d
+			y: 4.5d
+		}
+		{
+			dependencies: [
+				"30E1B5335484D365"
+				"2CBA4747AF2A3327"
+				"3D5D261303F96DBF"
+				"618229B0EE759DAD"
+				"77601F2D9B7DA50D"
+				"4BB184EE3DF35F9A"
+			]
+			description: ["Now that you got everything you need, it's time to make &2grout.&r This material needs to be shaped into bricks and then hardened to be used for stuff."]
+			icon: "tconstruct:grout"
+			id: "6FE90CF97985B9BE"
+			rewards: [{
+				count: 4
+				id: "027A24210E89B49E"
+				item: "tconstruct:grout"
+				type: "item"
+			}]
+			subtitle: "first of many"
+			tasks: [
+				{
+					id: "78935EB1D2651255"
+					item: "gtceu:brick_wooden_form"
+					type: "item"
+				}
+				{
+					count: 10L
+					id: "2E838DBCB425AE45"
+					item: { Count: 10, id: "tconstruct:grout" }
+					type: "item"
+				}
+				{
+					count: 40L
+					id: "2A71A1735E2BDDBF"
+					item: { Count: 40, id: "coregregation:compressed_seared_brick" }
+					type: "item"
+				}
+			]
+			title: "Your first bricks"
+			x: 12.5d
+			y: 5.0d
+		}
+		{
+			dependencies: [
+				"5B6CEC299D559586"
+				"6FE90CF97985B9BE"
+			]
+			description: [
+				"Using all of the bricks you have collected, you can make yourself a &2melter&r setup. For it to be practical, it needs: &aa melter,&r &6a lava tank,&r &aa faucet and a casting table.&r "
+				""
+				"Make sure you have enough lava in your tank, as the melter won't work without it, and some sand ingot casts!"
+			]
+			hide_dependency_lines: false
+			icon: "tconstruct:seared_melter"
+			id: "0EA4070012756499"
+			rewards: [
+				{
+					count: 4
+					id: "3DE54FD6BBEC11D7"
+					item: "exnihilosequentia:iron_pieces"
+					type: "item"
+				}
+				{
+					count: 4
+					id: "6E2C1377026DAE02"
+					item: "exnihilosequentia:copper_pieces"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "the smeltery's younger brother"
+			tasks: [
+				{
+					id: "2871559315E92F0F"
+					item: "tconstruct:seared_melter"
+					type: "item"
+				}
+				{
+					id: "01C0141129EC9543"
+					item: {
+						Count: 1
+						id: "itemfilters:or"
+						tag: {
+							items: [
+								{
+									Count: 1b
+									id: "tconstruct:seared_fuel_tank"
+									tag: {
+										tank: {
+											Amount: 4000
+											FluidName: "minecraft:lava"
+										}
+									}
+								}
+								{
+									Count: 1b
+									id: "tconstruct:seared_ingot_tank"
+									tag: {
+										tank: {
+											Amount: 4000
+											FluidName: "minecraft:lava"
+										}
+									}
+								}
+							]
+						}
+					}
+					title: "Any seared fuel tank or ingot tank"
+					type: "item"
+				}
+				{
+					id: "12584DD61CC213C9"
+					item: "tconstruct:seared_table"
+					type: "item"
+				}
+				{
+					id: "19A7F2162A98D218"
+					item: "tconstruct:seared_faucet"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "3DC0DE7E03634B7B"
+					item: { Count: 4, id: "tconstruct:ingot_sand_cast" }
+					type: "item"
+				}
+			]
+			title: "The not so mighty melter"
+			x: 14.5d
+			y: 3.0d
+		}
+		{
+			dependencies: ["53609416DA7CC86A"]
+			description: ["Not much to say here, get chopping!"]
+			icon: "minecraft:oak_log"
+			id: "369FFA55F786AA4E"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "6258609AC22D4E3A"
+				table_id: 119263180890789678L
+				type: "choice"
+			}]
+			subtitle: "chop chop"
+			tasks: [
+				{
+					count: 16L
+					id: "51A1A80925F38D43"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:logs"
+						}
+					}
+					title: "Any logs"
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "26A30C05CE038BA0"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "minecraft:planks"
+						}
+					}
+					title: "Any planks"
+					type: "item"
+				}
+			]
+			title: "Getting wood"
+			x: 6.724489795918366d
+			y: -4.056122448979586d
+		}
+		{
+			dependencies: ["29A8C7665A9CC53D"]
+			description: ["You'll need a lot of gravel for &2sieveing,&r so get to it!"]
+			id: "080FF3BC1D50472C"
+			rewards: [{
+				count: 8
+				id: "1804E75FC386BF0E"
+				item: "minecraft:gravel"
+				type: "item"
+			}]
+			subtitle: "I AM SAND better"
+			tasks: [{
+				count: 128L
+				id: "2BB7E536CB44EACF"
+				item: { Count: 64, id: "minecraft:gravel" }
+				type: "item"
+			}]
+			title: "Whole lotta gravel"
+			x: 10.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["369FFA55F786AA4E"]
+			description: [
+				"Due to the fact that flint is not strong enough to mine ore, you'll have to improvise a bit to get your first bit of &2metal.&r "
+				""
+				"To obtain said metal, get a &asieve, mesh and some gravel.&r Sieve your gravel to get some &2copper and iron&r pieces, which will get melted later into useful metal. "
+				""
+				"Tip: you can put multiple sieves near eachother and they will work in tandem! Also, if you're struggling to get the plant fiber needed, try cutting saplings with your knife by putting both in any crafting grid."
+				""
+				"Keep in mind that the chance of getting these ore pieces is not guaranteed, so grab more gravel!"
+			]
+			icon: "exnihilosequentia:oak_sieve"
+			id: "30A72D38F9F58991"
+			rewards: [
+				{
+					count: 10
+					id: "25B03EAC5F1C3FAE"
+					item: "minecraft:gravel"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "738D30353C9C72DA"
+					item: "exnihilosequentia:iron_pieces"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			subtitle: "Oregon gaming"
+			tasks: [
+				{
+					count: 9L
+					id: "4CD557022BC77857"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "exnihilosequentia:sieves"
+						}
+					}
+					title: "Any sieve"
+					type: "item"
+				}
+				{
+					count: 9L
+					id: "1381142A39EE1ACA"
+					item: { Count: 9, id: "exnihilosequentia:string_mesh" }
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "598C72D75A8F01A3"
+					item: { Count: 8, id: "minecraft:gravel" }
+					type: "item"
+				}
+			]
+			title: "Wait, this isn't a skyblock"
+			x: 10.5d
+			y: -3.9999999999999996d
+		}
+		{
+			dependencies: [
+				"30A72D38F9F58991"
+				"080FF3BC1D50472C"
+			]
+			description: ["These ore pebbles can be melted into a &2melter&r (genius name) down into their respective ores: iron and &6copper.&r"]
+			icon: "exnihilosequentia:iron_pieces"
+			id: "5BA7B61B2DB1B304"
+			rewards: [{
+				exclude_from_claim_all: true
+				id: "5036D190278ED4AD"
+				table_id: 2633106065506961607L
+				type: "choice"
+			}]
+			subtitle: "not really"
+			tasks: [
+				{
+					count: 52L
+					id: "0130D86C9711FD7A"
+					item: { Count: 27, id: "exnihilosequentia:iron_pieces" }
+					type: "item"
+				}
+				{
+					count: 16L
+					id: "00551AF10428BAF3"
+					item: "exnihilosequentia:copper_pieces"
+					type: "item"
+				}
+			]
+			title: "Piece of grit!"
+			x: 12.5d
+			y: -1.0d
+		}
+		{
+			dependencies: [
+				"0EA4070012756499"
+				"5BA7B61B2DB1B304"
+			]
+			description: ["Grab your &aore pieces,&r chuck them into your &amelter&r and cast them out with &asand casts&r to finally get &2iron and copper ingots.&r This is a big milestone, as now you'll be able to make a &6copper pickaxe&r and mine ore to your heart's desire (if it's under diamond harvesting level). Congrats!"]
+			icon: "minecraft:iron_ingot"
+			id: "22F1D2D0A505A12C"
+			rewards: [
+				{
+					count: 2
+					id: "3A2D59C3E34B43F8"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					count: 2
+					id: "04BB0756E8017B5D"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+				{
+					id: "37DFB67EEACBA0E5"
+					item: "farmersdelight:melon_juice"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "how original"
+			tasks: [
+				{
+					count: 10L
+					id: "3BCD2D56B25C8FEF"
+					item: "minecraft:iron_ingot"
+					type: "item"
+				}
+				{
+					id: "32C68B9669035FEF"
+					item: "minecraft:copper_ingot"
+					type: "item"
+				}
+			]
+			title: "How ironic and Cu te"
+			x: 14.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["22F1D2D0A505A12C"]
+			description: [
+				"...the world looks like a nail and a rod? Whatever it looks like, you should get these tools as soon as you can, as they are used in most recipes involving metals."
+				""
+				"Tip: the quest asks for items with a &b&ltag,&r&r meaning that you can bring any item with that tag, and in this case, any hammer and file."
+			]
+			hide_dependency_lines: false
+			icon: {
+				Count: 1
+				id: "gtceu:iron_hammer"
+				tag: {
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: { }
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						HarvestLevel: 2
+						MaxDamage: 255
+						ToolSpeed: 6.0f
+					}
+					HideFlags: 2
+				}
+			}
+			id: "649D07EFB10E9E30"
+			rewards: [
+				{
+					count: 2
+					id: "5FFBCEA9DB63FADD"
+					item: "gtceu:iron_plate"
+					type: "item"
+				}
+				{
+					id: "60B5BB32E88B37B9"
+					item: "farmersdelight:cake_slice"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "wait that's not how the saying goes"
+			tasks: [
+				{
+					id: "3799CBAFE701F376"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/hammers"
+						}
+					}
+					title: "Any hammer"
+					type: "item"
+				}
+				{
+					count: 2L
+					id: "09696F9E814B1ED4"
+					item: "gtceu:iron_plate"
+					type: "item"
+				}
+				{
+					id: "7696AD7E4F3C8D34"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/files"
+						}
+					}
+					title: "Any file"
+					type: "item"
+				}
+			]
+			title: "When all you have is a hammer and a file..."
+			x: 19.0d
+			y: -2.5d
+		}
+		{
+			dependencies: ["22F1D2D0A505A12C"]
+			description: [
+				"Now that you got iron, it's time to make yourself a &2furnace.&r I think everybody knows how these things work, so I'm not going to explain it. "
+				""
+				"&9Also, you can't cook food in a furnace.&r Use a campfire or a smoker."
+			]
+			id: "4A5DACCD97DD3D40"
+			rewards: [{
+				count: 4
+				id: "183F863DE446EA86"
+				item: "minecraft:coal"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "for ingots, that is"
+			tasks: [{
+				id: "069A2ACD513470AC"
+				item: "minecraft:furnace"
+				type: "item"
+			}]
+			title: "Casting no more"
+			x: 19.0d
+			y: 0.5d
+		}
+		{
+			dependencies: [
+				"649D07EFB10E9E30"
+				"4A5DACCD97DD3D40"
+			]
+			description: [
+				"Now that you have &6copper&r and a &ahammer,&r make yourself a &6copper pickaxe.&r "
+				""
+				"First, press 2 copper ingots into 1 copper plate using your hammer, then grab 2 spare copper ingots, your file and some sticks to make it."
+				""
+				"Now go and dig that underground base you always wanted to have!"
+			]
+			id: "0454BB53C462FFE0"
+			rewards: [{
+				id: "22ECF474AA06C5AA"
+				item: "ironfurnaces:upgrade_copper"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.25d
+			subtitle: "iron tools? never heard of her"
+			tasks: [{
+				id: "5D2ED6350075229C"
+				item: {
+					Count: 1
+					id: "gtceu:copper_pickaxe"
+					tag: {
+						Damage: 0
+						GT.Tool: { }
+					}
+				}
+				type: "item"
+			}]
+			title: "Isn't it, copper pick"
+			x: 23.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["649D07EFB10E9E30"]
+			description: ["To progress further, you'll also need a &2wrench, saw, better mortar, screwdriver, and some wire cutters.&r"]
+			icon: {
+				Count: 1
+				id: "gtceu:iron_wrench"
+				tag: {
+					Damage: 0
+					DisallowContainerItem: 0b
+					GT.Behaviours: {
+						Mode: 2b
+					}
+					GT.Tool: {
+						DefaultEnchantments: [ ]
+						HarvestLevel: 2
+						MaxDamage: 255
+						ToolSpeed: 6.0f
+					}
+					HideFlags: 2
+				}
+			}
+			id: "45B57A7A7B226B26"
+			rewards: [{
+				id: "6D463AFABA2FA2BF"
+				item: "minecraft:cooked_porkchop"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "make sure you don't get carpal tunnel"
+			tasks: [
+				{
+					id: "3C9F9DE12136D815"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/wrenches"
+						}
+					}
+					title: "Any wrench"
+					type: "item"
+				}
+				{
+					id: "443599CB39743F1B"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/screwdrivers"
+						}
+					}
+					title: "Any screwdriver"
+					type: "item"
+				}
+				{
+					id: "3AD4F1100FF81ECC"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/saws"
+						}
+					}
+					title: "Any saw"
+					type: "item"
+				}
+				{
+					id: "661492628B017FF2"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/wire_cutters"
+						}
+					}
+					title: "Any wire cutter"
+					type: "item"
+				}
+				{
+					id: "16E8302DE28FBE8E"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:tools/mortars"
+						}
+					}
+					title: "Any mortar"
+					type: "item"
+				}
+			]
+			title: "More crafting tools"
+			x: 19.0d
+			y: -6.5d
+		}
+		{
+			dependencies: ["45B57A7A7B226B26"]
+			description: ["To make a &2chest,&r you'll need an iron plate, some iron screws and planks. Not only can you double-stack them, unlike barrels, but they are used in a lot of crafts, so better make a few more."]
+			hide_dependency_lines: false
+			id: "74F72B3D4CA98726"
+			rewards: [{
+				id: "262968DF9067798F"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "one of the only Minecraft multiblocks"
+			tasks: [{
+				id: "29A631431E101860"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			x: 16.5d
+			y: -5.0d
+		}
+		{
+			dependencies: ["74F72B3D4CA98726"]
+			description: [
+				"&2Storage drawers&r allow you to hold 1-4 types items in a very big quantity."
+				"The biggest storage capacity is offered by the 1x1 drawers, which can hold &22048&r of one item. "
+				"Next are the 2x2 drawers, which can hold &21024&r of 2 type of items. "
+				"Last but not least, the 4x4 drawers hold &2512&r of 4 type of items. "
+				"Consider grabbing a few of these if you have a lot of an item you wish to store (for example, cobblestone)."
+			]
+			icon: "functionalstorage:oak_1"
+			id: "1ECD8E546824E1D6"
+			optional: true
+			rewards: [{
+				count: 2
+				id: "7F3B813B53EB0F86"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			subtitle: "make a lot of these, they are very useful"
+			tasks: [{
+				id: "0D0DA6D8ABDC2DDC"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "functionalstorage:drawer"
+					}
+				}
+				title: "Any drawer"
+				type: "item"
+			}]
+			title: "Something to put all that cobblestone in"
+			x: 16.5d
+			y: -3.5d
+		}
+		{
+			dependencies: ["0454BB53C462FFE0"]
+			description: ["Tired of your flint tools always breaking? Well, now that you have a copper pickaxe and copper, how about you make some &6copper tools?&r Not only do the tools work faster, but they have much more durability."]
+			icon: {
+				Count: 1
+				id: "gtceu:copper_sword"
+				tag: {
+					Damage: 0
+					GT.Tool: { }
+				}
+			}
+			id: "497CD53F5F3D14BB"
+			optional: true
+			rewards: [{
+				id: "58F99D94D9CA87CD"
+				item: "farmersdelight:kelp_roll_slice"
+				type: "item"
+			}]
+			subtitle: "a use for all that copper you have"
+			tasks: [
+				{
+					id: "3CD8233479258DD3"
+					item: {
+						Count: 1
+						id: "gtceu:copper_shovel"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "3D7E55F613EC4B15"
+					item: {
+						Count: 1
+						id: "gtceu:copper_axe"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "062552A40645AC9E"
+					item: {
+						Count: 1
+						id: "gtceu:copper_sword"
+						tag: {
+							Damage: 0
+							GT.Tool: { }
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Sturdier tools"
+			x: 24.5d
+			y: -2.5d
+		}
+		{
+			dependencies: ["45B57A7A7B226B26"]
+			description: ["To make bricks, you need mortar to keep them togheter, but appyling it by hands won't get you anywhere. So, you should make a &2chisel&r to but mortar more easily, and as a bonus, you can use to decorate your base!"]
+			id: "01BF6C2C282994C7"
+			rewards: [{
+				count: 16
+				id: "61F8FBF83377305D"
+				item: "rechiseled:cobblestone_large_squares"
+				type: "item"
+			}]
+			subtitle: "used as a crafting tool and as a tool"
+			tasks: [{
+				id: "5651D38D91BBCDFA"
+				item: {
+					Count: 1
+					id: "rechiseled:chisel"
+					tag: { }
+				}
+				type: "item"
+			}]
+			title: "Something to make bricks with"
+			x: 19.0d
+			y: -8.5d
+		}
+		{
+			dependencies: ["45B57A7A7B226B26"]
+			description: ["Paper can be used to make books, respiratos, and more."]
+			icon: "minecraft:paper"
+			id: "1F9842EABEC41C7A"
+			rewards: [{
+				id: "42C1AD88424F0AF8"
+				item: "minecraft:paper"
+				type: "item"
+			}]
+			subtitle: "fresh water coming in clutch"
+			tasks: [
+				{
+					id: "45B170D8354FF61D"
+					item: {
+						Count: 1
+						id: "minecraft:water_bucket"
+						tag: { }
+					}
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "480B2C1549EA61C6"
+					item: { Count: 4, id: "minecraft:paper" }
+					type: "item"
+				}
+			]
+			title: "Making paper"
+			x: 23.5d
+			y: -7.0d
+		}
+		{
+			dependencies: ["369FFA55F786AA4E"]
+			description: [
+				"Tired of mobs turning you inside out at night? Why not get a &2bed?&r"
+				""
+				"If you have played the modpack &l&8GT:New horizons,&r&r you will realize that the recipe is the same. Or is it? Actually, as of update 0.1.0, it is now. Good night, don't let the bedbugs bite!"
+			]
+			id: "1DA1F3108BA5BB91"
+			rewards: [{
+				id: "4A4C3694C079B753"
+				item: "farmersdelight:stuffed_potato"
+				type: "item"
+			}]
+			subtitle: "the sun has fallen, billions must snooze"
+			tasks: [{
+				icon: "minecraft:red_bed"
+				id: "5EE74A27C98FA163"
+				item: {
+					Count: 1
+					id: "itemfilters:tag"
+					tag: {
+						value: "minecraft:beds"
+					}
+				}
+				title: "Any bed"
+				type: "item"
+			}]
+			title: "A good night's sleep"
+			x: 6.699999999999999d
+			y: -5.5d
+		}
+		{
+			dependencies: [
+				"4586ACDF4206B475"
+				"5A93E881A5A37D68"
+			]
+			description: ["Now that you got your metal and wood, it's time to progress further to the mechanical age! You can now do quests from that respective quest chapter. Congrats again!"]
+			icon: "create:andesite_casing"
+			id: "3F280D0BF9F02897"
+			min_width: 250
+			rewards: [{
+				id: "770BCF88E4724C05"
+				item: "coregregation:andesite_alloy_ingot"
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "good job"
+			tasks: [{
+				id: "57F2B10F22278D30"
+				type: "checkmark"
+			}]
+			title: "You shall proceed"
+			x: 19.0d
+			y: -13.0d
+		}
+		{
+			dependencies: ["0454BB53C462FFE0"]
+			description: ["If you want to be sure those mobs won't get you, make &6copper armor.&r It has the same armor points as iron armor, plus it looks cooler."]
+			icon: {
+				Count: 1
+				ForgeCaps: {
+					"cold_sweat:item_insulation": {
+						insulation: [ ]
+					}
+				}
+				id: "gtceu:copper_helmet"
+				tag: {
+					Damage: 0
+				}
+			}
+			id: "1E23D6A13EFA38DB"
+			optional: true
+			rewards: [{
+				id: "65B4659D6DE27D51"
+				item: {
+					Count: 1
+					id: "spartanweaponry:stone_spear"
+					tag: {
+						Damage: 0
+					}
+				}
+				type: "item"
+			}]
+			subtitle: "this better not be made with copper from Ea-nasir"
+			tasks: [
+				{
+					id: "5EADB152228328F8"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:copper_helmet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "110C3D04D7DE3EF1"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:copper_chestplate"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5A343893591DC181"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:copper_leggings"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "2D12732B414838A5"
+					item: {
+						Count: 1
+						ForgeCaps: {
+							"cold_sweat:item_insulation": {
+								insulation: [ ]
+							}
+						}
+						id: "gtceu:copper_boots"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Basic armor"
+			x: 24.5d
+			y: 0.5d
+		}
+		{
+			dependencies: ["45B57A7A7B226B26"]
+			description: [
+				"With your newly crafted &2saw,&r you can now make &2Tconstruct tables!&r This will allow you to make all sorts of tool parts, customizing your tools to your liking."
+				""
+				"&bNote:&r any pickaxe head made out of anything other than metal (bone, wood, stone, etc) has a mining level of wood and has 1 durability (only exception is nathuatl, which has a mining level of stone), and any metal head weaker than steel (iron, copper, lead, nickel, basically every metal you can get with the copper pickaxe) has a mining level of stone."
+				""
+				"This is why it's best to use non-metal tool parts for casts."
+				""
+				"&lAlso, we don't talk about the Tcon crafting station.&r"
+			]
+			icon: "tconstruct:tinker_station"
+			id: "15DF834C23FCED76"
+			min_width: 300
+			optional: true
+			rewards: [{
+				id: "0729CF1CCD63F34C"
+				item: {
+					Count: 1
+					id: "tconstruct:small_axe_head"
+					tag: {
+						Material: "tconstruct:iron"
+					}
+				}
+				type: "item"
+			}]
+			shape: "hexagon"
+			size: 1.5d
+			subtitle: "man I sure wish someone made a construct! the humble tinker:"
+			tasks: [
+				{
+					id: "644ED686B1D49E52"
+					item: "craftingstation:crafting_station"
+					type: "item"
+				}
+				{
+					id: "7F455DC812AF8475"
+					item: "tconstruct:tinker_station"
+					type: "item"
+				}
+				{
+					id: "5B2C62D287ED671B"
+					item: "tconstruct:part_builder"
+					type: "item"
+				}
+				{
+					count: 4L
+					id: "30456B5A06862E1D"
+					item: { Count: 4, id: "tconstruct:pattern" }
+					type: "item"
+				}
+			]
+			title: "Time to tinker"
+			x: 23.5d
+			y: -5.5d
+		}
+		{
+			dependencies: ["4F6B2FC3FB1A6D50"]
+			description: [
+				"To progress further, you have to get wood. But to get wood, you need an axe, and to get an axe, you need wood! What a dillema! However, there is a solution:"
+				""
+				"By grabbing some gravel, you can craft it into some flint. Then, get your flint and smash it onto some stone (this includes bricks and other stone stuff). Now you should have flint shrads. I recommend grabbing some more gravel, as the chance for a flint shard isn't 1 to 1, which means you may have to smash more flint to get one piece. "
+				""
+				"Then, get a stick obtained by breaking leaf blocks and right-click grass while holding it. This will make a &2simple handle.&r With some more flint and said handle you can make a &2flint knife.&r"
+				""
+				"Now, use your knife to break grass (not to be confused with grass blocks) to get plant fiber."
+				""
+				"After that, make plant string with your plant fiber. Grab one more shard, some plant string and a stick to finally make a flint hatchet."
+			]
+			icon: "minecraft:flint"
+			id: "750175F4A4ECD719"
+			rewards: [
+				{
+					count: 2
+					id: "02B86CE5AC96FE39"
+					item: "minecraft:flint"
+					type: "item"
+				}
+				{
+					id: "525FFF4B3F2864F6"
+					item: "farmersdelight:sweet_berry_cookie"
+					type: "item"
+				}
+			]
+			shape: "hexagon"
+			size: 2.0d
+			subtitle: "finally, gameplay"
+			tasks: [
+				{
+					id: "61FF0FBEF07005DE"
+					item: "minecraft:flint"
+					title: "Flint"
+					type: "item"
+				}
+				{
+					id: "6719B7186A4C3F69"
+					item: {
+						Count: 1
+						id: "coregregation:flint_knife"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "1F91CBA7D2E7CFB8"
+					item: {
+						Count: 1
+						id: "itemfilters:tag"
+						tag: {
+							value: "forge:string"
+						}
+					}
+					title: "Any string"
+					type: "item"
+				}
+				{
+					id: "47D86DE46C306983"
+					item: {
+						Count: 1
+						id: "coregregation:flint_hatchet"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+				{
+					id: "5331BEFDA30F41B0"
+					item: {
+						Count: 1
+						id: "coregregation:fire_starter"
+						tag: {
+							Damage: 0
+						}
+					}
+					type: "item"
+				}
+			]
+			title: "Getting started"
+			x: 3.0d
+			y: 0.0d
+		}
+		{
+			dependencies: [
+				"4F326169F78E974C"
+				"74F72B3D4CA98726"
+			]
+			description: ["Tired of mob drops and random stuff taking space in your chests? Then make some &2metal chests!&r These are better versions of chests, with the worst being the &6copper&r one and the best being the &9obsidian&r one. For now, a copper chest will suffice."]
+			id: "23A93C1CC89C5FDB"
+			optional: true
+			rewards: [{
+				id: "1B83E491277D9784"
+				item: "ironchest:wood_to_copper_chest_upgrade"
+				type: "item"
+			}]
+			subtitle: "always these damn seeds clogging up everything"
+			tasks: [{
+				id: "5C3AC5D286C4A886"
+				item: "ironchest:copper_chest"
+				type: "item"
+			}]
+			title: "More storage"
+			x: 14.5d
+			y: -5.0d
+		}
+		{
+			dependencies: [
+				"4F326169F78E974C"
+				"45B57A7A7B226B26"
+			]
+			description: [
+				"Isn't it annoying waiting apx. 3 eons for half a stack of that iron you got to cook? Luckily, there is a solution: &2metal furnaces,&r with &6copper&r being the worst and &9obsidian&r the best. For now, copper furnaces will get the job done."
+				"The cooktime is 180 ticks, or 9 seconds."
+			]
+			id: "5CA5BEBB682613C5"
+			rewards: [{
+				count: 3
+				id: "22A32B76C6D0BBFB"
+				item: "ironfurnaces:upgrade_copper"
+				type: "item"
+			}]
+			subtitle: "nice"
+			tasks: [{
+				id: "0CF152FF182DE772"
+				item: "ironfurnaces:copper_furnace"
+				type: "item"
+			}]
+			title: "Faster cooking times"
+			x: 14.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["45B57A7A7B226B26"]
+			description: [
+				"With some &lspare iron&r and your new tools, you can make a &2cooking pot!&r To use it, place it over a campfire and the rest you can figure it out on your own. "
+				""
+				"&6Credit to the Farmer's delight team for the assets.&r"
+			]
+			icon: "coregregation:cooking_pot"
+			id: "2A21FA66B55A8963"
+			optional: true
+			rewards: [{
+				id: "2F2DAAD350174E8C"
+				item: "farmersdelight:apple_cider"
+				type: "item"
+			}]
+			subtitle: "and other stuff"
+			tasks: [{
+				id: "028ECE524B1F4838"
+				item: "coregregation:cooking_pot"
+				type: "item"
+			}]
+			title: "Time to make some soup"
+			x: 23.5d
+			y: -8.0d
+		}
+		{
+			dependencies: ["45B57A7A7B226B26"]
+			description: [
+				"One thing that always bugged me when I was playing expert packs (GT:NH) was that decoration blocks like catwalks and Architecturecraft saws were gated behind steel, and with how slow you get steel in these modpacks, you could kiss goodbye to building bases how you want. "
+				""
+				"So, I decided to change that. I made it so that &o&nevery&r&r decoration block is obtainable pre &2andesite alloy.&r (except of course andesite alloy blocks or stuff like that)."
+				""
+				"Happy building!"
+			]
+			id: "0A755EB0AEE3D5B1"
+			rewards: [{
+				count: 16
+				id: "49A2A36856108707"
+				item: "framedblocks:framed_cube"
+				type: "item"
+			}]
+			subtitle: "now you have no more excuses to not work on your base"
+			tasks: [{
+				id: "708D4EA96C224E67"
+				item: "framedblocks:framing_saw"
+				type: "item"
+			}]
+			title: "Power to the people"
+			x: 23.5d
+			y: -4.0d
+		}
+		{
+			dependencies: [
+				"4F326169F78E974C"
+				"45B57A7A7B226B26"
+			]
+			description: ["Metal barrels offer the same capacity as metal chests, but are a bit harder to craft."]
+			id: "061CDC4567DB7991"
+			rewards: [{
+				id: "068365E9283C656B"
+				item: "metalbarrels:wood_to_copper"
+				type: "item"
+			}]
+			subtitle: "cheaper and more expensive"
+			tasks: [{
+				id: "5D1F5EF08AAC49F9"
+				item: "metalbarrels:copper_barrel"
+				type: "item"
+			}]
+			title: "More storage 2"
+			x: 14.5d
+			y: -6.5d
+		}
+		{
+			dependencies: ["29A8C7665A9CC53D"]
+			description: [
+				"With your newly made hoe, &bit's time to make a simple farm.&r"
+				""
+				"Setting up one now will help you in the long run, as you will already have a stockpile of wheat and other produce for when winter comes, and to make new foods, which give you more hearts."
+			]
+			icon: "minecraft:wheat"
+			id: "3C367B327B70809A"
+			min_width: 230
+			rewards: [
+				{
+					count: 2
+					id: "5BC5A76960560523"
+					item: "minecraft:bread"
+					type: "item"
+				}
+				{
+					id: "2947329D11B1C8CD"
+					item: "minecraft:carrot"
+					type: "item"
+				}
+			]
+			subtitle: "the wheat... I can hear it growing"
+			tasks: [
+				{
+					count: 8L
+					id: "6F0853B7A06E1540"
+					item: "minecraft:wheat_seeds"
+					type: "item"
+				}
+				{
+					count: 8L
+					id: "53A1EF4021E9DADC"
+					item: { Count: 8, id: "minecraft:wheat" }
+					type: "item"
+				}
+			]
+			title: "You reap what you sow"
+			x: 8.5d
+			y: -1.0d
+		}
+		{
+			dependencies: ["45B57A7A7B226B26"]
+			description: [
+				"With your fancy set of new tools, you can now assemble a &acrafting station.&r"
+				"This crafting table will &bkeep your items in the crafting grid&r when you leave it, and will automatically pull required materials from attached storage blocks."
+			]
+			id: "4944B1FA8330E5D3"
+			rewards: [{
+				id: "71079BE24EA98DB4"
+				item: "minecraft:chest"
+				type: "item"
+			}]
+			size: 1.25d
+			subtitle: "\"The crafting table stole my wrench again!\""
+			tasks: [{
+				id: "588352FE4ECA3DE6"
+				item: "craftingstation:crafting_station"
+				type: "item"
+			}]
+			title: "The better crafting station"
+			x: 22.0d
+			y: -3.0d
+		}
+	]
+	title: "The beggining"
+}
